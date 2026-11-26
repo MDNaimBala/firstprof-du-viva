@@ -1,0 +1,3240 @@
+{
+  "board1": {
+    "01": {
+      "board": "Board 1",
+      "setNumber": "01",
+      "pageIndex": 1,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Define homeostasis. How homeostasis is\nmaintained? Which system control homeostasis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What is erythropoiesis? What are the basic changes that\noccur during erythropoiesis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "List the diseases transmitted through blood transfusion.\nHow does acute renal shutdown take place?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What is functional syncytium? Why atrial and ventricular\nsyncytium are different?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What is stroke volume? What is the amount of stroke\nvolume? How can you calculate stroke volume?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Name the factors that prevent lung collapse. What is the\ncomposition of surfactant?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Respiratory membrane- layers. Factors affecting the\ndiffusion of gases through the membrane.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Name the enzymes present in saliva. How mucus\nprotects gastric epithelium from auto digestion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is the effect of sympathetic and parasympathetic\nstimulation in heart?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A-37-years old male came to his physician with the\ncomplaints of nausea, severe itching, yellow coloration of\nskin and mucous membrane and dark yellow coloration\nof urine. His blood report finding was Hb-13gm/dl, PCV-\n43%, serum bilirubin-8mg/dl.\na) What is the probable diagnosis of these features?\nb) How can you differentiate it from other types of\njaundice?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "02": {
+      "board": "Board 1",
+      "setNumber": "02",
+      "pageIndex": 2,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is melieu interior? Which one is called the internal\nenvironment and why? Differentiate between ECF and\nICF.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Plasma protein-Total amount, Normal level of albumin\nwith Function.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What are the Causes of iron deficiency anemia? Give\nthe features of RBC in iron deficiency anemia",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What is fibrinolysis? Why blood does not clot inside the\nblood vessel?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Which one is called the pace maker of the heart and\nwhy? what is pacemaker potential?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Name the events that occur in ventricular diastole. When\nand how second hear sound is produced?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "How O2 is transported in the blood? What do you mean\nby p50?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is the percentage of dissolved form of CO2? Why\ndissolved form  is important?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is peristalsis? What are the types of innervations of\ngut?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A preterm baby boy born before 28 weeks of gestation\nand presents with respiratory distress within 1st hour of\nbirth. On examination there is fast breathing, reduced\noxygen saturation (<90%) and he requires ventilator\nsupport.\na) What can be the possible diagnosis?\nb) What is the possible cause of this disease?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "03": {
+      "board": "Board 1",
+      "setNumber": "03",
+      "pageIndex": 3,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Give the examples of positive feedback mechanism. How\npositive feedback mechanism causes vicious cycle and\ndeath?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the functions of albumin? Give the causes and\neffect of hypoalbuminemia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "WBC- Properties, differential count. Describe phagocytosis",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Difference between action potential of SA node and\nventricular muscle",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What is peripheral resistance? Which factors affect\nperipheral resistance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Heart sound-types, when and how produced . which are\naudible heart sounds? How can we hear the non-audible\nheart sound?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What are the muscles of forceful inspiration and\nexpiration?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is Bohr effect and double Bohr effect?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is the effect of sympathetic stimulation on the gut?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "What happened when a person with blood group O+ve  is\ntransfused with blood group A +ve. How acute renal\nshutdown take place in mismatched blood transfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "04": {
+      "board": "Board 1",
+      "setNumber": "04",
+      "pageIndex": 4,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Suppose a man bleeds 1.5 liters blood in road traffic\naccident. Which feedback mechanism will be activated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Give the Normal level of RBC. Why mitochondria is absent\nin RBC?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What are the blood group systems? Tell the delayed\nhazards of mismatched blood transfusion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What are the essential clotting factors?  When does\nintrinsic pathway take place?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Describe Refractory period of cardiac muscle. How does it\ndiffer from refractory period of skeletal muscle?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "CO- Definition, normal amount, Determining factors.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Dead space- amount, types, importance",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is Haldane effect? Where and Why it occurs?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What are the advantages of high acidity in the stomach?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 60 years strict vegetarian woman came to the doctor\nwith edema and weakness. Her Hb is 8gm/dl. What type of\nanemia it is? What may be the cause? What is the\nmicroscopic feature?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "05": {
+      "board": "Board 1",
+      "setNumber": "05",
+      "pageIndex": 5,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the membrane bound cell organelles. Differentiate\nbetween mitochondria and ER.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Plasma protein- Total amount of plasma protein. Normal\nlevel of globulin with types and functions",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What are the maturation factors of RBC? What happened\nwhen vit B12 is absent?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Hemophilia- cause, carrier. When female become the\nsufferer?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What are the properties of cardiac muscle? Explain the\nimportance of all or none law and frank starling law.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What are the types of blood flow? Factors affecting blood\nflow",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is FEV1? Why is its importance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What are the muscles of forceful inspiration and\nexpiration?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Local hormones Of GIT- functions of secretin, gastrin",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 27 years Muslim women having three child came to the\ngynae doctor with severe weakness. Her Hb is 7gm/dl.\nWhat is the cause of weakness? What is the type ? Why it\nis common in Bangladesh?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "06": {
+      "board": "Board 1",
+      "setNumber": "06",
+      "pageIndex": 6,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the cell membrane protein. What is function of cell\nmembrane protein?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the maturation factors of RBC? What happened\nwhen vit B12 is absent?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Classify WBC. Give the properties of WBC.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Substances secreted by platelet. Role of platelet in\nhemostasis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Give the rate of impulse generation in SA node, AV node\nand perkinjee fibre. Why RMP is less negative in SA node?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Heart rate- normal value. Factors affecting heart rate",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is Oxy-Hb dissociation curve? What are the factors\nthat shifts the curve to left?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What are the respiratory function tests?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What are the functions of saliva?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "What is the effect of transfusion of O +ve blood to Ab +ve\nperson on both donor’s and recipient’s RBC?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "07": {
+      "board": "Board 1",
+      "setNumber": "07",
+      "pageIndex": 7,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Composition of cell membrane. Differentiate between\nintegral and peripheral protein.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Erythropoiesis- Definition. Factors required for\nerythropoesis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What do you mean by Rh-ve person? What is the\nimportance of M and N blood group system?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What is normal bleeding and clotting time? List the\nbleeding and clotting disorders.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What are the laws present in cardiac muscle properties?\nDescribe them.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Name the events that occur in ventricular systole. When\nand how first heart sound is produced?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is respiratory unit? Components",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is the significance of residual volume and tidal\nvolume?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What are the basic movements of GIT? List the\nmovements of small intestine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "Why AB blood group is not called the universal recipient\nnow a days?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "08": {
+      "board": "Board 1",
+      "setNumber": "08",
+      "pageIndex": 8,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is Na+-K+ pump? How cell volume is maintained by\nNa+ K+ pump?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Why blood is called specialized connective tissue?\nComposition and function of it.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Haemoglobin- Give the structure of Hb, normal range of Hb\nin adult male and female. Why this count more in male?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What are the conductive tissues of the heart? How impulse\nis conducted to different  parts of heart?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What is ECG? Which information we get from an ECG?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Shock-definition, types, compensatory mechanism of\nshock.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Name the factors which cause stimulation of inspiratory\ncenters. Name the chemoreceptors involved in regulation\nof respiration.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is vital capacity? On which factors vital capacity\ndepends?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Function of stomach. Effect of gastrectomy",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "Why O blood group is not called the universal donor now a\ndays? What is the effect on recipients RBC?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "09": {
+      "board": "Board 1",
+      "setNumber": "09",
+      "pageIndex": 9,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Function of cell membrane peripheral protein and\nGlycocalyx.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "RBC-What is the shape of RBC? What is the Importance of\nabsence of nucleus in RBC?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What are the effect of mismatched blood transfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Classify WBC. Give the functions of basophil and\nneutrophil.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Differentiate between cardiac muscle action potential and\nnerve fibre action potential.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What are the blood pressure regulatory mechanisms?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "How CO2 is transported in the blood? What is chloride shift\nmechanism?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Name the pressure related with respiration. What is lung\ncompliance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is slow wave and spike potential? which one is true\naction potential?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A baby girl undergone tooth extraction. After extraction\nbleeding was not stopped. The girl said that her father has\nthe same problem. What is the name of the condition?\nWho is normally affected? Why the girl had shown the\nbleeding tendency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "10": {
+      "board": "Board 1",
+      "setNumber": "10",
+      "pageIndex": 10,
+      "questions": [
+        {
+          "no": "01",
+          "text": "How does Na+ -K+ Pump maintain cell volume?\nDifferentiate between diffusion and osmosis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Differentiate between immature and mature RBC. What\nis megaloblastic anaemia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Platelet-  Normal count and function.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "AV nodal delay- Delay time, cause and importance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Venous return- definition, amount and factors affecting\nvenous return",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What are the types of blood flow? Relation of blood flow\nwith pressure difference and vessel diameter",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What do you mean by chloride shift? What is its\nimportance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is vital capacity? On which factors vital capacity\ndepends?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Saliva- Mechanical function, regulation of secretion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A noob mountain climber suddenly ascends 10,000feet\nand develop symptoms of hypoxia. What should he do to\novercome the situation? What are the changes in the\nbody when climbers adopt the body in high altitude?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "11": {
+      "board": "Board 1",
+      "setNumber": "11",
+      "pageIndex": 11,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Differentiate between simple and facilitated diffusion.\nGive the importance of Na+ -K+ pump",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Haemoglobin- Give the Mechanism of synthesis of Hb.\nWhat are the sources of iron. What is the normal range\nof Hb in new born?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Steps of blood coagulation. Role of ca+ in blood\ncoagulation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What are the types of blood flow? Factors affecting blood\nflow.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "How plateau phase formed in cardiac muscle action\npotential? What is the importance of plateau phase?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "How emotion affects heart rate?  How heart rate is\nregulated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What do you mean by Hb saturation? What is P50",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is decompression sickness?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Function of stomach. Effect of gastrectomy",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "What happened when a person with blood group O+ve\nis transfused with blood group A +ve. How acute renal\nshutdown take place in mismatched blood transfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "12": {
+      "board": "Board 1",
+      "setNumber": "12",
+      "pageIndex": 12,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What are the criteria of active transport? Differentiate\nbetween primary and secondary active transport.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Name the heme containing proteins. How Hb synthesis\ntake place?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What are the RBC indices? Classify anemia\nmorphologically.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Rh blood group system- Why it is called rhesus blood\ngroup system? Effect of mismatched transfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Bradycardia-Definition and causes",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What changes happen in volume and pressure during\nisometric contraction and isometric relaxation period?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Name the respiratory centers with their location and\nfunctions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is hypoxia? in which type O2 therapy is beneficial?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is BER? difference between slow wave and spike\npotential",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "What happened when a person with blood group O+ve\nis transfused with blood group A +ve. How acute renal\nshutdown take place in mismatched blood transfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "13": {
+      "board": "Board 1",
+      "setNumber": "13",
+      "pageIndex": 13,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Lysosomes—Functions and Enzyme secreted by\nlysosomes.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Coagulation- Extrinsic pathway.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "WBC- Characteristics of neutrophil, eosinophil, basophil",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What are the waves of ECG. Whaat is the importance of\nPR interval?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Cardiac cycle-definition, duration , changes that occur\nduring cardiac cycle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Tell the location of  baroreceptors. Describe the\nbaroreceptor feedback mechanism.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is the effect of sympathetic and parasympathetic\nstimulus on bronchus?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "How CO2 is transported in the blood? What do you\nmean by reverse chloride shift?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is the mechanism of haustration?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 50 years old man came with shortness of breath,\ncough and chest pain. His FEV1/FVC ratio is 90%. What\nmay be the possible clinical condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "14": {
+      "board": "Board 1",
+      "setNumber": "14",
+      "pageIndex": 14,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Neuromuscular junction- components",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "List the diseases transmitted through blood transfusion.\nWhich investigations should be done before blood\ntransfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Coagulation-Extrinsic pathway",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "RBC- Normal morphology and level of RBC.\nChanges that occur in maturation of RBC.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What are the volumes of heart? What is EDV and ESV?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What is ventricular escape? How it occurs? What is\nstoke-adams syndrome?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is the PO2 in arterial and venous blood? What are\nthe parts of O2-Hb dissociation curve?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is Bohr effect and double Bohr effect?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What are the movements of large gut?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 27 years Muslim women having three child come to\nthe gynae doctor with severe weakness. Her Hb is\n7gm/dl, What is the cause of weakness. What is the type\nof anemia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "15": {
+      "board": "Board 1",
+      "setNumber": "15",
+      "pageIndex": 15,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Mechanism of excitation-contraction coupling reaction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Define hemostasis. What are the events of hemostasis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Fate of blood clot. Name the test to detect coagulation\ndefect",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What is Erythroblastosis fetalis? How it can be\nprevented and treated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Define blood pressure? How blood pressure is regulated\nby short term mechanism?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Differentiate between action potential of SA node and\ncardiac muscle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What will happen if strong vagal stimulation is given to\nthe heart? What is ventricular escape?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Chemical regulation of respiration",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Local hormones of GIT-functions of CCK, gastrin",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 30 years old patient came with history of road traffic\naccident and blood loss. On examination, he was pale;\nBP-70/40mmHg; pulse- 110 beats/min. What is the\npossible clinical condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "16": {
+      "board": "Board 1",
+      "setNumber": "16",
+      "pageIndex": 16,
+      "questions": [
+        {
+          "no": "01",
+          "text": "RMP in Ventricular muscle, SA Node, Nerve fibre, RBC.\nWhy RMP is always negative?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Why blood does not clot inside the vessels?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is your blood group? Which blood group antigen\nand antibody are present in your blood?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What is the normal life span of RBC? What happened\nafter that?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What are the waves and intervals of ECG?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Classify blood vessels with example. Which one is the\nresistance vessels? why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is normal breathing rate? what are the types of\nventilation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Define and classify hypoxia. In which of them O2 therapy\nis not effective at all?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What are the effects of para sympathetic stimulation on\nthe gut?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A preterm baby boy born before 28 weeks of gestation\nand presents with respiratory distress within 1st hour of\nbirth. On examination there is fast breathing, reduced\noxygen saturation (<90%) and he requires ventilator\nsupport.\na) What can be the possible diagnosis?\nb) What is the possible cause of this disease?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "17": {
+      "board": "Board 1",
+      "setNumber": "17",
+      "pageIndex": 17,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is action potential? What are the stages?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Define anemia. Give the etiological classification of\nanemia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What are the functions of platelet? What do you mean by\nthrombocytopenic purpura?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What are the Primary clotting factors? What are the vit K\ndependant clotting factors?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What information can we get from ECG. How can you\ncalculate heart rate from ECG?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Describe the renin-angiotensin-aldosterone mechanism",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Respiration-Definition, types, phases",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Factors that prevent lung collapse. Why intrapleural\npressure is negative?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What are the advantages of high acidity in the stomach?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "An woman came with her newborn baby with severe\nyellow coloration and abdominal swelling of the baby.\nHer blood group is O -ve; baby’s blood group is O +ve\nand Hb-10gm/dl.\nWhat is the possible clinical condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "18": {
+      "board": "Board 1",
+      "setNumber": "18",
+      "pageIndex": 18,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Membrane potential-Types, Action potential –stages.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "RBC-What is benefit of  biconcave shape of RBC? What\nare the Changes that occur from immature to mature\nRBC?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Classify Hb. What factors are required for Hb synthesis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Name the agglutinogen and agglutinins present in the\nABO blood group system. What is Rh incompatility ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Tachycardia- Definition and causes.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Causes of hypovolumic shock. What are the stages of\nshock?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is FEV1? Why is its importance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is the significance of residual volume? What is\ninspiratory ramp signal?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "What is Law of gut? What are the movements of\nStomach?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A baby girl undergone tooth extraction. After extraction\nbleeding was not stopped. The girl said that her father\nhas the same problem. What is the name of the\ncondition? Who is normally affected? Why the girl had\nshown the bleeding tendency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "19": {
+      "board": "Board 1",
+      "setNumber": "19",
+      "pageIndex": 19,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Give the examples of positive feedback mechanism.\nWhen positive feedback mechanism can be harmful for\nthe body?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Give the Land-Stainer’s law. Explain it with your blood\ngroup.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Plasma proteins: sites of synthesis, types and methods\nof separation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Anticoagulants: Name some Natural and synthetic\nanticoagulant.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Effect of exercise on CVS.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Blood pressure-Definition, types. Normal value.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is the importance of dead space? What’s your\nphysiological dead space air volume?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Acclimatization---Definition and the changes.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Gastric emptying- stimulating and inhibiting factors.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 50 years old smoker came with difficulty in breathing.\nHis FEV1/FVC is 60%. What is the possible type of\ndisease?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "20": {
+      "board": "Board 1",
+      "setNumber": "20",
+      "pageIndex": 20,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the non-membranous cell organelles. Differentiate\nbetween lysosome and peroxisome.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Plasma- Give the Composition of plasma. Differentiate\nbetween plasma and serum.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "RBC-Give the site of synthesis of RBC in different stages\nof life. Name stages of development of RBC with their\nchanges.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Differentiate between extrinsic and intrinsic pathway of\nblood coagulation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Give the rate of impulse generation in SA node, AV node\nand perkinjee fibre. Why RMP is less negative in SA\nnode?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What is cardiac output? How CO is measured by Fick’s\nprinciple?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Respiratory centres and neural regulation of respiration",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Respiratory membrane- layers. Factors affecting the\ndiffusion of gases through the membrane",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Peristalsis- site, mechanism.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A preterm baby boy born before 28 weeks of gestation\nand presents with respiratory distress within 1st hour of\nbirth. On examination there is fast breathing, reduced\noxygen saturation (<90%) and he requires ventilator\nsupport.\na) What can be the possible diagnosis?\nb) What is the possible cause of this disease?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    }
+  },
+  "board2": {
+    "01": {
+      "board": "Board 2",
+      "setNumber": "01",
+      "pageIndex": 1,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What are the functions of the juxtaglomerular\napparatus?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What is autoregulation? What are the mechanisms\ninvolved in renal autoregulation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "How is water reabsorbed from renal tubules?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Name the endocrine glands. What is paracrine?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Functions of oxytocin and ADH.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "What are the Thyroid function test and how to\ninterpret it?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Classify nerve fiber. List the properties of nerve\nfiber. Explain phentom limb",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Properties of reflex. Describe law of projection and\nphantom limb",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Photoreceptors. Functions of cone cell.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 20 years lactating women always cover herself\nstrictly came to the female doctor with severe body\nache, weakness, tiredness. She informed the\ndoctor that she take calcium supplement regularly.\nWhat may be the cause? What is importance of\nsunlight in our life.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "02": {
+      "board": "Board 2",
+      "setNumber": "02",
+      "pageIndex": 2,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the basic process of urine formation. Why\nglomerular filtration is called ultrafiltration?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the special features (peculiarities) of renal\ncirculation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "State the rate of clearance of creatinine, inulin,\nPAH, urea and glucose",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "State the effects of Insulin on liver, skeletal muscle\nand adipose tissue.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "What are the renal and circulatory effect of\naldosterone? Why aldosterone deficiency cause\ndeath?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Give the steps and hormonal control\nspermatogenesis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Define synapse. Mention the properties of synapse.\nWhy conduction in synapse is one way?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Root level of knee jerk? Pathway of knee jerk",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Refractory error. How corrected.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 20 years lactating women always cover herself\nstrictly came to the female doctor with severe body\nache, weakness, tiredness. She informed the\ndoctor that she take calcium supplement regularly.\nWhat may be the cause? What is importance of\nsunlight in our life.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "03": {
+      "board": "Board 2",
+      "setNumber": "03",
+      "pageIndex": 3,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is the juxtaglomerular apparatus? What is the\nnormal urinary output?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Why the loop of Henle is called a counter-current\nmultiplier?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Which hormone stimulates facilitated diffusion of urea\nat the inner medullary collecting duct?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Growth hormone: Action on bone and cartilage.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "How iodide is trapped? Difference between T3 and\nT4.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Menstrual cycle—phases. Why menstruation occurs?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Causes of synaptic delay. Mention the parts of\nsynaptic membrane.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Why Parkinson’s disease occur? Tell the features of\nParkinson’s disease.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of myopia. How can be corrected.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 6 months baby was brought to the pediatric ward\nwith convulsion and strange laryngeal sound. The\ndoctor noticed the baby also has phalangeal\nhyperextend and opposition of thumb. Name the\ncondition with cause.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "04": {
+      "board": "Board 2",
+      "setNumber": "04",
+      "pageIndex": 4,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is filtration fraction? its normal value",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "How does Na+ reabsorption occur in different parts\nof renal tubule?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is automatic bladder?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Connection of pituitary with the hypothalamus.\nEffects if connection is lost.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Carpopedal spasm--   features, Why death occurs\nin tetany in case of children?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Ovarian cycle-phases. When Ovulation occurs?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What are the levels of CNS? Functions of\nsubcortical level.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Functions of cerebellum. Test to detect cerebellar\nlesion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of hypermetropia. How it can be corrected.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 48-years old male came to OPD with complaints\nof weakness, increased frequency of micturition,\nintense thirst and increased hunger tendency. On\nlaboratory examination his plasma glucose was\n220 mg/dl, urinary glucose was (++). What was the\nprobable cause of this condition? Which hormone\nwas responsible for this condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "05": {
+      "board": "Board 2",
+      "setNumber": "05",
+      "pageIndex": 5,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Tell the endocrine functions of kidney.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Trace the pathway for micturition reflex.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is the difference between osmotic and water\ndiuresis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Pituitary gland: parts, secretion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Functions of insulin. How insulin acts?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Ovulation-Definition, mechanism. How ovulation\ncan be prevented?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Mention the properties of nerve fiber. Describe\nrefractory period",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Frontal lobe syndrome. Broad man area.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of astigmatism. Method of correction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 6 months baby was brought to the pediatric ward\nwith convulsion and strange laryngeal sound. The\ndoctor noticed the baby also has phalangeal\nhyperextend and opposition of thumb. Name the\ncondition with cause.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "06": {
+      "board": "Board 2",
+      "setNumber": "06",
+      "pageIndex": 6,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is GFR? Why is inulin chosen for\nmeasurement of GFR?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What is the difference between obligatory and\nfacultative water reabsorption.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Name the substances used to measure glomerular\nfiltration rate and renal plasma flow by plasma\nclearance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Growth hormone- Effect of hyper secretion of\ngrowth hormone. Features of acromegaly.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Why atherosclerosis occurs in hypothyroidism?\nEffect of thyroid hormone on CVS.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Why ovulation not occurs during lactation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "How myelination take place in periphery? What are\nthe types of nerve degeneration? Describe\nwallerian degeneration",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is the type of knee jerk reflex? Why pendulus\nknee jerk occur?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Taste modalities with location. What is anosmia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "Two 10 years old dwarf male child come to you. You\nextend the hand, one shake with you but another\none could not understand your act and have a\napathic look. What is the condition of the second\nchild? Give the other features of the condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "07": {
+      "board": "Board 2",
+      "setNumber": "07",
+      "pageIndex": 7,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is tubular reabsorption? Which substances\nare completely reabsorbed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the factors, which determine the\nconcentration of urine?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Name the Substances used to measure GFR.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Endocrine pancreatic cells and their secretion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Effect of Hypo function of thyroid. Features of\ncretinism.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "How ovulation is prevented by Oral contraceptive\npill?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Where and why wallerian degeneration take place.\nHow it can be overcome.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Tell the functional division of cerebellum with their\nfunctions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Pathway of taste sensation",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 40 women had a bronchial asthma and had\nundergone long term intake of steroid. She observe\nthat her weight is increasing, bally becoming\npendular and limbs becoming thin. What is the\nname and cause of the condition? What are the\nother features?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "08": {
+      "board": "Board 2",
+      "setNumber": "08",
+      "pageIndex": 8,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What are the types of nephron? What are the parts\nof the nephron?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the special features of vasa recta, which\nhelp it to act as a counter-current exchanger?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Name the substances used to measure glomerular\nfiltration rate and renal plasma flow by plasma\nclearance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Source of iodine? Daily requirement of iodine. How\niodine is trapped?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Layers of adrenal cortex with their secretion. Disease\ncaused by hypofunctions of aldosterone.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Puberty-Definition, age and cause of onset.\nSecondary sexual characteristics in case of female.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Where and how retrograde degeneration take place?\nCan it be reverse?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Differentiate between basal ganglion lesion and\ncerebellar lesion",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Receptors of hearing. Pathway of hearing.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "Mrs. X a 47-years old software engineer came to an\nophthalmologist with the complaints of difficulty in\nreading newspaper and difficulty in watching distant\nobjects for 6 months. What type of refractory error\noccurs here? Classify the errors of refraction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "09": {
+      "board": "Board 2",
+      "setNumber": "09",
+      "pageIndex": 9,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What are the layers of Bowman’s capsule? What are\npodocytes?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Difference between glomerular and peritubular\ncapillary.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Which part of the Loop of Henle is more permeable to\nwater?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Which cell secrets glucagon? What are the functions\nof glucagon?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Why atherosclerosis occurs in hypothyroidism? Effect\nof thyroid hormone on CVS.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Secondary sexual characteristics in case of male.\nFunction of testosterone.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Classify receptors. Name the mechanoreceptors.\nWhat is law of projection?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Define and classify reflex? What are the properties of\nreflex?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Types of deafness. Causes of nerve deafness.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 40 women had a bronchial asthma and had\nundergone long term intake of steroid. She observe\nthat her weight is increasing, bally becoming pendular\nand limbs becoming thin. What is the name and cause\nof the condition? What are the other features?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "10": {
+      "board": "Board 2",
+      "setNumber": "10",
+      "pageIndex": 10,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What are the functions of the kidney?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Why vasa recta is called a counter-current\nexchanger?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "In the absence of ADH, the greatest fraction of filtered\nwater is reabsorbed in which part of nephron?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Goiter - Causes, types. Features of myxedema.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Thyroid hormone- Steps of synthesis. Effect of thyroid\nhormone on CVS and CNS.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Testosterone- secreted by? Function s of testosterone\nin embryonic life.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Action potential of nerve fiber. Saltatory conduction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Describe error control mechanism of cerebellum.\nEffect of lesion of cerebellum.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of conductive deafness. How it can be\ndiagnose?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A ship worker suddenly fall from height and get injured\nat sacral region. After that he become of urine with\npassage of urine drop by drop. What is the name and\ncause of the condition the person develop? What may\nbe the other condition where this type of feature can\ndevelop?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "11": {
+      "board": "Board 2",
+      "setNumber": "11",
+      "pageIndex": 11,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Define nephron. How many nephrons are present in\neach kidney?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "How does the final concentration of urine occur?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Give the clinical importance of renal function test?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "How tyrosine derivative hormones act?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Type II Diabetes-Cause. Effect of lack of insulin in\nbody.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Functions of testosterone. Causes of undescended\ntestes?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What are the telereceptors? Mention their functions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Functions of thalamus. Effect of lesion of basal\nganglion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Test for deafness. Causes of nerve deafness.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A ship worker suddenly fall from height and get injured\nat sacral region. After that he become of urine with\npassage of urine drop by drop. What is the name and\ncause of the condition the person develop? What may\nbe the other condition where this type of feature  can\ndevelop?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "12": {
+      "board": "Board 2",
+      "setNumber": "12",
+      "pageIndex": 12,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the substances reabsorbed in the proximal\nconvoluted tubule.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What is a counter-current system? Name the\ndivisions of the counter-current system in the\nkidney.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Why is inulin chosen for measurement of GFR?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Secretions of posterior pituitary gland. Functions of\noxytocin.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Effect of insulin in skeletal muscle. Half-life of\ninsulin. Effect of lack of insulin.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Immuonological pregnancy test - mechanism",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "How saltatory conduction take place? What is the\nimportance of node of Ranvier?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Name the pain receptors. Describe endogenous\npain management.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Dark adaptation. Functions of cone cells.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "If the capillary hydrostatic pressure is 65mmHg,\ncapillary osmotic pressure is 32 mmHg, Bowman’s\ncapsular hydrostatic pressure is 25 mmHg and\nBowman’s capsular colloid osmotic pressure is 05\nmmHg. What will be the net filtration pressure?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "13": {
+      "board": "Board 2",
+      "setNumber": "13",
+      "pageIndex": 13,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the substances reabsorbed in the loop of\nHenle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the function of glomerular membrane",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Tell the functional differences between cortical and\nmedullary nephron",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "How insulin is synthesized? Importance of C-\npeptide.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Role of PTH on kidney and intestine.  Functions of\naldosterone.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Estrogen source and functions. Effect of estrogen\non bone?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Name the pain receptors. Describe endogenous\npain management.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "How crude touch is transmitted? Functions of\npyramidal tract.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Light adaptation. Functions of rod cell.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 40 years old female presented with weight gain\nof 6kg in last 6 months despite loss of appetite. She\nfeels cold in hot weather. What will be the possible\ndiagnosis? Write the functions of the related\nhormone.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "14": {
+      "board": "Board 2",
+      "setNumber": "14",
+      "pageIndex": 14,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the substances reabsorbed in the loop of\nHenle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "How are the hydrogen ions secreted in renal\ntubules?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Define plasma load and tubular load",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What are the hormones increase blood glucose\nlevel? What are the hormone that causes glucose\nhomeostasis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Tetany—Cause, types and features. Normal level\nof ca.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Progesterone- source and Functions.\nProgesterone causes which stage of endometrial\ncycle?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Define upper motor neuron lesion. Why spastic\nparalysis take place in UMNL? What is Babinski’s\nsign?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What is rebound phenomenon and reciprocal\ninnervation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Primary colors? Dysgeusia and Ageusia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 33 years old man reported to his physician with\nweakness on his right leg and Inco-ordinated\nmovement. His physician revealed hypotonia,\nataxia and intension tremor after neurological\nexamination. What type of lesion occurs here?\nWhat do you mean by ataxia and intension tremor?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "15": {
+      "board": "Board 2",
+      "setNumber": "15",
+      "pageIndex": 15,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the substances reabsorbed in the loop of\nHenle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What will happen to renal function if there is no\nautoregulation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is plasma load? Calculate tubular load of\nglucose when blood glucose level 250 mg/dl.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Cortisol-metabolic functions. Describe the\nPermissive action of cortisol",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Secretions of posterior pituitary gland. Functions\nof oxytocin",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Ovulation-time, indicators of ovulation.\nComposition of menstrual blood.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is release phenomenon? What is its effect?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Reflex Arc-definition. Components. Describe\npathway of knee jerk.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Primary colors? How does heat loss and heat gain\noccur from the body? What is set point?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 50 years male presented with difficulty in speech,\nunsteady gait and vertigo. On examination, he\nfailed rapid pronation and supination. What is\npossible diagnosis? What are the clinical tests that\ncan be performed to detect the side of the lesion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "16": {
+      "board": "Board 2",
+      "setNumber": "16",
+      "pageIndex": 16,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the substances reabsorbed passively from\nrenal tubules.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "How is urine acidified?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is Urea cycle?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Function and regulation of cortisol. What is\naldosterone escape?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Ca Homeostasis-  hormones related,  mechanism",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Hormones act on breast. Describe milk let down",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Define tracts. Name the ascending tracts. What are\nimpulse carry by posterior column?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Effect of hemisection of spinal cord at L5 level?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Refractory error. How corrected.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 35 years male presented with complaints of back\npain, cloudy urine, burning sensation of micturition.\nHis physician diagnosed him as a case of\nhydronephrosis due to left ureteric stone after\ninvestigation. What will be the effect on GFR here?\nEnumerate the factor that decrease GFR?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "16B": {
+      "board": "Board 2",
+      "setNumber": "16B",
+      "pageIndex": 17,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is the tubular maximum (Tm)?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the mechanisms involved in tubular\nreabsorption?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Give the use of different plasma clearance value.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "How tyrosin derivative hormones act?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Role of  PTH on kidney and intestine",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Lactation- stages, Hormones for mamogenesis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Classify neurotransmitter. What is EPSP?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Differentiate between UMNL and LMNL. Why flaccid\nparalysis take place in LMNL?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of myopia. How can be corrected? What is\nArgyll Robertson pupil?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 20 years lactating women always cover herself\nstrictly came to the female doctor with severe body\nache, weakness, tiredness. She informed the doctor\nthat she take calcium supplement regularly. What may\nbe the cause? What is importance of sunlight in our\nlife.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "17": {
+      "board": "Board 2",
+      "setNumber": "17",
+      "pageIndex": 18,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the factors affecting GFR.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Name the important renal function tests.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Tell the functional differences between descending\nand ascending limb of loop of Henle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "Hormone - Definition, chemical classification with\nexample",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Features of Addison’s disease. Why pigmentation\noccur in Addison’s disease.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Lactogenesis-Cause .Why lactogenesis started just\nafter delivery?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "What is IPSP? Tall its importance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Functions of extra pyramidal tract. Effect of section\nof posterior column?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of hypermetropia .How it can be corrected.\nName the common sites of recording core and shell\ntemperature?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 6 months baby was brought to the pediatric ward\nwith convulsion and strange laryngeal sound. The\ndoctor noticed the baby also has phalangeal\nhyperextion and opposition of thumb. Name the\ncondition with cause.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "18": {
+      "board": "Board 2",
+      "setNumber": "18",
+      "pageIndex": 19,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is obligatory urine volume?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What are the abnormalities of micturition? State the\neffects of sensory denervation of urinary bladder?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Tell the functional differences between descending\nand ascending limb of loop of Henle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "What is up regulation and down regulation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Thyroid hormone- Steps of synthesis. Effect of\nthyroid hormone on CNS and GIT.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "List the Hormones of placenta. Give the functions of\nplacenta.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "How pain is transmitted from periphery to center?\nEffect of section of anterior spinothalamic tract?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "What are the types of body temperature? How\nhypothalamus regulate body temperature in hot\nclimate?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of presbyopia, correction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "Two 10 years old dwarf male child come to you. You\nextend the hand, one shake with you but another one\ncould not understand your act and have an apathic\nlook. What is the condition of the second child? Give\nthe other features of the condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "19": {
+      "board": "Board 2",
+      "setNumber": "19",
+      "pageIndex": 20,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is the composition of glomerular filtrate?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "Name the hormones acting on kidney",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is proteinuria, glycosuria?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "How Steroid hormone act?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Growth hormone: Function, why called ketogenic\nhormone",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Give the Physiological changes that occurs during\npregnancy. Why anemia occurs during pregnancy?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Effect of section of lateral spinothalamic tract on left\nside? What are the impulses carries by posterior\ncolumn?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Types of deafness. Causes of nerve deafness.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "How hypothalamus maintain temp in cold weather?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 40 women had a bronchial asthma and had\nundergone long term intake of steroid. She observe\nthat her weight is increasing, bally becoming pendular\nand limbs becoming thin. What is the name and cause\nof the condition? What are the other features?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "20": {
+      "board": "Board 2",
+      "setNumber": "20",
+      "pageIndex": 21,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What are the functions of angiotensin-II?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "What is autoregulation? What are the mechanisms\ninvolved in renal autoregulation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "What is anuria,oliguria and polyuria?Mention two\ncauses.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "How protein hormones act? Example of some protein\nhormone.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Function of parathyroid hormone. What is tetany?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Define sex determination and sex differentiation",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "How fine touch is transmitted from periphery to\ncenter? Describe brown sequard syndrome.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "How hypothalamus maintain temp in hot weather?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Causes of conductive deafness. How it can be\ndiagnose?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A ship worker suddenly fall from height and get injured\nat sacral region. After that he become of urine with\npassage of urine drop by drop. What is the name and\ncause of the condition the person develop? What may\nbe the other condition where this type of feature can\ndevelop?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    },
+    "21": {
+      "board": "Board 2",
+      "setNumber": "21",
+      "pageIndex": 22,
+      "questions": [
+        {
+          "no": "01",
+          "text": "What is the normal value of GFR? What is filtration\nfraction?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "02",
+          "text": "How glucose reabsorption does occurs in kidney\ntubule?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "03",
+          "text": "Why is serum creatinine level an important index than\nothers in assessing kidney function?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "04",
+          "text": "How tyrosin derivative hormones act?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "05",
+          "text": "Anti-inflammatory action of cortisol. Causes of\ndelayed wound healing and hypertension in Cushing\nsyndrome.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "06",
+          "text": "Function of prolactin. Factors affecting prolactin\nsecretion",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "07",
+          "text": "Describe the pathway of pyramidal tract with\nfunctions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "08",
+          "text": "Define and classify reflex? What is withdrawal reflex?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "09",
+          "text": "Test for deafness. Causes of nerve deafness.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        },
+        {
+          "no": "10",
+          "text": "A 50 years male presented with difficulty in speech,\nunsteady gait and vertigo. On examination, he failed\nrapid pronation and supination. What is possible\ndiagnosis? What are the clinical tests that can be\nperformed to detect the side of the lesion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": ""
+        }
+      ]
+    }
+  }
+}

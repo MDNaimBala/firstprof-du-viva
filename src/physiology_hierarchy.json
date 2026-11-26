@@ -1,0 +1,4357 @@
+{
+  "papers": [
+    {
+      "paper": "PAPER I",
+      "chapters": [
+        {
+          "id": "ch01",
+          "chapterNumber": 1,
+          "title": "GENERAL PHYSIOLOGY",
+          "paper": "PAPER I",
+          "subtopics": [
+            {
+              "title": "Extracellular Fluid - The \"Internal Environment\"",
+              "questions": [
+                {
+                  "id": "q_1_1_1",
+                  "subtopicQNum": 1,
+                  "text": "What is melieu interior? Which one is called the internal environment and why? Differentiate between ECF and ICF.",
+                  "source": "Board 1, Set 2, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Homeostasis & Control Systems of the Body",
+              "questions": [
+                {
+                  "id": "q_1_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Define homeostasis. How homeostasis is maintained? Which system control homeostasis?",
+                  "source": "Board 1, Set 1, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_2_2",
+                  "subtopicQNum": 2,
+                  "text": "Give the examples of positive feedback mechanism. How positive feedback mechanism causes vicious cycle and death?",
+                  "source": "Board 1, Set 3, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_2_3",
+                  "subtopicQNum": 3,
+                  "text": "Suppose a man bleeds 1.5 liters blood in road traffic accident. Which feedback mechanism will be activated?",
+                  "source": "Board 1, Set 4, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Give the examples of positive feedback mechanism. When positive feedback mechanism can be harmful for the body?",
+                  "source": "Board 1, Set 19, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Cell & Its Functions",
+              "questions": [
+                {
+                  "id": "q_1_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the membrane bound cell organelles. Differentiate between mitochondria and ER.",
+                  "source": "Board 1, Set 5, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_3_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the cell membrane protein. What is function of cell membrane protein?",
+                  "source": "Board 1, Set 6, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_3_3",
+                  "subtopicQNum": 3,
+                  "text": "Composition of cell membrane. Differentiate between integral and peripheral protein.",
+                  "source": "Board 1, Set 7, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_3_4",
+                  "subtopicQNum": 4,
+                  "text": "Function of cell membrane peripheral protein and Glycocalyx.",
+                  "source": "Board 1, Set 9, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_3_5",
+                  "subtopicQNum": 5,
+                  "text": "Lysosomes—Functions and Enzyme secreted by lysosomes.",
+                  "source": "Board 1, Set 13, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_3_6",
+                  "subtopicQNum": 6,
+                  "text": "Name the non-membranous cell organelles. Differentiate between lysosome and peroxisome.",
+                  "source": "Board 1, Set 20, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Membrane Transport",
+              "questions": [
+                {
+                  "id": "q_1_4_1",
+                  "subtopicQNum": 1,
+                  "text": "What is Na+-K+ pump? How cell volume is maintained by Na+ K+pump?",
+                  "source": "Board 1, Set 8, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_4_2",
+                  "subtopicQNum": 2,
+                  "text": "How does Na+ -K+Pump maintain cell volume? Differentiate between diffusion and osmosis.",
+                  "source": "Board 1, Set 10, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_4_3",
+                  "subtopicQNum": 3,
+                  "text": "Differentiate between simple and facilitated diffusion. Give the importance of Na+ -K+pump.",
+                  "source": "Board 1, Set 11, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_4_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the criteria of active transport? Differentiate between primary and secondary active transport.",
+                  "source": "Board 1, Set 12, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Membrane Potential & Action Potential",
+              "questions": [
+                {
+                  "id": "q_1_5_1",
+                  "subtopicQNum": 1,
+                  "text": "RMP in Ventricular muscle, SA Node, Nerve fibre, RBC. Why RMP is always negative?",
+                  "source": "Board 1, Set 16, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_5_2",
+                  "subtopicQNum": 2,
+                  "text": "What is action potential? What are the stages?",
+                  "source": "Board 1, Set 17, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_5_3",
+                  "subtopicQNum": 3,
+                  "text": "Membrane potential-Types, Action potential –stages.",
+                  "source": "Board 1, Set 18, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Muscle Physiology & Intercellular Connections",
+              "questions": [
+                {
+                  "id": "q_1_6_1",
+                  "subtopicQNum": 1,
+                  "text": "Neuromuscular junction- components.",
+                  "source": "Board 1, Set 14, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_1_6_2",
+                  "subtopicQNum": 2,
+                  "text": "Mechanism of excitation-contraction coupling reaction.",
+                  "source": "Board 1, Set 15, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 20
+        },
+        {
+          "id": "ch02",
+          "chapterNumber": 2,
+          "title": "BLOOD",
+          "paper": "PAPER I",
+          "subtopics": [
+            {
+              "title": "Composition & Functions of Blood",
+              "questions": [
+                {
+                  "id": "q_2_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Why blood is called specialized connective tissue? Composition and function of it.",
+                  "source": "Board 1, Set 8, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_1_2",
+                  "subtopicQNum": 2,
+                  "text": "Plasma- Give the Composition of plasma. Differentiate between plasma and serum.",
+                  "source": "Board 1, Set 20, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Plasma Proteins",
+              "questions": [
+                {
+                  "id": "q_2_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Plasma protein-Total amount, Normal level of albumin with Function.",
+                  "source": "Board 1, Set 2, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_2_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the functions of albumin? Give the causes and effect of hypoalbuminemia.",
+                  "source": "Board 1, Set 3, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_2_3",
+                  "subtopicQNum": 3,
+                  "text": "Plasma protein- Total amount of plasma protein. Normal level of globulin with types and functions.",
+                  "source": "Board 1, Set 5, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Plasma proteins: sites of synthesis, types and methods of separation.",
+                  "source": "Board 1, Set 19, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Hemopoiesis: Synthesis of Blood Cells & Red Blood Cells",
+              "questions": [
+                {
+                  "id": "q_2_3_1",
+                  "subtopicQNum": 1,
+                  "text": "What is erythropoiesis? What are the basic changes that occur during erythropoiesis?",
+                  "source": "Board 1, Set 1, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_2",
+                  "subtopicQNum": 2,
+                  "text": "Give the Normal level of RBC. Why mitochondria is absent in RBC?",
+                  "source": "Board 1, Set 4, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the maturation factors of RBC? What happened when vit B12 is absent?",
+                  "source": "Board 1, Set 5, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the maturation factors of RBC? What happened when vit B12 is absent?",
+                  "source": "Board 1, Set 6, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_5",
+                  "subtopicQNum": 5,
+                  "text": "Erythropoiesis- Definition. Factors required for erythropoesis?",
+                  "source": "Board 1, Set 7, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_6",
+                  "subtopicQNum": 6,
+                  "text": "RBC-What is the shape of RBC? What is the Importance of absence of nucleus in RBC?",
+                  "source": "Board 1, Set 9, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_7",
+                  "subtopicQNum": 7,
+                  "text": "Differentiate between immature and mature RBC. What is megaloblastic anaemia?",
+                  "source": "Board 1, Set 10, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_8",
+                  "subtopicQNum": 8,
+                  "text": "RBC- Normal morphology and level of RBC. Changes that occur in maturation of RBC.",
+                  "source": "Board 1, Set 14, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_9",
+                  "subtopicQNum": 9,
+                  "text": "What is the normal life span of RBC? What happened after that?",
+                  "source": "Board 1, Set 16, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_10",
+                  "subtopicQNum": 10,
+                  "text": "RBC-What is benefit of biconcave shape of RBC? What are the Changes that occur from immature to mature RBC?",
+                  "source": "Board 1, Set 18, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_3_11",
+                  "subtopicQNum": 11,
+                  "text": "RBC-Give the site of synthesis of RBC in different stages of life. Name stages of development of RBC with their changes.",
+                  "source": "Board 1, Set 20, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Hemoglobin",
+              "questions": [
+                {
+                  "id": "q_2_4_1",
+                  "subtopicQNum": 1,
+                  "text": "Haemoglobin- Give the structure of Hb, normal range of Hb in adult male and female. Why this count more in male?",
+                  "source": "Board 1, Set 8, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_4_2",
+                  "subtopicQNum": 2,
+                  "text": "Haemoglobin- Give the Mechanism of synthesis of Hb. What are the sources of iron. What is the normal range of Hb in new born?",
+                  "source": "Board 1, Set 11, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_4_3",
+                  "subtopicQNum": 3,
+                  "text": "Name the heme containing proteins. How Hb synthesis take place?",
+                  "source": "Board 1, Set 12, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_4_4",
+                  "subtopicQNum": 4,
+                  "text": "Classify Hb. What factors are required for Hb synthesis?",
+                  "source": "Board 1, Set 18, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Break down of RBC & Jaundice",
+              "questions": [
+                {
+                  "id": "q_2_5_1",
+                  "subtopicQNum": 1,
+                  "text": "A-37-years old male came to his physician with the complaints of nausea, severe itching, yellow coloration of skin and mucous membrane and dark yellow coloration of urine. His blood report finding was Hb-13gm/dl, PCV-43%, serum bilirubin-8mg/dl. a) What is the probable diagnosis of these features? b) How can you differentiate it from other types of jaundice?",
+                  "source": "Board 1, Set 1, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Iron Metabolism, Red Cell Indices & Anemia",
+              "questions": [
+                {
+                  "id": "q_2_6_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the Causes of iron deficiency anemia? Give the features of RBC in iron deficiency anemia.",
+                  "source": "Board 1, Set 2, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_6_2",
+                  "subtopicQNum": 2,
+                  "text": "A 60 years strict vegetarian woman came to the doctor with edema and weakness. Her Hb is 8gm/dl. What type of anemia it is? What may be the cause? What is the microscopic feature?",
+                  "source": "Board 1, Set 4, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_6_3",
+                  "subtopicQNum": 3,
+                  "text": "A 27 years Muslim women having three child came to the gynae doctor with severe weakness. Her Hb is 7gm/dl. What is the cause of weakness? What is the type ? Why it is common in Bangladesh?",
+                  "source": "Board 1, Set 5, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_6_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the RBC indices? Classify anemia morphologically.",
+                  "source": "Board 1, Set 12, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_6_5",
+                  "subtopicQNum": 5,
+                  "text": "A 27 years Muslim women having three child come to the gynae doctor with severe weakness. Her Hb is 7gm/dl, What is the cause of weakness. What is the type of anemia?",
+                  "source": "Board 1, Set 14, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_6_6",
+                  "subtopicQNum": 6,
+                  "text": "Define anemia. Give the etiological classification of anemia.",
+                  "source": "Board 1, Set 17, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "White Blood Cell & Immunity, Allergy & Inflammation",
+              "questions": [
+                {
+                  "id": "q_2_7_1",
+                  "subtopicQNum": 1,
+                  "text": "WBC- Properties, differential count. Describe phagocytosis.",
+                  "source": "Board 1, Set 3, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_7_2",
+                  "subtopicQNum": 2,
+                  "text": "Classify WBC. Give the properties of WBC.",
+                  "source": "Board 1, Set 6, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_7_3",
+                  "subtopicQNum": 3,
+                  "text": "Classify WBC. Give the functions of basophil and neutrophil.",
+                  "source": "Board 1, Set 9, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_7_4",
+                  "subtopicQNum": 4,
+                  "text": "WBC- Characteristics of neutrophil, eosinophil, basophil.",
+                  "source": "Board 1, Set 13, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Platelets / Thrombocytes",
+              "questions": [
+                {
+                  "id": "q_2_8_1",
+                  "subtopicQNum": 1,
+                  "text": "Substances secreted by platelet. Role of platelet in hemostasis.",
+                  "source": "Board 1, Set 6, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_8_2",
+                  "subtopicQNum": 2,
+                  "text": "Platelet- Normal count and function.",
+                  "source": "Board 1, Set 10, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_8_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the functions of platelet? What do you mean by thrombocytopenic purpura?",
+                  "source": "Board 1, Set 17, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Hemostasis",
+              "questions": [
+                {
+                  "id": "q_2_9_1",
+                  "subtopicQNum": 1,
+                  "text": "What is fibrinolysis? Why blood does not clot inside the blood vessel?",
+                  "source": "Board 1, Set 2, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the essential clotting factors? When does intrinsic pathway take place?",
+                  "source": "Board 1, Set 4, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_3",
+                  "subtopicQNum": 3,
+                  "text": "Steps of blood coagulation. Role of ca+ in blood coagulation.",
+                  "source": "Board 1, Set 11, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_4",
+                  "subtopicQNum": 4,
+                  "text": "Coagulation- Extrinsic pathway.",
+                  "source": "Board 1, Set 13, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_5",
+                  "subtopicQNum": 5,
+                  "text": "Coagulation-Extrinsic pathway.",
+                  "source": "Board 1, Set 14, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_6",
+                  "subtopicQNum": 6,
+                  "text": "Define hemostasis. What are the events of hemostasis?",
+                  "source": "Board 1, Set 15, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_7",
+                  "subtopicQNum": 7,
+                  "text": "Fate of blood clot. Name the test to detect coagulation defect.",
+                  "source": "Board 1, Set 15, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_8",
+                  "subtopicQNum": 8,
+                  "text": "Why blood does not clot inside the vessels?",
+                  "source": "Board 1, Set 16, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_9",
+                  "subtopicQNum": 9,
+                  "text": "What are the Primary clotting factors? What are the vit K dependant clotting factors?",
+                  "source": "Board 1, Set 17, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_10",
+                  "subtopicQNum": 10,
+                  "text": "Anticoagulants: Name some Natural and synthetic anticoagulant.",
+                  "source": "Board 1, Set 19, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_9_11",
+                  "subtopicQNum": 11,
+                  "text": "Differentiate between extrinsic and intrinsic pathway of blood coagulation.",
+                  "source": "Board 1, Set 20, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Bleeding Disorders",
+              "questions": [
+                {
+                  "id": "q_2_10_1",
+                  "subtopicQNum": 1,
+                  "text": "Hemophilia- cause, carrier. When female become the sufferer?",
+                  "source": "Board 1, Set 5, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_10_2",
+                  "subtopicQNum": 2,
+                  "text": "What is normal bleeding and clotting time? List the bleeding and clotting disorders.",
+                  "source": "Board 1, Set 7, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_10_3",
+                  "subtopicQNum": 3,
+                  "text": "A baby girl undergone tooth extraction. After extraction bleeding was not stopped. The girl said that her father has the same problem. What is the name of the condition? Who is normally affected? Why the girl had shown the bleeding tendency?",
+                  "source": "Board 1, Set 9, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_10_4",
+                  "subtopicQNum": 4,
+                  "text": "A baby girl undergone tooth extraction. After extraction bleeding was not stopped. The girl said that her father has the same problem. What is the name of the condition? Who is normally affected? Why the girl had shown the bleeding tendency?",
+                  "source": "Board 1, Set 18, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Blood Group",
+              "questions": [
+                {
+                  "id": "q_2_11_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the blood group systems? Tell the delayed hazards of mismatched blood transfusion.",
+                  "source": "Board 1, Set 4, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_2",
+                  "subtopicQNum": 2,
+                  "text": "What do you mean by Rh-ve person? What is the importance of M and N blood group system?",
+                  "source": "Board 1, Set 7, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_3",
+                  "subtopicQNum": 3,
+                  "text": "Why AB blood group is not called the universal recipient now a days?",
+                  "source": "Board 1, Set 7, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_4",
+                  "subtopicQNum": 4,
+                  "text": "Why O blood group is not called the universal donor now a days? What is the effect on recipients RBC?",
+                  "source": "Board 1, Set 8, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_5",
+                  "subtopicQNum": 5,
+                  "text": "Rh blood group system- Why it is called rhesus blood group system? Effect of mismatched transfusion?",
+                  "source": "Board 1, Set 12, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_6",
+                  "subtopicQNum": 6,
+                  "text": "What is Erythroblastosis fetalis? How it can be prevented and treated?",
+                  "source": "Board 1, Set 15, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_7",
+                  "subtopicQNum": 7,
+                  "text": "What is your blood group? Which blood group antigen and antibody are present in your blood?",
+                  "source": "Board 1, Set 16, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_8",
+                  "subtopicQNum": 8,
+                  "text": "An woman came with her newborn baby with severe yellow coloration and abdominal swelling of the baby. Her blood group is O -ve; baby’s blood group is O +ve and Hb-10gm/dl. What is the possible clinical condition?",
+                  "source": "Board 1, Set 17, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_9",
+                  "subtopicQNum": 9,
+                  "text": "Name the agglutinogen and agglutinins present in the ABO blood group system. What is Rh incompatility ?",
+                  "source": "Board 1, Set 18, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_11_10",
+                  "subtopicQNum": 10,
+                  "text": "Give the Land-Stainer’s law. Explain it with your blood group.",
+                  "source": "Board 1, Set 19, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Blood Transfusion & Its Hazards",
+              "questions": [
+                {
+                  "id": "q_2_12_1",
+                  "subtopicQNum": 1,
+                  "text": "List the diseases transmitted through blood transfusion. How does acute renal shutdown take place?",
+                  "source": "Board 1, Set 1, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_12_2",
+                  "subtopicQNum": 2,
+                  "text": "What happened when a person with blood group O+ve is transfused with blood group A +ve. How acute renal shutdown take place in mismatched blood transfusion?",
+                  "source": "Board 1, Set 3, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_12_3",
+                  "subtopicQNum": 3,
+                  "text": "What is the effect of transfusion of O +ve blood to Ab +ve person on both donor’s and recipient’s RBC?",
+                  "source": "Board 1, Set 6, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_12_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the effect of mismatched blood transfusion?",
+                  "source": "Board 1, Set 9, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_12_5",
+                  "subtopicQNum": 5,
+                  "text": "What happened when a person with blood group O+ve is transfused with blood group A +ve. How acute renal shutdown take place in mismatched blood transfusion?",
+                  "source": "Board 1, Set 11, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_12_6",
+                  "subtopicQNum": 6,
+                  "text": "What happened when a person with blood group O+ve is transfused with blood group A +ve. How acute renal shutdown take place in mismatched blood transfusion?",
+                  "source": "Board 1, Set 12, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_2_12_7",
+                  "subtopicQNum": 7,
+                  "text": "List the diseases transmitted through blood transfusion. Which investigations should be done before blood transfusion?",
+                  "source": "Board 1, Set 14, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 67
+        },
+        {
+          "id": "ch03",
+          "chapterNumber": 3,
+          "title": "CARDIOVASCULAR SYSTEM (CVS)",
+          "paper": "PAPER I",
+          "subtopics": [
+            {
+              "title": "Cardiac Muscle, Junctional Tissues & Cardiac Impulse",
+              "questions": [
+                {
+                  "id": "q_3_1_1",
+                  "subtopicQNum": 1,
+                  "text": "What is functional syncytium? Why atrial and ventricular syncytium are different?",
+                  "source": "Board 1, Set 1, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_2",
+                  "subtopicQNum": 2,
+                  "text": "What is the effect of sympathetic and parasympathetic stimulation in heart?",
+                  "source": "Board 1, Set 1, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_3",
+                  "subtopicQNum": 3,
+                  "text": "Which one is called the pace maker of the heart and why? what is pacemaker potential?",
+                  "source": "Board 1, Set 2, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_4",
+                  "subtopicQNum": 4,
+                  "text": "Difference between action potential of SA node and ventricular muscle.",
+                  "source": "Board 1, Set 3, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_5",
+                  "subtopicQNum": 5,
+                  "text": "Describe Refractory period of cardiac muscle. How does it differ from refractory period of skeletal muscle?",
+                  "source": "Board 1, Set 4, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_6",
+                  "subtopicQNum": 6,
+                  "text": "What are the properties of cardiac muscle? Explain the importance of all or none law and frank starling law.",
+                  "source": "Board 1, Set 5, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_7",
+                  "subtopicQNum": 7,
+                  "text": "Give the rate of impulse generation in SA node, AV node and perkinjee fibre. Why RMP is less negative in SA node?",
+                  "source": "Board 1, Set 6, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_8",
+                  "subtopicQNum": 8,
+                  "text": "What are the laws present in cardiac muscle properties? Describe them.",
+                  "source": "Board 1, Set 7, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_9",
+                  "subtopicQNum": 9,
+                  "text": "What are the conductive tissues of the heart? How impulse is conducted to different parts of heart?",
+                  "source": "Board 1, Set 8, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_10",
+                  "subtopicQNum": 10,
+                  "text": "Differentiate between cardiac muscle action potential and nerve fibre action potential.",
+                  "source": "Board 1, Set 9, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_11",
+                  "subtopicQNum": 11,
+                  "text": "AV nodal delay- Delay time, cause and importance.",
+                  "source": "Board 1, Set 10, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_12",
+                  "subtopicQNum": 12,
+                  "text": "How plateau phase formed in cardiac muscle action potential? What is the importance of plateau phase?",
+                  "source": "Board 1, Set 11, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_13",
+                  "subtopicQNum": 13,
+                  "text": "Differentiate between action potential of SA node and cardiac muscle.",
+                  "source": "Board 1, Set 15, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_1_14",
+                  "subtopicQNum": 14,
+                  "text": "Give the rate of impulse generation in SA node, AV node and perkinjee fibre. Why RMP is less negative in SA node?",
+                  "source": "Board 1, Set 20, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Cardiac Cycle",
+              "questions": [
+                {
+                  "id": "q_3_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the events that occur in ventricular diastole. When and how second hear sound is produced?",
+                  "source": "Board 1, Set 2, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_2_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the events that occur in ventricular systole. When and how first heart sound is produced?",
+                  "source": "Board 1, Set 7, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_2_3",
+                  "subtopicQNum": 3,
+                  "text": "What changes happen in volume and pressure during isometric contraction and isometric relaxation period?",
+                  "source": "Board 1, Set 12, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Cardiac cycle-definition, duration , changes that occur during cardiac cycle.",
+                  "source": "Board 1, Set 13, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Heart Sounds",
+              "questions": [
+                {
+                  "id": "q_3_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Heart sound-types, when and how produced . which are audible heart sounds? How can we hear the non-audible heart sound?",
+                  "source": "Board 1, Set 3, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Hemodynamics - Cardiac Output",
+              "questions": [
+                {
+                  "id": "q_3_4_1",
+                  "subtopicQNum": 1,
+                  "text": "CO- Definition, normal amount, Determining factors.",
+                  "source": "Board 1, Set 4, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_4_2",
+                  "subtopicQNum": 2,
+                  "text": "What is cardiac output? How CO is measured by Fick’s principle?",
+                  "source": "Board 1, Set 20, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Venous Return",
+              "questions": [
+                {
+                  "id": "q_3_5_1",
+                  "subtopicQNum": 1,
+                  "text": "Venous return- definition, amount and factors affecting venous return.",
+                  "source": "Board 1, Set 10, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "SV, EDV, ESV",
+              "questions": [
+                {
+                  "id": "q_3_6_1",
+                  "subtopicQNum": 1,
+                  "text": "What is stroke volume? What is the amount of stroke volume? How can you calculate stroke volume?",
+                  "source": "Board 1, Set 1, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_6_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the volumes of heart? What is EDV and ESV?",
+                  "source": "Board 1, Set 14, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Blood Pressure & Its Regulation",
+              "questions": [
+                {
+                  "id": "q_3_7_1",
+                  "subtopicQNum": 1,
+                  "text": "What is peripheral resistance? Which factors affect peripheral resistance?",
+                  "source": "Board 1, Set 3, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_7_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the blood pressure regulatory mechanisms?",
+                  "source": "Board 1, Set 9, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_7_3",
+                  "subtopicQNum": 3,
+                  "text": "Tell the location of baroreceptors. Describe the baroreceptor feedback mechanism.",
+                  "source": "Board 1, Set 13, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_7_4",
+                  "subtopicQNum": 4,
+                  "text": "Define blood pressure? How blood pressure is regulated by short term mechanism?",
+                  "source": "Board 1, Set 15, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_7_5",
+                  "subtopicQNum": 5,
+                  "text": "Describe the renin-angiotensin-aldosterone mechanism.",
+                  "source": "Board 1, Set 17, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_7_6",
+                  "subtopicQNum": 6,
+                  "text": "Blood pressure-Definition, types. Normal value.",
+                  "source": "Board 1, Set 19, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Heart Rate",
+              "questions": [
+                {
+                  "id": "q_3_8_1",
+                  "subtopicQNum": 1,
+                  "text": "Heart rate- normal value. Factors affecting heart rate.",
+                  "source": "Board 1, Set 6, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_8_2",
+                  "subtopicQNum": 2,
+                  "text": "How emotion affects heart rate? How heart rate is regulated?",
+                  "source": "Board 1, Set 11, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_8_3",
+                  "subtopicQNum": 3,
+                  "text": "Bradycardia-Definition and causes.",
+                  "source": "Board 1, Set 12, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_8_4",
+                  "subtopicQNum": 4,
+                  "text": "Tachycardia- Definition and causes.",
+                  "source": "Board 1, Set 18, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "ECG",
+              "questions": [
+                {
+                  "id": "q_3_9_1",
+                  "subtopicQNum": 1,
+                  "text": "What is ECG? Which information we get from an ECG?",
+                  "source": "Board 1, Set 8, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_9_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the waves of ECG. Whaat is the importance of PR interval?",
+                  "source": "Board 1, Set 13, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_9_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the waves and intervals of ECG?",
+                  "source": "Board 1, Set 16, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_9_4",
+                  "subtopicQNum": 4,
+                  "text": "What information can we get from ECG. How can you calculate heart rate from ECG?",
+                  "source": "Board 1, Set 17, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Heart Block",
+              "questions": [
+                {
+                  "id": "q_3_10_1",
+                  "subtopicQNum": 1,
+                  "text": "What is ventricular escape? How it occurs? What is stoke-adams syndrome?",
+                  "source": "Board 1, Set 14, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_10_2",
+                  "subtopicQNum": 2,
+                  "text": "What will happen if strong vagal stimulation is given to the heart? What is ventricular escape?",
+                  "source": "Board 1, Set 15, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Physics of Blood Flow & Blood Vessels",
+              "questions": [
+                {
+                  "id": "q_3_11_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the types of blood flow? Factors affecting blood flow.",
+                  "source": "Board 1, Set 5, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_11_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the types of blood flow? Relation of blood flow with pressure difference and vessel diameter.",
+                  "source": "Board 1, Set 10, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_11_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the types of blood flow? Factors affecting blood flow.",
+                  "source": "Board 1, Set 11, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_11_4",
+                  "subtopicQNum": 4,
+                  "text": "Classify blood vessels with example. Which one is the resistance vessels? why?",
+                  "source": "Board 1, Set 16, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Shock",
+              "questions": [
+                {
+                  "id": "q_3_12_1",
+                  "subtopicQNum": 1,
+                  "text": "Shock-definition, types, compensatory mechanism of shock.",
+                  "source": "Board 1, Set 8, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_12_2",
+                  "subtopicQNum": 2,
+                  "text": "A 30 years old patient came with history of road traffic accident and blood loss. On examination, he was pale; BP-70/40mmHg; pulse- 110 beats/min. What is the possible clinical condition?",
+                  "source": "Board 1, Set 15, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_3_12_3",
+                  "subtopicQNum": 3,
+                  "text": "Causes of hypovolumic shock. What are the stages of shock?",
+                  "source": "Board 1, Set 18, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Exercise & Circulatory Changes",
+              "questions": [
+                {
+                  "id": "q_3_13_1",
+                  "subtopicQNum": 1,
+                  "text": "Effect of exercise on CVS.",
+                  "source": "Board 1, Set 19, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 48
+        },
+        {
+          "id": "ch04",
+          "chapterNumber": 4,
+          "title": "RESPIRATORY SYSTEM",
+          "paper": "PAPER I",
+          "subtopics": [
+            {
+              "title": "Pulmonary Ventilation",
+              "questions": [
+                {
+                  "id": "q_4_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the factors that prevent lung collapse. What is the composition of surfactant?",
+                  "source": "Board 1, Set 1, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_2",
+                  "subtopicQNum": 2,
+                  "text": "A preterm baby boy born before 28 weeks of gestation and presents with respiratory distress within 1st hour of birth. On examination there is fast breathing, reduced oxygen saturation (<90%) and he requires ventilator support. a) What can be the possible diagnosis? b) What is the possible cause of this disease?",
+                  "source": "Board 1, Set 2, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the muscles of forceful inspiration and expiration?",
+                  "source": "Board 1, Set 3, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the muscles of forceful inspiration and expiration?",
+                  "source": "Board 1, Set 5, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_5",
+                  "subtopicQNum": 5,
+                  "text": "Name the pressure related with respiration. What is lung compliance?",
+                  "source": "Board 1, Set 9, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_6",
+                  "subtopicQNum": 6,
+                  "text": "What will happen if strong vagal stimulation is given to the heart? What is the effect of sympathetic and parasympathetic stimulus on bronchus?",
+                  "source": "Board 1, Set 13, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_7",
+                  "subtopicQNum": 7,
+                  "text": "What is normal breathing rate? what are the types of ventilation?",
+                  "source": "Board 1, Set 16, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_8",
+                  "subtopicQNum": 8,
+                  "text": "A preterm baby boy born before 28 weeks of gestation and presents with respiratory distress within 1st hour of birth. On examination there is fast breathing, reduced oxygen saturation (<90%) and he requires ventilator support. a) What can be the possible diagnosis? b) What is the possible cause of this disease?",
+                  "source": "Board 1, Set 16, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_9",
+                  "subtopicQNum": 9,
+                  "text": "Respiration-Definition, types, phases.",
+                  "source": "Board 1, Set 17, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_10",
+                  "subtopicQNum": 10,
+                  "text": "Factors that prevent lung collapse. Why intrapleural pressure is negative?",
+                  "source": "Board 1, Set 17, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_1_11",
+                  "subtopicQNum": 11,
+                  "text": "A preterm baby boy born before 28 weeks of gestation and presents with respiratory distress within 1st hour of birth. On examination there is fast breathing, reduced oxygen saturation (<90%) and he requires ventilator support. a) What can be the possible diagnosis? b) What is the possible cause of this disease?",
+                  "source": "Board 1, Set 20, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Pulmonary Volumes and Capacities",
+              "questions": [
+                {
+                  "id": "q_4_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Dead space- amount, types, importance.",
+                  "source": "Board 1, Set 4, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_2_2",
+                  "subtopicQNum": 2,
+                  "text": "What is the significance of residual volume and tidal volume?",
+                  "source": "Board 1, Set 7, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_2_3",
+                  "subtopicQNum": 3,
+                  "text": "What is vital capacity? On which factors vital capacity depends?",
+                  "source": "Board 1, Set 8, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_2_4",
+                  "subtopicQNum": 4,
+                  "text": "What is vital capacity? On which factors vital capacity depends?",
+                  "source": "Board 1, Set 10, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_2_5",
+                  "subtopicQNum": 5,
+                  "text": "What is the significance of residual volume? What is inspiratory ramp signal?",
+                  "source": "Board 1, Set 18, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_2_6",
+                  "subtopicQNum": 6,
+                  "text": "What is the importance of dead space? What’s your physiological dead space air volume?",
+                  "source": "Board 1, Set 19, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Gas Exchange in the Lungs",
+              "questions": [
+                {
+                  "id": "q_4_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Respiratory membrane- layers. Factors affecting the diffusion of gases through the membrane.",
+                  "source": "Board 1, Set 1, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_3_2",
+                  "subtopicQNum": 2,
+                  "text": "What is respiratory unit? Components.",
+                  "source": "Board 1, Set 7, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_3_3",
+                  "subtopicQNum": 3,
+                  "text": "What is the PO2 in arterial and venous blood? What are the parts of O2-Hb dissociation curve?",
+                  "source": "Board 1, Set 14, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_3_4",
+                  "subtopicQNum": 4,
+                  "text": "Respiratory membrane- layers. Factors affecting the diffusion of gases through the membrane.",
+                  "source": "Board 1, Set 20, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Transport of O2",
+              "questions": [
+                {
+                  "id": "q_4_4_1",
+                  "subtopicQNum": 1,
+                  "text": "How O2 is transported in the blood? What do you mean by p50?",
+                  "source": "Board 1, Set 2, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_4_2",
+                  "subtopicQNum": 2,
+                  "text": "What is Bohr effect and double Bohr effect?",
+                  "source": "Board 1, Set 3, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_4_3",
+                  "subtopicQNum": 3,
+                  "text": "What is Oxy-Hb dissociation curve? What are the factors that shifts the curve to left?",
+                  "source": "Board 1, Set 6, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_4_4",
+                  "subtopicQNum": 4,
+                  "text": "What do you mean by Hb saturation? What is P50.",
+                  "source": "Board 1, Set 11, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_4_5",
+                  "subtopicQNum": 5,
+                  "text": "What is Bohr effect and double Bohr effect?",
+                  "source": "Board 1, Set 14, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Transport of CO2",
+              "questions": [
+                {
+                  "id": "q_4_5_1",
+                  "subtopicQNum": 1,
+                  "text": "What is the percentage of dissolved form of CO2? Why dissolved form is important?",
+                  "source": "Board 1, Set 2, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_5_2",
+                  "subtopicQNum": 2,
+                  "text": "What is Haldane effect? Where and Why it occurs?",
+                  "source": "Board 1, Set 4, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_5_3",
+                  "subtopicQNum": 3,
+                  "text": "How CO2 is transported in the blood? What is chloride shift mechanism?",
+                  "source": "Board 1, Set 9, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_5_4",
+                  "subtopicQNum": 4,
+                  "text": "What do you mean by chloride shift? What is its importance?",
+                  "source": "Board 1, Set 10, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_5_5",
+                  "subtopicQNum": 5,
+                  "text": "How CO2 is transported in the blood? What do you mean by reverse chloride shift?",
+                  "source": "Board 1, Set 13, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Regulation of Respiration",
+              "questions": [
+                {
+                  "id": "q_4_6_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the factors which cause stimulation of inspiratory centers. Name the chemoreceptors involved in regulation of respiration.",
+                  "source": "Board 1, Set 8, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_6_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the respiratory centers with their location and functions.",
+                  "source": "Board 1, Set 12, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_6_3",
+                  "subtopicQNum": 3,
+                  "text": "Chemical regulation of respiration.",
+                  "source": "Board 1, Set 15, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_6_4",
+                  "subtopicQNum": 4,
+                  "text": "Respiratory centres and neural regulation of respiration.",
+                  "source": "Board 1, Set 20, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Hypoxia & O2 Therapy & Environmental Physiology",
+              "questions": [
+                {
+                  "id": "q_4_7_1",
+                  "subtopicQNum": 1,
+                  "text": "A noob mountain climber suddenly ascends 10,000feet and develop symptoms of hypoxia. What should he do to overcome the situation? What are the changes in the body when climbers adopt the body in high altitude?",
+                  "source": "Board 1, Set 10, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_7_2",
+                  "subtopicQNum": 2,
+                  "text": "What is decompression sickness?",
+                  "source": "Board 1, Set 11, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_7_3",
+                  "subtopicQNum": 3,
+                  "text": "What is hypoxia? in which type O2 therapy is beneficial?",
+                  "source": "Board 1, Set 12, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_7_4",
+                  "subtopicQNum": 4,
+                  "text": "Define and classify hypoxia. In which of them O2 therapy is not effective at all?",
+                  "source": "Board 1, Set 16, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_7_5",
+                  "subtopicQNum": 5,
+                  "text": "Acclimatization---Definition and the changes.",
+                  "source": "Board 1, Set 19, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Lung Function Tests & Respiratory Insufficiency",
+              "questions": [
+                {
+                  "id": "q_4_8_1",
+                  "subtopicQNum": 1,
+                  "text": "What is FEV1? Why is its importance?",
+                  "source": "Board 1, Set 5, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_8_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the respiratory function tests?",
+                  "source": "Board 1, Set 6, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_8_3",
+                  "subtopicQNum": 3,
+                  "text": "A 50 years old man came with shortness of breath, cough and chest pain. His FEV1/FVC ratio is 90%. What may be the possible clinical condition?",
+                  "source": "Board 1, Set 13, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_8_4",
+                  "subtopicQNum": 4,
+                  "text": "What is FEV1? Why is its importance?",
+                  "source": "Board 1, Set 18, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_4_8_5",
+                  "subtopicQNum": 5,
+                  "text": "A 50 years old smoker came with difficulty in breathing. His FEV1/FVC is 60%. What is the possible type of disease?",
+                  "source": "Board 1, Set 19, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 45
+        },
+        {
+          "id": "ch05",
+          "chapterNumber": 5,
+          "title": "ALIMENTARY SYSTEM",
+          "paper": "PAPER I",
+          "subtopics": [
+            {
+              "title": "Local Hormones of GIT",
+              "questions": [
+                {
+                  "id": "q_5_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Local hormones Of GIT- functions of secretin, gastrin.",
+                  "source": "Board 1, Set 5, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_1_2",
+                  "subtopicQNum": 2,
+                  "text": "Local hormones of GIT-functions of CCK, gastrin.",
+                  "source": "Board 1, Set 15, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Digestive Juices (Saliva, Gastric Juice, Pancreatic Juice, Succus Entericus)",
+              "questions": [
+                {
+                  "id": "q_5_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the enzymes present in saliva. How mucus protects gastric epithelium from auto digestion?",
+                  "source": "Board 1, Set 1, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_2_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the advantages of high acidity in the stomach?",
+                  "source": "Board 1, Set 4, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_2_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the functions of saliva?",
+                  "source": "Board 1, Set 6, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Saliva- Mechanical function, regulation of secretion.",
+                  "source": "Board 1, Set 10, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_2_5",
+                  "subtopicQNum": 5,
+                  "text": "What are the advantages of high acidity in the stomach?",
+                  "source": "Board 1, Set 17, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Propulsion & Mixing of Food in the Alimentary Tract",
+              "questions": [
+                {
+                  "id": "q_5_3_1",
+                  "subtopicQNum": 1,
+                  "text": "What is peristalsis? What are the types of innervations of gut?",
+                  "source": "Board 1, Set 2, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_2",
+                  "subtopicQNum": 2,
+                  "text": "What is the effect of sympathetic stimulation on the gut?",
+                  "source": "Board 1, Set 3, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_3",
+                  "subtopicQNum": 3,
+                  "text": "What is slow wave and spike potential? which one is true action potential?",
+                  "source": "Board 1, Set 9, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_4",
+                  "subtopicQNum": 4,
+                  "text": "What is BER? difference between slow wave and spike potential.",
+                  "source": "Board 1, Set 12, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_5",
+                  "subtopicQNum": 5,
+                  "text": "What are the effects of para sympathetic stimulation on the gut?",
+                  "source": "Board 1, Set 16, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_6",
+                  "subtopicQNum": 6,
+                  "text": "Peristalsis- site, mechanism.",
+                  "source": "Board 1, Set 20, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Function of stomach. Effect of gastrectomy.",
+                  "source": "Board 1, Set 8, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_2",
+                  "subtopicQNum": 2,
+                  "text": "Function of stomach. Effect of gastrectomy.",
+                  "source": "Board 1, Set 11, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_3",
+                  "subtopicQNum": 3,
+                  "text": "What is Law of gut? What are the movements of Stomach?",
+                  "source": "Board 1, Set 18, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_4",
+                  "subtopicQNum": 4,
+                  "text": "Gastric emptying- stimulating and inhibiting factors.",
+                  "source": "Board 1, Set 19, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the basic movements of GIT? List the movements of small intestine.",
+                  "source": "Board 1, Set 7, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_1",
+                  "subtopicQNum": 1,
+                  "text": "What is the mechanism of haustration?",
+                  "source": "Board 1, Set 13, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_5_3_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the movements of large gut?",
+                  "source": "Board 1, Set 14, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 20
+        }
+      ]
+    },
+    {
+      "paper": "PAPER II",
+      "chapters": [
+        {
+          "id": "ch06",
+          "chapterNumber": 6,
+          "title": "RENAL PHYSIOLOGY",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "Structure & Functions of the Kidneys",
+              "questions": [
+                {
+                  "id": "q_6_1_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the functions of the juxtaglomerular apparatus?",
+                  "source": "Board 2, Set 1, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_2",
+                  "subtopicQNum": 2,
+                  "text": "What is the juxtaglomerular apparatus? What is the normal urinary output?",
+                  "source": "Board 2, Set 3, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_3",
+                  "subtopicQNum": 3,
+                  "text": "Tell the endocrine functions of kidney.",
+                  "source": "Board 2, Set 5, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the types of nephron? What are the parts of the nephron?",
+                  "source": "Board 2, Set 8, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_5",
+                  "subtopicQNum": 5,
+                  "text": "What are the layers of Bowman’s capsule? What are podocytes?",
+                  "source": "Board 2, Set 9, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_6",
+                  "subtopicQNum": 6,
+                  "text": "What are the functions of the kidney?",
+                  "source": "Board 2, Set 10, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_7",
+                  "subtopicQNum": 7,
+                  "text": "Define nephron. How many nephrons are present in each kidney?",
+                  "source": "Board 2, Set 11, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_8",
+                  "subtopicQNum": 8,
+                  "text": "What are the function of glomerular membrane?",
+                  "source": "Board 2, Set 13, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_9",
+                  "subtopicQNum": 9,
+                  "text": "Tell the functional differences between cortical and medullary nephron.",
+                  "source": "Board 2, Set 13, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_1_10",
+                  "subtopicQNum": 10,
+                  "text": "Name the hormones acting on kidney.",
+                  "source": "Board 2, Set 20, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Renal Blood Flow",
+              "questions": [
+                {
+                  "id": "q_6_2_1",
+                  "subtopicQNum": 1,
+                  "text": "What is autoregulation? What are the mechanisms involved in renal autoregulation?",
+                  "source": "Board 2, Set 1, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_2_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the special features (peculiarities) of renal circulation?",
+                  "source": "Board 2, Set 2, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_2_3",
+                  "subtopicQNum": 3,
+                  "text": "Difference between glomerular and peritubular capillary.",
+                  "source": "Board 2, Set 9, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_2_4",
+                  "subtopicQNum": 4,
+                  "text": "What will happen to renal function if there is no autoregulation?",
+                  "source": "Board 2, Set 15, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_2_5",
+                  "subtopicQNum": 5,
+                  "text": "What are the functions of angiotensin-II?",
+                  "source": "Board 2, Set 21, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_2_6",
+                  "subtopicQNum": 6,
+                  "text": "What is autoregulation? What are the mechanisms involved in renal autoregulation?",
+                  "source": "Board 2, Set 21, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Glomerular Filtration",
+              "questions": [
+                {
+                  "id": "q_6_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the basic process of urine formation. Why glomerular filtration is called ultrafiltration?",
+                  "source": "Board 2, Set 2, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_2",
+                  "subtopicQNum": 2,
+                  "text": "What is filtration fraction? its normal value.",
+                  "source": "Board 2, Set 4, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_3",
+                  "subtopicQNum": 3,
+                  "text": "What is GFR? Why is inulin chosen for measurement of GFR?",
+                  "source": "Board 2, Set 6, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_4",
+                  "subtopicQNum": 4,
+                  "text": "If the capillary hydrostatic pressure is 65mmHg, capillary osmotic pressure is 32 mmHg, Bowman’s capsular hydrostatic pressure is 25 mmHg and Bowman’s capsular colloid osmotic pressure is 05 mmHg. What will be the net filtration pressure?",
+                  "source": "Board 2, Set 12, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_5",
+                  "subtopicQNum": 5,
+                  "text": "A 35 years male presented with complaints of back pain, cloudy urine, burning sensation of micturition. His physician diagnosed him as a case of hydronephrosis due to left ureteric stone after investigation. What will be the effect on GFR here? Enumerate the factor that decrease GFR?",
+                  "source": "Board 2, Set 16, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_6",
+                  "subtopicQNum": 6,
+                  "text": "Name the factors affecting GFR.",
+                  "source": "Board 2, Set 18, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_7",
+                  "subtopicQNum": 7,
+                  "text": "What is the composition of glomerular filtrate?",
+                  "source": "Board 2, Set 20, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_3_8",
+                  "subtopicQNum": 8,
+                  "text": "What is the normal value of GFR? What is filtration fraction?",
+                  "source": "Board 2, Set 22, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Tubular Reabsorption & Secretion",
+              "questions": [
+                {
+                  "id": "q_6_4_1",
+                  "subtopicQNum": 1,
+                  "text": "How is water reabsorbed from renal tubules?",
+                  "source": "Board 2, Set 1, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_2",
+                  "subtopicQNum": 2,
+                  "text": "How does Na+ reabsorption occur in different parts of renal tubule?",
+                  "source": "Board 2, Set 4, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_3",
+                  "subtopicQNum": 3,
+                  "text": "What is the difference between obligatory and facultative water reabsorption.",
+                  "source": "Board 2, Set 6, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_4",
+                  "subtopicQNum": 4,
+                  "text": "What is tubular reabsorption? Which substances are completely reabsorbed?",
+                  "source": "Board 2, Set 7, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_5",
+                  "subtopicQNum": 5,
+                  "text": "Which part of the Loop of Henle is more permeable to water?",
+                  "source": "Board 2, Set 9, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_6",
+                  "subtopicQNum": 6,
+                  "text": "In the absence of ADH, the greatest fraction of filtered water is reabsorbed in which part of nephron?",
+                  "source": "Board 2, Set 10, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_7",
+                  "subtopicQNum": 7,
+                  "text": "Name the substances reabsorbed in the proximal convoluted tubule.",
+                  "source": "Board 2, Set 12, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_8",
+                  "subtopicQNum": 8,
+                  "text": "Name the substances reabsorbed in the loop of Henle.",
+                  "source": "Board 2, Set 13, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_9",
+                  "subtopicQNum": 9,
+                  "text": "Name the substances reabsorbed in the loop of Henle.",
+                  "source": "Board 2, Set 14, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_10",
+                  "subtopicQNum": 10,
+                  "text": "Define plasma load and tubular load.",
+                  "source": "Board 2, Set 14, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_11",
+                  "subtopicQNum": 11,
+                  "text": "Name the substances reabsorbed in the loop of Henle.",
+                  "source": "Board 2, Set 15, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_12",
+                  "subtopicQNum": 12,
+                  "text": "What is plasma load? Calculate tubular load of glucose when blood glucose level 250 mg/dl.",
+                  "source": "Board 2, Set 15, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_13",
+                  "subtopicQNum": 13,
+                  "text": "Name the substances reabsorbed passively from renal tubules.",
+                  "source": "Board 2, Set 16, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_14",
+                  "subtopicQNum": 14,
+                  "text": "What is Urea cycle?",
+                  "source": "Board 2, Set 16, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_15",
+                  "subtopicQNum": 15,
+                  "text": "What is the tubular maximum (Tm)?",
+                  "source": "Board 2, Set 17, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_16",
+                  "subtopicQNum": 16,
+                  "text": "What are the mechanisms involved in tubular reabsorption?",
+                  "source": "Board 2, Set 17, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_17",
+                  "subtopicQNum": 17,
+                  "text": "Tell the functional differences between descending and ascending limb of loop of Henle.",
+                  "source": "Board 2, Set 18, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_18",
+                  "subtopicQNum": 18,
+                  "text": "Tell the functional differences between descending and ascending limb of loop of Henle.",
+                  "source": "Board 2, Set 19, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_19",
+                  "subtopicQNum": 19,
+                  "text": "What is proteinuria, glycosuria?",
+                  "source": "Board 2, Set 20, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_4_20",
+                  "subtopicQNum": 20,
+                  "text": "How glucose reabsorption does occurs in kidney tubule?",
+                  "source": "Board 2, Set 22, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Formation of Urine",
+              "questions": [
+                {
+                  "id": "q_6_5_1",
+                  "subtopicQNum": 1,
+                  "text": "Why the loop of Henle is called a counter-current multiplier?",
+                  "source": "Board 2, Set 3, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_2",
+                  "subtopicQNum": 2,
+                  "text": "Which hormone stimulates facilitated diffusion of urea at the inner medullary collecting duct?",
+                  "source": "Board 2, Set 3, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the factors, which determine the concentration of urine?",
+                  "source": "Board 2, Set 7, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_4",
+                  "subtopicQNum": 4,
+                  "text": "What are the special features of vasa recta, which help it to act as a counter-current exchanger?",
+                  "source": "Board 2, Set 8, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_5",
+                  "subtopicQNum": 5,
+                  "text": "Why vasa recta is called a counter-current exchanger?",
+                  "source": "Board 2, Set 10, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_6",
+                  "subtopicQNum": 6,
+                  "text": "How does the final concentration of urine occur?",
+                  "source": "Board 2, Set 11, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_7",
+                  "subtopicQNum": 7,
+                  "text": "What is a counter-current system? Name the divisions of the counter-current system in the kidney.",
+                  "source": "Board 2, Set 12, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_8",
+                  "subtopicQNum": 8,
+                  "text": "What is obligatory urine volume?",
+                  "source": "Board 2, Set 19, Q1",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_5_9",
+                  "subtopicQNum": 9,
+                  "text": "What is anuria, oliguria and polyuria? Mention two causes.",
+                  "source": "Board 2, Set 21, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Acidification of Urine",
+              "questions": [
+                {
+                  "id": "q_6_6_1",
+                  "subtopicQNum": 1,
+                  "text": "How are the hydrogen ions secreted in renal tubules?",
+                  "source": "Board 2, Set 14, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_6_2",
+                  "subtopicQNum": 2,
+                  "text": "How is urine acidified?",
+                  "source": "Board 2, Set 16, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Diuresis",
+              "questions": [
+                {
+                  "id": "q_6_7_1",
+                  "subtopicQNum": 1,
+                  "text": "What is the difference between osmotic and water diuresis.",
+                  "source": "Board 2, Set 5, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Renal Function Test",
+              "questions": [
+                {
+                  "id": "q_6_8_1",
+                  "subtopicQNum": 1,
+                  "text": "Give the clinical importance of renal function test?",
+                  "source": "Board 2, Set 11, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_8_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the important renal function tests.",
+                  "source": "Board 2, Set 18, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_8_3",
+                  "subtopicQNum": 3,
+                  "text": "Why is serum creatinine level an important index than others in assessing kidney function?",
+                  "source": "Board 2, Set 22, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Renal Clearance",
+              "questions": [
+                {
+                  "id": "q_6_9_1",
+                  "subtopicQNum": 1,
+                  "text": "State the rate of clearance of creatinine, inulin, PAH, urea and glucose.",
+                  "source": "Board 2, Set 2, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_9_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the substances used to measure glomerular filtration rate and renal plasma flow by plasma clearance.",
+                  "source": "Board 2, Set 6, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_9_3",
+                  "subtopicQNum": 3,
+                  "text": "Name the Substances used to measure GFR.",
+                  "source": "Board 2, Set 7, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_9_4",
+                  "subtopicQNum": 4,
+                  "text": "Name the substances used to measure glomerular filtration rate and renal plasma flow by plasma clearance.",
+                  "source": "Board 2, Set 8, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_9_5",
+                  "subtopicQNum": 5,
+                  "text": "Why is inulin chosen for measurement of GFR?",
+                  "source": "Board 2, Set 12, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_9_6",
+                  "subtopicQNum": 6,
+                  "text": "Give the use of different plasma clearance value.",
+                  "source": "Board 2, Set 17, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Micturition",
+              "questions": [
+                {
+                  "id": "q_6_10_1",
+                  "subtopicQNum": 1,
+                  "text": "What is automatic bladder?",
+                  "source": "Board 2, Set 4, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_10_2",
+                  "subtopicQNum": 2,
+                  "text": "Trace the pathway for micturition reflex.",
+                  "source": "Board 2, Set 5, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_10_3",
+                  "subtopicQNum": 3,
+                  "text": "A ship worker suddenly fall from height and get injured at sacral region. After that he become of urine with passage of urine drop by drop. What is the name and cause of the condition the person develop? What may be the other condition where this type of feature can develop?",
+                  "source": "Board 2, Set 10, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_10_4",
+                  "subtopicQNum": 4,
+                  "text": "A ship worker suddenly fall from height and get injured at sacral region. After that he become of urine with passage of urine drop by drop. What is the name and cause of the condition the person develop? What may be the other condition where this type of feature can develop?",
+                  "source": "Board 2, Set 11, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_10_5",
+                  "subtopicQNum": 5,
+                  "text": "What are the abnormalities of micturition? State the effects of sensory denervation of urinary bladder?",
+                  "source": "Board 2, Set 19, Q2",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_6_10_6",
+                  "subtopicQNum": 6,
+                  "text": "A ship worker suddenly fall from height and get injured at sacral region. After that he become of urine with passage of urine drop by drop. What is the name and cause of the condition the person develop? What may be the other condition where this type of feature can develop?",
+                  "source": "Board 2, Set 21, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 71
+        },
+        {
+          "id": "ch07",
+          "chapterNumber": 7,
+          "title": "BODY FLUID & ELECTROLYTES",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "General Questions & Calculations",
+              "questions": [
+                {
+                  "id": "q_7_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Net filtration pressure calculation.",
+                  "source": "Board 2, Set 12, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_7_1_2",
+                  "subtopicQNum": 2,
+                  "text": "Calculation of tubular load of glucose (at 250 mg/dl blood glucose).",
+                  "source": "Board 2, Set 15, Q3",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 2
+        },
+        {
+          "id": "ch08",
+          "chapterNumber": 8,
+          "title": "ENDOCRINOLOGY",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "Introduction & General Hormone Actions",
+              "questions": [
+                {
+                  "id": "q_8_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the endocrine glands. What is paracrine?",
+                  "source": "Board 2, Set 1, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_2",
+                  "subtopicQNum": 2,
+                  "text": "How tyrosine derivative hormones act?",
+                  "source": "Board 2, Set 11, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_3",
+                  "subtopicQNum": 3,
+                  "text": "How tyrosin derivative hormones act?",
+                  "source": "Board 2, Set 17, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_4",
+                  "subtopicQNum": 4,
+                  "text": "Hormone - Definition, chemical classification with example.",
+                  "source": "Board 2, Set 18, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_5",
+                  "subtopicQNum": 5,
+                  "text": "What is up regulation and down regulation?",
+                  "source": "Board 2, Set 19, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_6",
+                  "subtopicQNum": 6,
+                  "text": "How Steroid hormone act?",
+                  "source": "Board 2, Set 20, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_7",
+                  "subtopicQNum": 7,
+                  "text": "How protein hormones act? Example of some protein hormone.",
+                  "source": "Board 2, Set 21, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_1_8",
+                  "subtopicQNum": 8,
+                  "text": "How tyrosin derivative hormones act?",
+                  "source": "Board 2, Set 22, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Pituitary Hormones (Including Hypothalamic Connections)",
+              "questions": [
+                {
+                  "id": "q_8_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Functions of oxytocin and ADH.",
+                  "source": "Board 2, Set 1, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_2",
+                  "subtopicQNum": 2,
+                  "text": "Growth hormone: Action on bone and cartilage.",
+                  "source": "Board 2, Set 3, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_3",
+                  "subtopicQNum": 3,
+                  "text": "Connection of pituitary with the hypothalamus. Effects if connection is lost.",
+                  "source": "Board 2, Set 4, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Pituitary gland: parts, secretion.",
+                  "source": "Board 2, Set 5, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_5",
+                  "subtopicQNum": 5,
+                  "text": "Growth hormone- Effect of hyper secretion of growth hormone. Features of acromegaly.",
+                  "source": "Board 2, Set 6, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_6",
+                  "subtopicQNum": 6,
+                  "text": "Secretions of posterior pituitary gland. Functions of oxytocin.",
+                  "source": "Board 2, Set 12, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_7",
+                  "subtopicQNum": 7,
+                  "text": "Secretions of posterior pituitary gland. Functions of oxytocin.",
+                  "source": "Board 2, Set 15, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_2_8",
+                  "subtopicQNum": 8,
+                  "text": "Growth hormone: Function, why called ketogenic hormone.",
+                  "source": "Board 2, Set 20, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Thyroid Hormones",
+              "questions": [
+                {
+                  "id": "q_8_3_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the Thyroid function test and how to interpret it?",
+                  "source": "Board 2, Set 1, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_2",
+                  "subtopicQNum": 2,
+                  "text": "How iodide is trapped? Difference between T3 and T4.",
+                  "source": "Board 2, Set 3, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_3",
+                  "subtopicQNum": 3,
+                  "text": "Why atherosclerosis occurs in hypothyroidism? Effect of thyroid hormone on CVS.",
+                  "source": "Board 2, Set 6, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_4",
+                  "subtopicQNum": 4,
+                  "text": "Two 10 years old dwarf male child come to you. You extend the hand, one shake with you but another one could not understand your act and have a apathic look. What is the condition of the second child? Give the other features of the condition.",
+                  "source": "Board 2, Set 6, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_5",
+                  "subtopicQNum": 5,
+                  "text": "Effect of Hypo function of thyroid. Features of cretinism.",
+                  "source": "Board 2, Set 7, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_6",
+                  "subtopicQNum": 6,
+                  "text": "Source of iodine? Daily requirement of iodine. How iodine is trapped?",
+                  "source": "Board 2, Set 8, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_7",
+                  "subtopicQNum": 7,
+                  "text": "Why atherosclerosis occurs in hypothyroidism? Effect of thyroid hormone on CVS.",
+                  "source": "Board 2, Set 9, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_8",
+                  "subtopicQNum": 8,
+                  "text": "Goiter - Causes, types. Features of myxedema.",
+                  "source": "Board 2, Set 10, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_9",
+                  "subtopicQNum": 9,
+                  "text": "Thyroid hormone- Steps of synthesis. Effect of thyroid hormone on CVS and CNS.",
+                  "source": "Board 2, Set 10, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_10",
+                  "subtopicQNum": 10,
+                  "text": "A 40 years old female presented with weight gain of 6kg in last 6 months despite loss of appetite. She feels cold in hot weather. What will be the possible diagnosis? Write the functions of the related hormone.",
+                  "source": "Board 2, Set 13, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_11",
+                  "subtopicQNum": 11,
+                  "text": "Thyroid hormone- Steps of synthesis. Effect of thyroid hormone on CNS and GIT.",
+                  "source": "Board 2, Set 19, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_3_12",
+                  "subtopicQNum": 12,
+                  "text": "Two 10 years old dwarf male child come to you. You extend the hand, one shake with you but another one could not understand your act and have an apathic look. What is the condition of the second child? Give the other features of the condition.",
+                  "source": "Board 2, Set 19, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Parathyroid Hormones, Calcium Homeostasis, Hypocalcemia & Tetany",
+              "questions": [
+                {
+                  "id": "q_8_4_1",
+                  "subtopicQNum": 1,
+                  "text": "A 20 years lactating women always cover herself strictly came to the female doctor with severe body ache, weakness, tiredness. She informed the doctor that she take calcium supplement regularly. What may be the cause? What is importance of sunlight in our life.",
+                  "source": "Board 2, Set 1, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_2",
+                  "subtopicQNum": 2,
+                  "text": "A 20 years lactating women always cover herself strictly came to the female doctor with severe body ache, weakness, tiredness. She informed the doctor that she take calcium supplement regularly. What may be the cause? What is importance of sunlight in our life.",
+                  "source": "Board 2, Set 2, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_3",
+                  "subtopicQNum": 3,
+                  "text": "A 6 months baby was brought to the pediatric ward with convulsion and strange laryngeal sound. The doctor noticed the baby also has phalangeal hyperextend and opposition of thumb. Name the condition with cause.",
+                  "source": "Board 2, Set 3, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_4",
+                  "subtopicQNum": 4,
+                  "text": "Carpopedal spasm-- features, Why death occurs in tetany in case of children?",
+                  "source": "Board 2, Set 4, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_5",
+                  "subtopicQNum": 5,
+                  "text": "A 6 months baby was brought to the pediatric ward with convulsion and strange laryngeal sound. The doctor noticed the baby also has phalangeal hyperextend and opposition of thumb. Name the condition with cause.",
+                  "source": "Board 2, Set 5, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_6",
+                  "subtopicQNum": 6,
+                  "text": "Role of PTH on kidney and intestine. Functions of aldosterone.",
+                  "source": "Board 2, Set 13, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_7",
+                  "subtopicQNum": 7,
+                  "text": "Tetany—Cause, types and features. Normal level of ca.",
+                  "source": "Board 2, Set 14, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_8",
+                  "subtopicQNum": 8,
+                  "text": "Ca Homeostasis- hormones related, mechanism.",
+                  "source": "Board 2, Set 16, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_9",
+                  "subtopicQNum": 9,
+                  "text": "Role of PTH on kidney and intestine.",
+                  "source": "Board 2, Set 17, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_10",
+                  "subtopicQNum": 10,
+                  "text": "A 20 years lactating women always cover herself strictly came to the female doctor with severe body ache, weakness, tiredness. She informed the doctor that she take calcium supplement regularly. What may be the cause? What is importance of sunlight in our life.",
+                  "source": "Board 2, Set 17, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_11",
+                  "subtopicQNum": 11,
+                  "text": "A 6 months baby was brought to the pediatric ward with convulsion and strange laryngeal sound. The doctor noticed the baby also has phalangeal hyperextion and opposition of thumb. Name the condition with cause.",
+                  "source": "Board 2, Set 18, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_4_12",
+                  "subtopicQNum": 12,
+                  "text": "Function of parathyroid hormone. What is tetany?",
+                  "source": "Board 2, Set 21, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Endocrine Pancreas (Insulin, Glucagon, Diabetes Mellitus)",
+              "questions": [
+                {
+                  "id": "q_8_5_1",
+                  "subtopicQNum": 1,
+                  "text": "State the effects of Insulin on liver, skeletal muscle and adipose tissue.",
+                  "source": "Board 2, Set 2, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_2",
+                  "subtopicQNum": 2,
+                  "text": "A 48-years old male came to OPD with complaints of weakness, increased frequency of micturition, intense thirst and increased hunger tendency. On laboratory examination his plasma glucose was 220 mg/dl, urinary glucose was (++). What was the probable cause of this condition? Which hormone was responsible for this condition?",
+                  "source": "Board 2, Set 4, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_3",
+                  "subtopicQNum": 3,
+                  "text": "Functions of insulin. How insulin acts?",
+                  "source": "Board 2, Set 5, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_4",
+                  "subtopicQNum": 4,
+                  "text": "Endocrine pancreatic cells and their secretion.",
+                  "source": "Board 2, Set 7, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_5",
+                  "subtopicQNum": 5,
+                  "text": "Which cell secrets glucagon? What are the functions of glucagon?",
+                  "source": "Board 2, Set 9, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_6",
+                  "subtopicQNum": 6,
+                  "text": "Type II Diabetes-Cause. Effect of lack of insulin in body.",
+                  "source": "Board 2, Set 11, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_7",
+                  "subtopicQNum": 7,
+                  "text": "Effect of insulin in skeletal muscle. Half-life of insulin. Effect of lack of insulin.",
+                  "source": "Board 2, Set 12, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_8",
+                  "subtopicQNum": 8,
+                  "text": "How insulin is synthesized? Importance of C-peptide.",
+                  "source": "Board 2, Set 13, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_5_9",
+                  "subtopicQNum": 9,
+                  "text": "What are the hormones increase blood glucose level? What are the hormone that causes glucose homeostasis?",
+                  "source": "Board 2, Set 14, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Adrenocortical Hormones",
+              "questions": [
+                {
+                  "id": "q_8_6_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the renal and circulatory effect of aldosterone? Why aldosterone deficiency cause death?",
+                  "source": "Board 2, Set 2, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_2",
+                  "subtopicQNum": 2,
+                  "text": "A 40 women had a bronchial asthma and had undergone long term intake of steroid. She observe that her weight is increasing, bally becoming pendular and limbs becoming thin. What is the name and cause of the condition? What are the other features?",
+                  "source": "Board 2, Set 7, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_3",
+                  "subtopicQNum": 3,
+                  "text": "Layers of adrenal cortex with their secretion. Disease caused by hypofunctions of aldosterone.",
+                  "source": "Board 2, Set 8, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_4",
+                  "subtopicQNum": 4,
+                  "text": "A 40 women had a bronchial asthma and had undergone long term intake of steroid. She observe that her weight is increasing, bally becoming pendular and limbs becoming thin. What is the name and cause of the condition? What are the other features?",
+                  "source": "Board 2, Set 9, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_5",
+                  "subtopicQNum": 5,
+                  "text": "Cortisol-metabolic functions. Describe the Permissive action of cortisol.",
+                  "source": "Board 2, Set 15, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_6",
+                  "subtopicQNum": 6,
+                  "text": "Function and regulation of cortisol. What is aldosterone escape?",
+                  "source": "Board 2, Set 16, Q4",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_7",
+                  "subtopicQNum": 7,
+                  "text": "Features of Addison’s disease. Why pigmentation occur in Addison’s disease.",
+                  "source": "Board 2, Set 18, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_8",
+                  "subtopicQNum": 8,
+                  "text": "A 40 women had a bronchial asthma and had undergone long term intake of steroid. She observe that her weight is increasing, bally becoming pendular and limbs becoming thin. What is the name and cause of the condition? What are the other features?",
+                  "source": "Board 2, Set 20, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_8_6_9",
+                  "subtopicQNum": 9,
+                  "text": "Anti-inflammatory action of cortisol. Causes of delayed wound healing and hypertension in Cushing syndrome.",
+                  "source": "Board 2, Set 22, Q5",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 58
+        },
+        {
+          "id": "ch09",
+          "chapterNumber": 9,
+          "title": "REPRODUCTIVE SYSTEM",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "Male Reproductive System",
+              "questions": [
+                {
+                  "id": "q_9_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Give the steps and hormonal control spermatogenesis.",
+                  "source": "Board 2, Set 2, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_1_2",
+                  "subtopicQNum": 2,
+                  "text": "Secondary sexual characteristics in case of male. Function of testosterone.",
+                  "source": "Board 2, Set 9, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_1_3",
+                  "subtopicQNum": 3,
+                  "text": "Testosterone- secreted by? Function s of testosterone in embryonic life.",
+                  "source": "Board 2, Set 10, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_1_4",
+                  "subtopicQNum": 4,
+                  "text": "Functions of testosterone. Causes of undescended testes?",
+                  "source": "Board 2, Set 11, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_1_5",
+                  "subtopicQNum": 5,
+                  "text": "Define sex determination and sex differentiation.",
+                  "source": "Board 2, Set 21, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Female Reproductive System",
+              "questions": [
+                {
+                  "id": "q_9_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Puberty-Definition, age and cause of onset. Secondary sexual characteristics in case of female.",
+                  "source": "Board 2, Set 8, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_2_2",
+                  "subtopicQNum": 2,
+                  "text": "Estrogen source and functions. Effect of estrogen on bone?",
+                  "source": "Board 2, Set 13, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_2_3",
+                  "subtopicQNum": 3,
+                  "text": "Progesterone- source and Functions. Progesterone causes which stage of endometrial cycle?",
+                  "source": "Board 2, Set 14, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Menstrual Cycle",
+              "questions": [
+                {
+                  "id": "q_9_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Menstrual cycle—phases. Why menstruation occurs?",
+                  "source": "Board 2, Set 3, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Ovarian Cycle & Ovulation",
+              "questions": [
+                {
+                  "id": "q_9_4_1",
+                  "subtopicQNum": 1,
+                  "text": "Ovarian cycle-phases. When Ovulation occurs?",
+                  "source": "Board 2, Set 4, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_4_2",
+                  "subtopicQNum": 2,
+                  "text": "Ovulation-Definition, mechanism. How ovulation can be prevented?",
+                  "source": "Board 2, Set 5, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_4_3",
+                  "subtopicQNum": 3,
+                  "text": "Why ovulation not occurs during lactation?",
+                  "source": "Board 2, Set 6, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_4_4",
+                  "subtopicQNum": 4,
+                  "text": "Ovulation-time, indicators of ovulation. Composition of menstrual blood.",
+                  "source": "Board 2, Set 15, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Pregnancy & Placenta",
+              "questions": [
+                {
+                  "id": "q_9_5_1",
+                  "subtopicQNum": 1,
+                  "text": "Immuonological pregnancy test - mechanism.",
+                  "source": "Board 2, Set 12, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_5_2",
+                  "subtopicQNum": 2,
+                  "text": "List the Hormones of placenta. Give the functions of placenta.",
+                  "source": "Board 2, Set 19, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_5_3",
+                  "subtopicQNum": 3,
+                  "text": "Give the Physiological changes that occurs during pregnancy. Why anemia occurs during pregnancy?",
+                  "source": "Board 2, Set 20, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Lactation",
+              "questions": [
+                {
+                  "id": "q_9_6_1",
+                  "subtopicQNum": 1,
+                  "text": "Hormones act on breast. Describe milk let down.",
+                  "source": "Board 2, Set 16, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_6_2",
+                  "subtopicQNum": 2,
+                  "text": "Lactation- stages, Hormones for mamogenesis.",
+                  "source": "Board 2, Set 17, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_6_3",
+                  "subtopicQNum": 3,
+                  "text": "Lactogenesis-Cause .Why lactogenesis started just after delivery?",
+                  "source": "Board 2, Set 18, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_9_6_4",
+                  "subtopicQNum": 4,
+                  "text": "Function of prolactin. Factors affecting prolactin secretion.",
+                  "source": "Board 2, Set 22, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Contraception",
+              "questions": [
+                {
+                  "id": "q_9_7_1",
+                  "subtopicQNum": 1,
+                  "text": "How ovulation is prevented by Oral contraceptive pill?",
+                  "source": "Board 2, Set 7, Q6",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 21
+        },
+        {
+          "id": "ch10",
+          "chapterNumber": 10,
+          "title": "NERVOUS SYSTEM",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "Neuron & Neuroglia & Levels of CNS",
+              "questions": [
+                {
+                  "id": "q_10_1_1",
+                  "subtopicQNum": 1,
+                  "text": "What are the levels of CNS? Functions of subcortical level.",
+                  "source": "Board 2, Set 4, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_1_2",
+                  "subtopicQNum": 2,
+                  "text": "What is release phenomenon? What is its effect?",
+                  "source": "Board 2, Set 15, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Nerve Fiber",
+              "questions": [
+                {
+                  "id": "q_10_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Classify nerve fiber. List the properties of nerve fiber. Explain phentom limb.",
+                  "source": "Board 2, Set 1, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_2_2",
+                  "subtopicQNum": 2,
+                  "text": "Mention the properties of nerve fiber. Describe refractory period.",
+                  "source": "Board 2, Set 5, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_2_3",
+                  "subtopicQNum": 3,
+                  "text": "How myelination take place in periphery? What are the types of nerve degeneration? Describe wallerian degeneration.",
+                  "source": "Board 2, Set 6, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Where and why wallerian degeneration take place. How it can be overcome.",
+                  "source": "Board 2, Set 7, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_2_5",
+                  "subtopicQNum": 5,
+                  "text": "Where and how retrograde degeneration take place? Can it be reverse?",
+                  "source": "Board 2, Set 8, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_2_6",
+                  "subtopicQNum": 6,
+                  "text": "Action potential of nerve fiber. Saltatory conduction.",
+                  "source": "Board 2, Set 10, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_2_7",
+                  "subtopicQNum": 7,
+                  "text": "How saltatory conduction take place? What is the importance of node of Ranvier?",
+                  "source": "Board 2, Set 12, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Neurotransmitter & Synapse",
+              "questions": [
+                {
+                  "id": "q_10_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Define synapse. Mention the properties of synapse. Why conduction in synapse is one way?",
+                  "source": "Board 2, Set 2, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_3_2",
+                  "subtopicQNum": 2,
+                  "text": "Causes of synaptic delay. Mention the parts of synaptic membrane.",
+                  "source": "Board 2, Set 3, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_3_3",
+                  "subtopicQNum": 3,
+                  "text": "Classify neurotransmitter. What is EPSP?",
+                  "source": "Board 2, Set 17, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_3_4",
+                  "subtopicQNum": 4,
+                  "text": "What is IPSP? Tall its importance.",
+                  "source": "Board 2, Set 18, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Sensory Receptor",
+              "questions": [
+                {
+                  "id": "q_10_4_1",
+                  "subtopicQNum": 1,
+                  "text": "Classify receptors. Name the mechanoreceptors. What is law of projection?",
+                  "source": "Board 2, Set 9, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_4_2",
+                  "subtopicQNum": 2,
+                  "text": "What are the telereceptors? Mention their functions.",
+                  "source": "Board 2, Set 11, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Reflex",
+              "questions": [
+                {
+                  "id": "q_10_5_1",
+                  "subtopicQNum": 1,
+                  "text": "Properties of reflex. Describe law of projection and phantom limb.",
+                  "source": "Board 2, Set 1, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_5_2",
+                  "subtopicQNum": 2,
+                  "text": "Root level of knee jerk? Pathway of knee jerk.",
+                  "source": "Board 2, Set 2, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_5_3",
+                  "subtopicQNum": 3,
+                  "text": "What is the type of knee jerk reflex? Why pendulus knee jerk occur?",
+                  "source": "Board 2, Set 6, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_5_4",
+                  "subtopicQNum": 4,
+                  "text": "Define and classify reflex? What are the properties of reflex?",
+                  "source": "Board 2, Set 9, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_5_5",
+                  "subtopicQNum": 5,
+                  "text": "Reflex Arc-definition. Components. Describe pathway of knee jerk.",
+                  "source": "Board 2, Set 15, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_5_6",
+                  "subtopicQNum": 6,
+                  "text": "Define and classify reflex? What is withdrawal reflex?",
+                  "source": "Board 2, Set 22, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Spinal Cord & Tracts",
+              "questions": [
+                {
+                  "id": "q_10_6_1",
+                  "subtopicQNum": 1,
+                  "text": "How crude touch is transmitted? Functions of pyramidal tract.",
+                  "source": "Board 2, Set 13, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_2",
+                  "subtopicQNum": 2,
+                  "text": "Define tracts. Name the ascending tracts. What are impulse carry by posterior column?",
+                  "source": "Board 2, Set 16, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_3",
+                  "subtopicQNum": 3,
+                  "text": "Effect of hemisection of spinal cord at L5 level?",
+                  "source": "Board 2, Set 16, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_4",
+                  "subtopicQNum": 4,
+                  "text": "Functions of extra pyramidal tract. Effect of section of posterior column?",
+                  "source": "Board 2, Set 18, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_5",
+                  "subtopicQNum": 5,
+                  "text": "Effect of section of anterior spinothalamic tract?",
+                  "source": "Board 2, Set 19, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_6",
+                  "subtopicQNum": 6,
+                  "text": "Effect of section of lateral spinothalamic tract on left side? What are the impulses carries by posterior column?",
+                  "source": "Board 2, Set 20, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_7",
+                  "subtopicQNum": 7,
+                  "text": "How fine touch is transmitted from periphery to center? Describe brown sequard syndrome.",
+                  "source": "Board 2, Set 21, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_6_8",
+                  "subtopicQNum": 8,
+                  "text": "Describe the pathway of pyramidal tract with functions.",
+                  "source": "Board 2, Set 22, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Upper & Lower Motor Neuron",
+              "questions": [
+                {
+                  "id": "q_10_7_1",
+                  "subtopicQNum": 1,
+                  "text": "Frontal lobe syndrome. Broad man area.",
+                  "source": "Board 2, Set 5, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_7_2",
+                  "subtopicQNum": 2,
+                  "text": "Define upper motor neuron lesion. Why spastic paralysis take place in UMNL? What is Babinski’s sign?",
+                  "source": "Board 2, Set 14, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_7_3",
+                  "subtopicQNum": 3,
+                  "text": "Differentiate between UMNL and LMNL. Why flaccid paralysis take place in LMNL?",
+                  "source": "Board 2, Set 17, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Pain",
+              "questions": [
+                {
+                  "id": "q_10_8_1",
+                  "subtopicQNum": 1,
+                  "text": "Name the pain receptors. Describe endogenous pain management.",
+                  "source": "Board 2, Set 12, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_8_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the pain receptors. Describe endogenous pain management.",
+                  "source": "Board 2, Set 13, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_8_3",
+                  "subtopicQNum": 3,
+                  "text": "How pain is transmitted from periphery to center?",
+                  "source": "Board 2, Set 19, Q7",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Cerebellum",
+              "questions": [
+                {
+                  "id": "q_10_9_1",
+                  "subtopicQNum": 1,
+                  "text": "Functions of cerebellum. Test to detect cerebellar lesion.",
+                  "source": "Board 2, Set 4, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_9_2",
+                  "subtopicQNum": 2,
+                  "text": "Tell the functional division of cerebellum with their functions.",
+                  "source": "Board 2, Set 7, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_9_3",
+                  "subtopicQNum": 3,
+                  "text": "Describe error control mechanism of cerebellum. Effect of lesion of cerebellum.",
+                  "source": "Board 2, Set 10, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_9_4",
+                  "subtopicQNum": 4,
+                  "text": "What is rebound phenomenon and reciprocal innervation?",
+                  "source": "Board 2, Set 14, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_9_5",
+                  "subtopicQNum": 5,
+                  "text": "A 33 years old man reported to his physician with weakness on his right leg and Inco-ordinated movement. His physician revealed hypotonia, ataxia and intension tremor after neurological examination. What type of lesion occurs here? What do you mean by ataxia and intension tremor?",
+                  "source": "Board 2, Set 14, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_9_6",
+                  "subtopicQNum": 6,
+                  "text": "A 50 years male presented with difficulty in speech, unsteady gait and vertigo. On examination, he failed rapid pronation and supination. What is possible diagnosis? What are the clinical tests that can be performed to detect the side of the lesion?",
+                  "source": "Board 2, Set 15, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_9_7",
+                  "subtopicQNum": 7,
+                  "text": "A 50 years male presented with difficulty in speech, unsteady gait and vertigo. On examination, he failed rapid pronation and supination. What is possible diagnosis? What are the clinical tests that can be performed to detect the side of the lesion?",
+                  "source": "Board 2, Set 22, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Basal Ganglia & Thalamus",
+              "questions": [
+                {
+                  "id": "q_10_10_1",
+                  "subtopicQNum": 1,
+                  "text": "Why Parkinson’s disease occur? Tell the features of Parkinson’s disease.",
+                  "source": "Board 2, Set 3, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_10_2",
+                  "subtopicQNum": 2,
+                  "text": "Differentiate between basal ganglion lesion and cerebellar lesion.",
+                  "source": "Board 2, Set 8, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_10_10_3",
+                  "subtopicQNum": 3,
+                  "text": "Functions of thalamus. Effect of lesion of basal ganglion.",
+                  "source": "Board 2, Set 11, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 45
+        },
+        {
+          "id": "ch11",
+          "chapterNumber": 11,
+          "title": "SPECIAL SENSES",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "Physiology of Vision",
+              "questions": [
+                {
+                  "id": "q_11_1_1",
+                  "subtopicQNum": 1,
+                  "text": "Photoreceptors. Functions of cone cell.",
+                  "source": "Board 2, Set 1, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_2",
+                  "subtopicQNum": 2,
+                  "text": "Refractory error. How corrected.",
+                  "source": "Board 2, Set 2, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_3",
+                  "subtopicQNum": 3,
+                  "text": "Causes of myopia. How can be corrected.",
+                  "source": "Board 2, Set 3, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_4",
+                  "subtopicQNum": 4,
+                  "text": "Causes of hypermetropia. How it can be corrected.",
+                  "source": "Board 2, Set 4, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_5",
+                  "subtopicQNum": 5,
+                  "text": "Causes of astigmatism. Method of correction.",
+                  "source": "Board 2, Set 5, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_6",
+                  "subtopicQNum": 6,
+                  "text": "Mrs. X a 47-years old software engineer came to an ophthalmologist with the complaints of difficulty in reading newspaper and difficulty in watching distant objects for 6 months. What type of refractory error occurs here? Classify the errors of refraction.",
+                  "source": "Board 2, Set 8, Q10",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_7",
+                  "subtopicQNum": 7,
+                  "text": "Dark adaptation. Functions of cone cells.",
+                  "source": "Board 2, Set 12, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_8",
+                  "subtopicQNum": 8,
+                  "text": "Light adaptation. Functions of rod cell.",
+                  "source": "Board 2, Set 13, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_9",
+                  "subtopicQNum": 9,
+                  "text": "Primary colors?",
+                  "source": "Board 2, Set 14, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_10",
+                  "subtopicQNum": 10,
+                  "text": "Primary colors?",
+                  "source": "Board 2, Set 15, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_11",
+                  "subtopicQNum": 11,
+                  "text": "Refractory error. How corrected.",
+                  "source": "Board 2, Set 16, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_12",
+                  "subtopicQNum": 12,
+                  "text": "Causes of myopia. How can be corrected? What is Argyll Robertson pupil?",
+                  "source": "Board 2, Set 17, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_13",
+                  "subtopicQNum": 13,
+                  "text": "Causes of hypermetropia .How it can be corrected.",
+                  "source": "Board 2, Set 18, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_1_14",
+                  "subtopicQNum": 14,
+                  "text": "Causes of presbyopia, correction.",
+                  "source": "Board 2, Set 19, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Physiology of Hearing",
+              "questions": [
+                {
+                  "id": "q_11_2_1",
+                  "subtopicQNum": 1,
+                  "text": "Receptors of hearing. Pathway of hearing.",
+                  "source": "Board 2, Set 8, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_2_2",
+                  "subtopicQNum": 2,
+                  "text": "Types of deafness. Causes of nerve deafness.",
+                  "source": "Board 2, Set 9, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_2_3",
+                  "subtopicQNum": 3,
+                  "text": "Causes of conductive deafness. How it can be diagnose?",
+                  "source": "Board 2, Set 10, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_2_4",
+                  "subtopicQNum": 4,
+                  "text": "Test for deafness. Causes of nerve deafness.",
+                  "source": "Board 2, Set 11, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_2_5",
+                  "subtopicQNum": 5,
+                  "text": "Types of deafness. Causes of nerve deafness.",
+                  "source": "Board 2, Set 20, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_2_6",
+                  "subtopicQNum": 6,
+                  "text": "Causes of conductive deafness. How it can be diagnose?",
+                  "source": "Board 2, Set 21, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_2_7",
+                  "subtopicQNum": 7,
+                  "text": "Test for deafness. Causes of nerve deafness.",
+                  "source": "Board 2, Set 22, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            },
+            {
+              "title": "Physiology of Taste & Smell",
+              "questions": [
+                {
+                  "id": "q_11_3_1",
+                  "subtopicQNum": 1,
+                  "text": "Taste modalities with location. What is anosmia?",
+                  "source": "Board 2, Set 6, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_3_2",
+                  "subtopicQNum": 2,
+                  "text": "Pathway of taste sensation.",
+                  "source": "Board 2, Set 7, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_11_3_3",
+                  "subtopicQNum": 3,
+                  "text": "Dysgeusia and Ageusia?",
+                  "source": "Board 2, Set 14, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 24
+        },
+        {
+          "id": "ch12",
+          "chapterNumber": 12,
+          "title": "TEMPERATURE REGULATION",
+          "paper": "PAPER II",
+          "subtopics": [
+            {
+              "title": "Heat Production & Heat Loss & Body Temperature",
+              "questions": [
+                {
+                  "id": "q_12_1_1",
+                  "subtopicQNum": 1,
+                  "text": "How does heat loss and heat gain occur from the body? What is set point?",
+                  "source": "Board 2, Set 15, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_12_1_2",
+                  "subtopicQNum": 2,
+                  "text": "Name the common sites of recording core and shell temperature?",
+                  "source": "Board 2, Set 18, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_12_1_3",
+                  "subtopicQNum": 3,
+                  "text": "What are the types of body temperature? How hypothalamus regulate body temperature in hot climate?",
+                  "source": "Board 2, Set 19, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_12_1_4",
+                  "subtopicQNum": 4,
+                  "text": "How hypothalamus maintain temp in cold weather?",
+                  "source": "Board 2, Set 20, Q9",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                },
+                {
+                  "id": "q_12_1_5",
+                  "subtopicQNum": 5,
+                  "text": "How hypothalamus maintain temp in hot weather?",
+                  "source": "Board 2, Set 21, Q8",
+                  "mark": 5,
+                  "answer": "",
+                  "pageRef": "Blueprint Physiology"
+                }
+              ]
+            }
+          ],
+          "totalQuestions": 5
+        }
+      ]
+    }
+  ],
+  "totalQuestions": 426
+}
