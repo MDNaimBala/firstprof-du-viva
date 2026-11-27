@@ -1,6 +1,9 @@
 import React, { useState, useEffect, useMemo } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
+import "katex/dist/katex.min.css";
 import boardsData from "./physiology_data.json";
 import hierarchyData from "./physiology_hierarchy.json";
 import "./App.css";
@@ -353,7 +356,7 @@ export default function App() {
                                 <div className="answer-header">Answer:</div>
                                 {q.answer ? (
                                   <div className="markdown-body">
-                                    <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                                    <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
                                       {q.answer}
                                     </ReactMarkdown>
                                   </div>
@@ -411,7 +414,7 @@ export default function App() {
                                 <div className="answer-header">Answer:</div>
                                 {q.answer ? (
                                   <div className="markdown-body">
-                                    <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                                    <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
                                       {q.answer}
                                     </ReactMarkdown>
                                   </div>
@@ -503,7 +506,7 @@ export default function App() {
                                         <div className="answer-header">Answer:</div>
                                         {q.answer ? (
                                           <div className="markdown-body">
-                                            <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                                            <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
                                               {q.answer}
                                             </ReactMarkdown>
                                           </div>
@@ -568,7 +571,7 @@ export default function App() {
                                         <div className="answer-header">Answer:</div>
                                         {q.answer ? (
                                           <div className="markdown-body">
-                                            <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                                            <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
                                               {q.answer}
                                             </ReactMarkdown>
                                           </div>
