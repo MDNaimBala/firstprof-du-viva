@@ -1,0 +1,3856 @@
+{
+  "board1": {
+    "01": {
+      "board": "Paper 1",
+      "setNumber": "01",
+      "pageIndex": 1,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) What is normal saline?\nb) Why normal saline is called isotonic solution? Red cells swelled in hypotonic\nsolution- explain.\nc) Give two examples of standard solution.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define and classify lipids.\nb) State the predominant lipid in cell membrane. Explain the role of\nphospholipids in preventing lung collapse.\nc) Mention the significance of PUFA.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Classify proteins according to their function.\nb) State the structural configuration of protein.\nc) What do you mean by denaturation of protein? Mention the denaturizing\nagents?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define enzyme, co-enzyme and co-factor with examples.\nb) Mention one enzyme that helps in diagnosis of diseases.\nc) Enumerate one disease that is due to deficiency of enzyme.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the proteolytic enzymes in pancreatic juice.\nb) Name the end products of protein digestion.\nc) How amino acid is absorbed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) What is beta oxidation of fatty acid?\nb) How fatty acid enters in the mitochondrial matrix?\nc) State the risk of saturated fatty acid intake.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the ketone bodies. Mention the substrate for ketone body synthesis.\nb) Why ketone body is not utilized in the organ where they are formed?\nc) Prolonged starvation causes ketone body production- explain .",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "A 45-year-old obese female presents with the complaints of polyurea and\npolyphagia. Her RBS level is 12.8 mmol/L.\na) What is the probable condition?\nb) State the complications of this condition.\nc) Which biochemical tests may perform to assess the glycemic control?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) State the biochemical tests to assess the synthetic functions of liver.\nb) If you are allowed to do only one test among them, which one will you\nprefer?\nc) Mention the tests assesses the metabolic and excretory functions of liver?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 40-year-old man came to hospital with severe chest pain, shortness of breath\nwith profuse sweating.\na) What is probable clinical condition?\nb) Which urgent biochemical test will you perform to assess this condition?\nc) What are the other cardiac markers you may check in this patient?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "02": {
+      "board": "Paper 1",
+      "setNumber": "02",
+      "pageIndex": 2,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pH and buffer. Name the blood buffers.\nb) When the buffering capacity of buffer is maximum?\nc) What is the relation between pH and hydrogen ion concentration\nin a solution?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define and classify carbohydrates.\nb) Why sucrose is called non-reducing substance?\nc) Which clinical condition causes Benedict’s test positive?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define amino acid.\nb) Mention the types of amino acid.\nc) Why albumin remains as anion in blood- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Name the dietary lipids.Name the enzymes for lipid digestion.\nb) How bile salts help in digestion of lipid?\nc) Which enzyme is responsible for lipolysis in adipose tissue?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define enzyme with examples.\nb) How pH affects enzyme activity?\nc) Name one enzyme to evaluate hepatocellular jaundice.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Tell the sources of ammonia in our body?\nb) Name the organ where ammonia is converted to urea?\nc) Explain the biochemical basis of ammonia intoxication.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define glycogenolysis.\nb) Tell differences between liver glycogen and muscle glycogen\nc) Which type of anemia develops due to glucose-6-phosphatase\ndeficiency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "A 60-year-old male patient presents with yellow coloration of skin,\npale stool and itching.\na) What is the probable clinical condition?\nb) What are the causes of this condition?\nc) What are the biochemical findings of blood in this condition?\nExplain the biochemical basis of pale stool.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 30-year-old female patient presents with husky voice, tiredness\nand weight gain. Her TSH level in blood is more than normal.\na) What is probable clinical condition?\nb) Mention the causes of this condition.\nc) Tell the status of T3 and T4 in blood in this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "a) State the principles of photometry.\nb) Why blank is used in colorimetric measurement?\nc) Which electrolyte level is mainly affected in hemolyzed sample\nand why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "03": {
+      "board": "Paper 1",
+      "setNumber": "03",
+      "pageIndex": 3,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define colloid with examples.\nb) Mention the differences between colloids and crystalloids.\nc) Name the process by which crystalloids can be separated from colloids.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define protein. State the functional classification of proteins.\nb) How proteins are organized?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define enzyme. Mention the IUBMB classification of enzyme with\nexamples.\nb) How tempearture affects the enzymatic activity?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Name the amylolytic enzymes of different digestive juices.\nb) Name the end products of carbohydrate digestion.\nc) How blood glucose level is maintained in well-fed condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the bile salts.\nb) How bile salts helps in digestion of fat?\nc) Why bile salts are required for absorption of lipids?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) TCA cycle is an amphibolic pathway - Explain it.\nb) Where does TCA cycle occur?\nc) Fat burns in the flame of carbohydrate - Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define transamination with examples.\nb) Mention the importance of transamination.\nc) How toxic NH3 is converted to nontoxic urea?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "A 40-year-old lady presents with abdominal discomfort, diarrhea & flatulence\nafter taking milk-\na) What is the probable clinical condition?\nb) Which enzyme is responsible for this condition?\nc) What advice will you suggest for this lady?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A patient came to the outpatient department with complaints of itching of\nwhole body, and yellowish discoloration of skin. Laboratory report shows: S\nbilirubin 80 mg%, S ALP:785 U/L and S ALT: 55 U/L\na) What is the probable clinical condition?\nb) How will you differentiate the diagnosis from other types?\nc) What are the causes of this condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "a) Name the renal function tests.\nb) Why serum creatinine is better than serum urea to evaluate renal function?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "04": {
+      "board": "Paper 1",
+      "setNumber": "04",
+      "pageIndex": 4,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define buffer. Name the blood buffers.\nb) How buffer acts?\nc) Phosphate buffer is the most potent buffer in blood -Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define & classify monosaccharide with examples.\nb) Give the differences between the starch & cellulose.\nc) Name three important starches.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Name the local hormones of GIT.\nb) Which hormone helps to secrete bicarbonate rich pancreatic juice?\nc) State the importance of bicarbonate rich pancreatic secretion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define respiratory chain.\nb) How many ATPs are produced by oxidation of 1 molecule reduced NAD\nand reduced FAD?\nc) Name two inhibitors of respiratory chain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define and classify fatty acids with examples.\nb) Cholesterol is an amphipathic lipid – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Mention the sources and fates of pyruvate.\nb) Explain how thiamine deficiency affects ATP production.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define beta-oxidation of fatty acids.\nb) How does fatty acid enter in mitochondrial matrix?\nc) State the beneficial effects of unsaturated fatty acid intake.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "A person came with history of polyuria, polydipsia, polyphagia. His FBS is\n6.3 mmol/L.\na) What is the probable clinical condition?\nb) Which further investigation will you advise?\nc) Write the biochemical basis of polyuria.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A patient came in Out-Patient department with swelling in neck, his serum\nlipid profile showed raised total cholesterol\na) What might be the underlying thyroid disorder?\nb) Mention other biochemical findings in such a case.\nc) Tell the clinical features of this disorder.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 60-year-old male patient presented with fast and deep fruity smelling\nbreath. He had history of uncontrolled DM for a long time.\na) What is the probable clinical condition?\nb) Name the test by which we can detect the condition.\nc) Tell the differences between type I DM and type2 DM",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "05": {
+      "board": "Paper 1",
+      "setNumber": "05",
+      "pageIndex": 5,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pH . Name the blood buffers.\nb) Name the components of buffer systems.\nc) HCO3- buffer is the most important buffer – justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define carbohydrate with examples.\nb) Lactose is a reducing sugar – explain.\nc) Define polysaccharide. Name four heteropolysaccharides.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Name the essential amino acid. Why they called essential amino acid?\nb) How substrate concentration affects enzyme activity?\nc) Isoenzymes are clinically important for diagnostic purpose - explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Name the digestive juices with their pH.\nb) Mention the lowest pH digestive juice. Why pH is lowest?\nc) Mention the function of it.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the digestive end products of carbohydrate & how they are absorbed?\nb) Mention the fates of Acetyl CoA.\nc) TCA cycle is called common metabolic pathway- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Mention the sources of nitrogen atoms in urea molecule in urea cycle.\nb) Mention the sources and fates of amino acid pool.\nc) Why ammonia intoxication occurs in liver disease?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) How many ATPs will be formed from oxidation of 16C fatty acid?\nb) Name the lipoprotein. Mention the function of HDL.\nc) Mention two important functions of eicosanoids.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Name three important thyroid function tests.\nb) Interpret the results of thyroid function tests in a patient with\nhypothyroidism.\nc) Which lipid parameters are increased in hypothyroidism?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 5-year-old boy presents with generalized edema and scanty dark colored\nurine in hospital. On investigation, urine shows massive proteinuria.\na) What is the probable clinical condition?\nb) Why edema occurs in this case?\nc) Mention the other causes of proteinuria.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 3-day-old neonate is brought to the hospital with yellow discoloration of\nskin & sclera. Laboratory findings shows serum unconjugated bilirubin\nconcentration is 12mg% .\na) What type of jaundice is it?\nb) Explain the biochemical basis of unconjugated hyperbilirubinemia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "06": {
+      "board": "Paper 1",
+      "setNumber": "06",
+      "pageIndex": 6,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Mention four important differences between colloids and crystalloids.\nb) Classify solution on the basis of tonicity.\nc) Mention the changes of RBCs in these solutions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Classify monosaccharides with examples.\nb) Sucrose is non-reducing in nature – explain.\nc) Mention important functions of cellulose .",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Classify proteins according to function with one example of each.\nb) Mention the structural configurations of protein.\nc) What are the effects of denaturation of protein?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Name two important components of gastric juice with their functions.\nb) Mention the names of zymogens & how they are activated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the metabolic pathways of carbohydrate metabolism.\nb) Define glycolysis.\nc) Mention the irreversible steps of glycolysis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define deamination.\nb) Why all amino acids funnel into glutamate?\nc) How is ammonia disposed from our body?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Mention the name of cholesterol rich lipoprotein & their site of origin.\nb) How the HMP Shunt helps in maintaining the cell membrane integrity?\nc) Why β oxidation is named so?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Name the tests to check the synthetic & excretory function of liver.\nb) Why does ALP elevate in obstructive jaundice?\nc) Mention four important causes of obstructive jaundice.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A patient with liver failure got admitted to hospital with slurring of speech,\nblurring of vision and flapping tremor.\na) What is your probable clinical condition?\nb) Explain the biochemical basis of this disorder.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 45-year-old woman complaint of tiredness, increased thirst & frequent\nurination. She is obese and has a sedentary lifestyle. Lab findings: FBS - 9.5\nmmol/L, HbA1c–8.5%.\na) What is probable clinical condition?\nb) Explain the biochemical basis of her symptoms.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "07": {
+      "board": "Paper 1",
+      "setNumber": "07",
+      "pageIndex": 7,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define standard solution. Give examples.\nb) When pH = pK, the buffering activity is maximum- explain.\nc) Why bicarbonate is the most important buffer? Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Mention the importance of isotopes in medicine.\nb) Define enzyme and co-enzyme. State the properties of enzyme.\nc) How substrate concentration affects enzyme activity?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Name the bimolecules of human body.\nb) Give two examples of homopolysaccharides and differentiate between them.\nc) Mention the importance of GAGs.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define glucineogenesis. Name the substrates for gluconeogenesis?\nb) How does liver maintain blood glucose in well-fed condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "Mention the normal value of ketone body in blood. What do you mean by\nketonemia, ketonuria and ketosis?\nWhy does liver cannot use ketone bodi Give two examples of\nhomopolysaccharides and differentiate between them.es?\nAmmonia intoxication occurs in chronic liver disease – justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define nitrogen balance. Tell its types.\nb) What type of nitrogen balance occurs in a growing children?\nc) What is the importance of HMP Shunt pathway?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) What are amphipathic lipids? Give examples.\nb) How the end products of lipid digestion are absorbed?\nc) Apo proteins help in metabolism of lipids – justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define and classify jaundice.\nb) Mention the causes of each type?\nc) Why unconjugated hyperbilirubinemia occurs in hemolytic jaundice?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) Differentiates between type 1DM and type 2DM biochemically.\nb) Osmotic diuresis occurs in type 2 DM – explain.\nc) What is the prediabetic condition? What will be your advice to these\npatients?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A patient’s blood report shows serum K+ 6.5 mmol/L, serum creatinine 5\nmg/dL, serum urea 70 mg/dL and heat coagulation test is positive.\na) What type of organ failure may lead to these changes?\nb) Which blood test is more specific and why?\nc) Mention two conditions where macroalbuminuria found?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "08": {
+      "board": "Paper 1",
+      "setNumber": "08",
+      "pageIndex": 8,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define and classify solution with examples.\nb) How can the concentration of a solution be expressed?\nc) State the importance of normal saline",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Mention the four characteristics of colloid particles.\nb) Crystalloid gives more osmotic pressure than colloid – explain.\nc) Give the importance of colloidal osmotic pressure.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Name the glucogenic & ketogenic amino acids.\nb) How peptide bond is formed?\nc) What are the different structures of protein? Give example.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define glycogenesis and gluconeogeneis.\nb) Mention the substrate and importance of gluconeogenesis.\nc) Tell the difference between muscle & liver glycogen.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Tell fates of acetyl CoA.\nb) TCA cycle is a common metabolic pathway- Explain.\nc) Name the vitamins and co-enzymes which necessary for TCA cycle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) What do you mean by transamination & deamination?\nb) Give the relation between TCA cycle and Urea cycle.\nc) Tell the importance of urea cycle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Mention the metabolic pathways that occur inside the mitochondria.\nb) How insulin maintains blood glucose level?\nc) How different ketone bodies are excreted from our body?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Mention the normal level and diabetic level of blood glucose in fasting and\npostprandial state.\nb) Why does ketoacidosis develop in uncontrolled DM?\nc) What are the chronic complications of DM?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) Name the tests for excretory functions of liver.\nb) What type of bilirubin is increased in hepatocellular jaundice?\nc)What are the causes of hepatocellular jaundice?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 20-year-old pregnant woman from northern part of Bangladesh presents\nwith swelling in front of the neck. She complaints of fatigue & cold\nintolerance. Laboratory findings are ↓T3, ↓ T4, ↑TSH, low urine iodine.\na) What is the condition she is suffering from?\nb) Why the thyroid gland is enlarged?\nc) What will be the consequence on her upcoming baby?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "09": {
+      "board": "Paper 1",
+      "setNumber": "09",
+      "pageIndex": 9,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pH. Mention the importance of pH. Tell the normal blood pH.\nb) Deduce the HHE.\nc) Define buffer. Name the systems that maintains pH.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a)Define colloids and crystalloids. Give three examples of each.\nb) Differentiate the colloids and crystalloids.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define enzyme.\nb) Tell the IUBMB classification of enzyme with one example of each.\nc) Mention the importance of enzyme.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) What are the digestive juices?\nb) Name the digestive enzymes present in succus entericus.\nc) Tell their functions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define ketoacidosis.\nb) Tell three important causes of ketoacidosis.\nc) Name the test for detection of ketone bodies in urine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Mention the fate of glucose after absorption\nb) TCA cycle is an amphibolic pathway- Explain.\nc) Name the cofactors in TCA cycle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the test that are assayed in liver disorders.\nb) Tell their interpretation in hepatocellular damage.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Why is HbA1C tested to evaluate blood sugar control over past three\nmonths?\nb) HbA1C level of two persons are 5.6% and 6.6%. Tell your interpretation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 60-year-old male came to out-patient department he is a known case of\nthyroid carcinoma.\na) Which radioisotope is used for diagnosis and treatment of his carcinoma?\nb) Explain why unstable radioisotope emit radiation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 55-year-old male suddenly became unconscious. His urine examination\nreveals sugar (++++), Rothera’s’ test positive.\na) What is your probable clinical condition for this patient?\nb) What further investigations will you suggest?\nc) Justify your comment?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "10": {
+      "board": "Paper 1",
+      "setNumber": "10",
+      "pageIndex": 10,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define molar, molal, normal solution and normal saline.\nb) Mention the uses of normal saline.\nR 4",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define and classify fatty acids.\nb) Give the sources and examples of PUFAs.\nc) Mention the importance of PUFA.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) All enzymes have optimum pH and optimum temperature. Tell optimum pH\nand temperature.\nb) Explain why enzyme activity decreases beyond optimum temperature and\noptimum pH?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Name the local hormones of GIT.\nb) Mention the functions of gastrin secretin and cholecystokinin.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define 𝛽–oxidation of fatty acids.\nb) What are the sources and fates of acetyl-CoA?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Liver acts as glucostatic organ – Explain.\nb) Tell the normal fasting and random blood glucose level.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name three important thyroid Function tests?\nb) Tell their laboratory findings in a patient of primary hypothyroidism.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Name three commonly used anticoagulants.\nb) Sodium fluoride-oxalate is used for estimation of blood sugar level-why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 40-year-old lady came to you with history of yellow discoloration of skin &\nsclera. Her serum bilirubin conc. was 33 mg% & serum ALP level was ten\ntimes higher than normal, ALT and AST level 2 times more than normal.\na) What is probable clinical condition?\nb) What will be the findings on urine tests for bilirubin, bile salts &\nurobilinogen.\nc) Why ALP level is so high and ALT, AST are mildly increased?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "An adult male presented with abdominal cramp, blotting, flatulence and\ndiarrhea after taking milk.\na) What are the possible causes of this condition?\nb) What is the biochemical basis of these above symptoms?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "11": {
+      "board": "Paper 1",
+      "setNumber": "11",
+      "pageIndex": 11,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define buffer? Name the different buffer system of our body.\nb) What is pK value of bicarbonate and phosphate buffer?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define crystalloid and colloid with examples.\nb) Mention three important differences between colloids and crystalloids.\nc) Define dialysis with its importance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Name the component of lipid profile with its reference ranges.\nb) Why increased LDL –C level is bad for health and HDL good for health?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define poly peptide and protein.\nb) How peptide bond is formed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Mention the name of pathways of protein metabolism.\nb) Mention the sources and fates of ammonia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Name the product of HMP shunt .\nb) Tell the importance of HMP shunt.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define glycolysis.\nb) Mention the importance of anaerobic glycolysis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define and classify diabetes mellitus.\nb) Mention acute and chronic complications of DM.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 32-year-old male heavy smoker developed sudden chest pain with shortness\nof breath. He was admitted immediately in casualty department. ECG finding\nwas found abnormal.\na) To confirm the MI what biochemical test you will advise?\nb)Justify why you have chosen this test over other?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 30-year-women with no previous history of diabetes during her pregnancy\nhad an OGTT and the results are- FBS is 130 mg/dL, 2HABF 210mg/dL.\na) What is probable clinical condition?\nb) What will be your advice to this patient?\nc) Why this advice is necessary?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "12": {
+      "board": "Paper 1",
+      "setNumber": "12",
+      "pageIndex": 12,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define and classify solution according to tonicity.\nb) How concentration of solutions can be expressed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define glycosaminoglycan (GAGs). Name the major GAGs.\nb) Tell the functions of GAGs.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define and classify fatty acids.\nb) Trans-fat increases the risk of coronary artery disease - Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) What are the major dietary lipids?\nb) Mention the end products of lipid digestion.\nc) How is fat absorbed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) What is beta oxidation? Why is it called so?\nb) How many NAD and FAD will be produced from the oxidation of 1\nmolecule of 16C fatty acid?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define amino acid pool.\nb) Mention the sources and fates of amino acids in amino acid pool.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define and classify proteinuria.\nb)What is microalbuminuria? Give its importance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "Name the cardiac markers with their kinetic behavior. R 5",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A poor anxious looking young lady reported to you with proptosis of eye. She\ncomplained of palpitation, heat intolerance and weight loss.\na) What is probable clinical condition?\nb) What laboratory test will recommend for diagnosis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 40-year-old obese hypertensive lady came to you with her investigation\nreport showing her RBS was 15 mmol/L, HDL was 44 mg% and Serum TG\nwas 225 mg%.\na) What is probable clinical condition?\nb) Name the other components of lipid profile with their normal value.\nc) Which type of dyslipidemia occurs in diabetes mellitus patients and how? -\nexplain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "13": {
+      "board": "Paper 1",
+      "setNumber": "13",
+      "pageIndex": 13,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define carbohydrate.\nb) Give two examples of homo polysaccharides and differentiate between\nthem.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define and classify lipids.\nb) Mention the importance of cholesterol.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Mention the different structures of protein with examples.\nb) What do you mean by tripeptide? How is it hydrolyzed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define enzyme. holoenzyme, coenzyme and cofactor.\nb) Km value of an enzyme is inversely related to affinity of its substrate.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name different digestive juices with pH.\nb)What are the absorptive forms of carbohydrate and fat?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Name two catabolic pathways of carbohydrate metabolism.\nb) How many molecules of ATPs are generated in aerobic and anaerobic\nglycolysis?\nc) HMP shunt is important for RBC-Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Transamination is an amphibolic pathway- Justify.\nb) Why are almost all amino acids funneled into glutamate?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Name the non-volatile ketone bodies.\nb) What is the substrate for ketogenesis?\nc) Ketone bodies yield energy- Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 32-year-old female married for 10 years with history of infertility complains\nof unexplained weight gain and cold intolerance.\na) What is the probable condition she is suffering from?\nb) Name two important biochemical tests that would be advised for her.\nc) Mention two tests other than biochemical tests relevant to this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 40-year-old man came to hospital with severe chest pain, shortness of breath\nwith profuse sweating.\na) What might be the underlying condition?\nb) Which urgent biochemical test will you perform to assess the condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "14": {
+      "board": "Paper 1",
+      "setNumber": "14",
+      "pageIndex": 14,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define buffer.Name two intracellular buffers.\nb) Base acid ratio in bicarbonate buffer is 20:1- explain its significance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Name the carbohydrate found in synovial fluid.\nb) Why it is slippery in nature?\nc) Lactose is a reducing sugar – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) How MUFA differs from PUFA? Mention two importance of PUFA.\nb) Oleic acid is omega-9 fatty acid- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) What is zymogen? How is trypsinogen activated?\nb) Mention three function of HCL.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the energy generating pathways in lipid metabolism.\nb) Mention two metabolic pathways that solely take place in liver with their\nrate limiting enzymes.\nc) Liver cannot utilize ketone bodies as an energy source- justifies the\nstatement.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Which hormones restore the blood glucose level in hypoglycemia?\nb) Name the metabolic pathways that maintain blood glucose level.\nc) HbA1c is used to assess the control of a patient of diabetes mellitus -\njustify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Tell the peculiarities of hydrolase group of enzymes.\nb) Tn-I is preferred than CK-MB as a cardiac marker- justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Mention the types of bilirubin.\nb)Name the most important biochemical tests for the diagnosis of acute and\nchronic liver disease.\nc) Albumin globulin ratio is altered in liver disease- Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A captive soldier does not want to face interrogation. So, just before\ninterrogation he took a bite of a cyanide capsule and committed to suicide…\na) What would be the possible cause of his death?\nb) Name the enzyme inhibited here. Mention the name of inhibitors of that\nspecific enzyme.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A patient has come to hospital to do thyroid scan as advised by his\nphysician…\na) Name the specific type of isotope used here to scan the thyroid gland.\nb) Mention the 2 possible hazards of this type of isotope.\nc) State 3 clinical importance of isotopes.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "15": {
+      "board": "Paper 1",
+      "setNumber": "15",
+      "pageIndex": 15,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define crystalloid and colloid with 3 examples of each.\nb) Enumerate four differences between them?\nc) ‘Colloidal solution is not a true solution’- why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define PH and buffer.\nb) What is the life compatible pH?\nc) Why bicarbonate buffer is most efficient buffer in ECF?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define zwitterion and isoelectric pH of amino acids.\nb) Name one method of separation from colloids to crystalloids. Mention its\nimportance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define eicosanoids.\nb) Tell the importance of eicosanoids.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define Respiratory chain. Name the cells where respiratory chain is\nabsent.\nb) Mention the name of the inhibitors of Complex IV.\nc) Why 2.5 ATP from NADH but 1.5 ATP from FADH2 are produced in\nrespiratory chain?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define digestion and absorption.\nb) Mention the basic mechanism digestion.\nc) Name the enzymes of carbohydrate digestion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the anticoagulants commonly used in blood sampling.\nb) Explain- why and which anticoagulant is suggested in sampling for\narterial blood glucose analysis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Name the biochemical tests we do to assess renal function.\nb) State advantage and disadvantage of ‘creatinine clearance’ as renal\nfunction test.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 40-year-old woman presented with exophthalmoses, heat intolerance,\nsweating and palpitation.\na) What is the probable clinical condition?\nb) State the biochemical findings of that case.\nc) Tell me the biochemical basis of exophthalmoses in this patient.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 55-year-old diabetic man presents to emergency department in semi\ncomatose state. Blood biochemistry shows fasting glucose 520 mg/dl and\nHbA1c 14%. Urinalysis presents glycosuria without ketonuria.\na) What is the probable clinical condition?\nb) What complications he may develop due to this high blood glucose?\nExplain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "16": {
+      "board": "Paper 1",
+      "setNumber": "16",
+      "pageIndex": 16,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pH and pH scale.\nb) Mention the importance of normal blood pH.\nc) Explain the relation between pH and H + concentration",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define radioactive isotope\nb) What do you mean by half-life and radioactive decay of isotope?\nc) Mention the diagnostic and therapeutic use of Isotope.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define steroid and sterol.\nb) Why sterols are water soluble but steroids are not?\nc) Mention the dietary sources and importance of cholesterol.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) How pyruvate is converted into lactate? What are the enzymes and\ncoenzymes involved here?\nb) Mention the other fates of pyruvate",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define glycogenesis and glycogenolysis.\nb) Mention the site of storage of glycogen.\nc) Why muscle glycogen cannot maintain blood glucose level?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) State the sources, site of synthesis, major component and functions of\nchylomicron\nb) What is the role of lipoprotein lipase on VLDL metabolism?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the organ and organelle involved in urea synthesis.\nb) How many amino acids involved in urea cycle?\nc) Explain the links between urea cycle and TCA cycle",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) What are the other names of HMP shunt pathway?\nb) Compare glycolysis and HMP shunt pathway.\nc) Explain the antioxidant role of this pathway.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) Name two common test performed with venous blood.\nb) Name 2 important tests which can be done with whole blood.\nc) Why hemolyzed blood is unsuitable for analysis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 45-year-old man presents with yellow coloration of skin and itching, on\ninvestigation:\nserum bilirubin –20 mg/dl, ALT – moderately raised and Alkaline\nphosphatase – markedly raised\na) What type of jaundice is it?\nb) What are the causes of this jaundice?\nc) Why itching occurs in this case?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "17": {
+      "board": "Paper 1",
+      "setNumber": "17",
+      "pageIndex": 17,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define buffer. Tell one of its important function.\nb) Can we calculate the PH of buffer solution and how?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define crystalloids and colloids with example?\nb) Name one important method for separation of crystalloids from colloids.\nExplain its application in renal failure.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Which type of biomolecule is glucose?\nb) Classify monosaccharide with example.\nc) What do you mean by aldopentose and ketohexose with example of each?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a)Name the monomer of proteins.\nb) How they bind with each other?\nc) Tell its formation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name four major constituents of gastric juice with their site of formation.\nb) Can anemia be developed in gastric cell failure? How.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Enumerate the catabolic pathway of glucose metabolism.\nb) Name the end product of glycolysis.\nc) Mention two importance of anaerobic glycolysis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) What is carnitine shuttle?\nb) Why fatty acid oxidation is called β- oxidation of fatty acid?\nc) Name the product of β- oxidation of fatty acid.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define specimen, and sample.\nb) Name the commonly used sample in a biochemistry laboratory.\nc) How biohazard is prevented in a laboratory?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 65-year-old man presents with anorexia and yellow discoloration of sclera.\nHis biochemical findings are as follows:\nSerum Bilirubin- 10.5 mg/dl, serum ALT is highly increased\na) What is the most probable clinical condition?\nb) Justify your answer and mention two possible causes of this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "An obese pregnant woman on antenatal checkup shows fasting blood glucose\n6.8 mmol/L.\na) What is the probable clinical condition?\nb) What will be the next step for evaluation of this patient?\nc) What are the complications may occur in this patient?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "18": {
+      "board": "Paper 1",
+      "setNumber": "18",
+      "pageIndex": 18,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pH and pk.\nb) Name the defense mechanism in our body.\nc) How blood buffer maintain pH?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Name some colloids present in our body.\nb) Why crystalloids exert more osmotic pressure than colloids?\nc) Tell the importance of colloid in human body.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define enzyme and co-enzyme.\nb) Name the factors affecting enzyme activity.\nc) How temperature affects enzyme activity?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define digestion and absorption.\nb) List the digestive juices with their pH.\nc) State the mechanical functions of saliva.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Enumerate the pathways of amino acid catabolism.\nb) Define transamination with an example.\nc) Name the co-enzymes for this reaction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) State the precondition of OGTT.\nb) Mention the fasting and random blood glucose level in no diabetic and\ndiabetic patient.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the most atherogenic lipoprotein. Why it is called so?\nb) Mention the function of HDL",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "Name the components of a lipid profile with their reference ranges.\nR 5",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "Laboratory investigation of a patient shows a serum bilirubin level: 30 mg/dl\nand serum ALP 300 IU/L.\na) What is the probable clinical condition?\nb) Mention the normal levels of serum bilirubin.\nc) How do you differentiate among three types of jaundice biochemically?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 49-year-old woman has the following biochemical findings:\nSerum free T4: Decreased, Serum TSH: Increased.\na) Comment on the biochemical abnormality and justify your answer.\nb) What additional investigations would you suggest for this patient?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "19": {
+      "board": "Paper 1",
+      "setNumber": "19",
+      "pageIndex": 19,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Mention four important differences between colloids & crystalloids.\nb) Classify solutions based on tonicity\nc) Mention the changes of RBCs in these solutions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Classify monosaccharides with examples.\nb) ‘Sucrose is non-reducing in nature’ – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Classify proteins functionally with one example of each.\nb) What are the effects of protein denaturation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a)Name two important components of gastric juice with their functions.\nb) Mention three zymogens & explain how they are activated.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define glycolysis\nb) Mention the irreversible steps of glycolysis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define ketogenesis.\nb) Mention the substrates and product of ketogenesis.\nc) What are the routes of ketone body excretion from the body?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the cholesterol and TAG rich lipoproteins along with their sites of\norigin.\nb) Mention the importance of LCAT.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Name the tests used to assess the synthetic & excretory functions of the\nliver.\nb) Why does ALP increase in obstructive jaundice?\nc) Mention four important causes of obstructive jaundice.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A patient with liver failure is admitted to the hospital with slurring of speech,\nblurring of vision, and flapping tremor.\na) What is the probable clinical condition?\nb) Explain the biochemical basis of this disorder.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 45-year-old woman complains of tiredness, increased thirst, & frequent\nurination. She is obese & has a sedentary lifestyle.\nLaboratory findings: FBS - 9.5 mmol/L and HbA1C – 8.5%.\na) What is probable clinical condition?\nb) Explain the biochemical basis of her symptoms.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "20": {
+      "board": "Paper 1",
+      "setNumber": "20",
+      "pageIndex": 20,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define standard solution? Give two examples.\nb) ‘When pH = pK, the buffering activity is maximum’- explain.\nc) Why the bicarbonate buffer is considered the most important buffer in the\nbody? Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Mention the importance of isotopes in medical science.\nb) How does substrate concentration affect enzyme activity?\nc) What do you mean by coenzymes & cofactors?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define and classify fatty acid.\nb) ‘Arachidonic acid is a omega -6 fatty acid’ explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define gluconeogenesis. Name the substrates for gluconeogenesis?\nb) How does the liver maintain blood glucose in the starvation and well-fed\nstate?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Mention the normal level of ketone bodies in blood.\nb) Define ketonemia, ketonuria, & ketosis.\nc) Why can’t the liver utilize ketone bodies?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define derived lipid? Give examples of amphipatic lipids.\nb) Define apoproten.‘Apoproteins help in lipid metabolism– justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Classify jaundice and mention two causes of each type.\nb) Why does unconjugated hyperbilirubinemia occur in hemolytic jaundice?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "Mention the protein & non-protein cardiac markers with their kinetic\nbehavior.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) ‘Osmotic diuresis occurs in Type 2 DM’ – explain.\nb) What are the prediabetic conditions?\nc) What advice would you give to these patients to prevent DM?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A patient’s laboratory report shows: Serum K+ - 6.5 mmol/L, Serum\ncreatinine - 5 mg/dL, Serum urea -70 mg/dl, and urine heat coagulation test\npositive.\na) What organ failure may lead to these changes?\nb) Which blood test is more specific for this condition, and why?\nc) Mention two conditions in which macroalbuminuria are found.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "21": {
+      "board": "Paper 1",
+      "setNumber": "21",
+      "pageIndex": 21,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pH. What is the normal pH of blood?\nb) How normal blood pH is maintained?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define crystalloids with two examples.\nb) Mention the normal value of plasma osmotic pressure.\nc) State the chemical nature of normal saline and give two of its uses.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) State the IUBMB classification of enzymes with examples.\nb) How does temperature affect enzyme activity?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define protein.\nb) Mention three functions of proteins with examples.\nc) How is protein denatured?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the enzymes present in pancreatic juice.\nb) What is a zymogen?\nc) Why is the pancreas not digested by its own proteolytic enzymes?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Mention the glucose after absorption\nb) Define glycolysis. What are the types of glycolysis?\nc)How many ATP molecules are formed in each type?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Mention the sample from which different biochemical tests are performed.\nb) What will be the effects on potassium and glucose if blood is kept for a\nprolonged period?\nc)How it can be prevented?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define photometry. Tell the principles of photometry.\nb) Define and classify laboratory hazards.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 10-year-old boy presents with anorexia and yellow discoloration of sclera.\nHe gives history of repeated blood transfusion.His biochemical findings are\nas follows: serum Bilirubin: 6 mg/dl serum ALT: normal.\na) What is probable clinical condition?\nb) Mention causes of this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "An obese pregnant woman, during her antenatal checkup, shows a fasting\nblood glucose level of 9 mmol/L.\na) What is the possible clinical condition?\nb) What complications may occur in this patient?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "22": {
+      "board": "Paper 1",
+      "setNumber": "22",
+      "pageIndex": 22,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define buffer with an example.\nb)Which is the most effective physiological buffer in the human body and\nwhy?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) What is SI unit? List the SI base units.\nb) How the conversion factor for glucose is calculated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define active site and allosteric site of an enzyme.\nb) Mention the clinical importance of enzymes.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Enumerate the local hormones of GIT.\nb) Mention the role of gastrin in protein digestion.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Name the lipases present in different tissues.\nb) Define micelle. How is it formed?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define gluconeogenesis.\nb) Name the substrates and key enzymes involved in it.\nc) What is its importance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define biological oxidation.\nb) Name the enzymes involved in biological oxidation.\nc) What is redox potential (E0)?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "Enumerate the liver function tests and interpret them in a patient with\nhemolytic jaundice. What is kernicterus?\n3+2",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 50-year-old woman has the following biochemical findings:\nSerum glucose 2 hours after 75 gm glucose intake is 20 mmol/L, HbA1C-",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "%.\na) What is probable clinical condition?\nb) What metabolic alterations may occur in this patient?\n10 A 40-year-old man presents with blurring of vision and slurring of speech.\nLaboratory investigation reveal hyperammonemia.\na) What is the probable clinical condition?\nb) Explain the biochemical basis of this condition.\nc) State the significance of the urea cycle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "23": {
+      "board": "Paper 1",
+      "setNumber": "23",
+      "pageIndex": 23,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define and classify isotopes with two examples of each.\nb) State the importance of isotopes in medicine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define dialysis. State its importance of dialysis.\nb) Mention the importance of colloidal osmotic pressure.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Classify polysaccharides with examples of each.\nb) Name three GAGs with their functions.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Name the different levels of protein structure with examples of each.\nb) Which structure is genetically determined?\nc) what is the effect of denaturation on it?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) What is steroid and sterol?\nb) Mention the biomedical importance of the most common sterol in human\nbody.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) State five major metabolic events that occur in the liver if a person is on\nhunger strike for 24 hours.\nU 5",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the ketone bodies.\nb)“Ketone bodies are metabolic fuel”- Explain\nc) Why liver cannot use ketone bodies?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Justify the statement: “The citric acid cycle is an amphibolic pathway”.\nb) State the importance of Cori cycle.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 45-year-old diabetic man is brought to the hospital in an unconscious state.\nHis breath has a fruity odor.\na) What is the probable clinical condition?\nb) Which investigations would you suggest to evaluate this patient?\nc) Explain why his breath has a fruity smell?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 40-year-old obese man presents to the hospital with severe chest pain &\nshortness of breath.\na) Which urgent laboratory test would you perform to exclude MI?\nb) What other cardiac markers would you check in the serum of this patient?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "24": {
+      "board": "Paper 1",
+      "setNumber": "24",
+      "pageIndex": 24,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define buffer. Name the renal buffer systems present in our body.\nb) Which is the most important buffer and why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Define solution. What is hypertonic, hypotonic and isotonic solution?\nb) What happens when RBC is suspended in isotonic, hypotonic and\nhypertonic solution?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define enzyme. What are the properties of enzymes?\nb) Name an enzyme which is not protein in nature.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define protein.\nb)Tell the functional classification of protein with examples.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define digestion. Name the basic process of digestion.\nb) What are the mechanical functions of saliva?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Mention the structure of triacylglycerol.\nb) How it is digested and absorbed from GIT?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Name the lipoprotein.\nb) Which lipoprotein contains highest concentration of TAG?\nc) Tell the importance of HDL and LDL",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define glycolysis. Mention the rate limiting step of glycolysis.\nb) How to overcome this step for gluconeogenesis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) Name the important renal function tests.\nb) Tell the significance of creatinine clearance test.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 60 -years- old man presents with yellowish coloration of skin and sclera.\nHe also complaints of pale colored stool.\na) What biochemical tests will you advice for the patient to diagnose the\ncondition?\nb) What is the cause of pale stool in this case?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "25": {
+      "board": "Paper 1",
+      "setNumber": "25",
+      "pageIndex": 25,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define pK. State the Henderson-Hasselbalch equation.\nb) Mention the importance of H-H equation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) How can you classify monosaccharide? Give one example of each.\nb) Mention the importance of glucose and ribose.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Tell the factors that regulate enzyme activity.\nb) Mention the optimum temperature of enzyme activity.\nc) How does pH and substrate concentration affect enzyme activity?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define and classify fatty acids. Give one example of each.\nb) What type of lipid is cholesterol?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Mention the components of succus entericus with their functions.\nb) What are the functions of gastric HCl?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Define oxidative phosphorylation. Mention the enzymes involved in\nbiological oxidation.\nb) Enumerate the metabolic pathways occurring in mitochondria.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) What is products HMP shunt pathway? Tell the importance of it.\nb) How does HMP shunt help to prevent hemolytic anemia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define functional and non-functional plasma enzyme with examples.\nb) Tell the importance of non-functional plasma enzyme.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 40-year-old man presents with a lipid profile report showing: TAG 195\nmg/dl, Total cholesterol 280 mg/dl, LDL-C 190 mg/dl and HDL-C 30 mg/dl.\na) Interpret the data.\nb) What may be the probable causes of this condition?\nc) What types of complications may arise from this condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 3-year-old female presented with low serum levels of TSH with normal\nserum levels of FT3 and FT4.\na) What is probable clinical condition?\nb) How can you differentiate cretinism from dwarfism?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    }
+  },
+  "board2": {
+    "01": {
+      "board": "Paper 2",
+      "setNumber": "01",
+      "pageIndex": 1,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the active forms of water soluble vitamins.\nb. Folic acid is prescribed in pregnancy- explain it.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Define SDA. Tell the synonyms of SDA.\nb. Intake of protein should be more than daily requirement-explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Name the different active forms of vitamin A .\nb. Toad skin and repeated respiratory tract infection are common in Vitamin A\ndeficiency - explain the reason.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. What is plasma clearance? Mention the clearance value of urea and glucose.\nb. Creatinine clearance is more than GFR-Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. What is obligatory urine volume? Tell its importance.\nb. Dehydration is more prominent in osmotic diuresis-explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Classify simple acid base disorder with their primary defects.\nb. Which type of acid base disorder occurs in a patient of uncontrolled DM?\nc. Why hyperkalemia develops in a patient of uncontrolled diabetes mellitus?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Which molecular technique will be suitable for identification of criminals?\nb. Tell the medicoligal importance of that technique.\nc. Mention the causes of genetic polymorphism.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Mention the types of RNA. Which one is heterogenous?\nb. 5′ capping of messenger RNA are essential to initiate translation-explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Mention the proteins required for replication.\nb. Name the features of replication.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 5-year-old child is brought to the hospital with generalized edema, growth\nretardation, muscle wasting, and depigmented hair. The child’s diet mainly\nconsists of carbohydrates with very little protein intake.\na. What is the most probable clinical condition develops here?\nb. Why oedema develops here?\nc. Name two biochemical investigations should be advised for this child.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "02": {
+      "board": "Paper 2",
+      "setNumber": "02",
+      "pageIndex": 2,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the endogenous vitamins.\nb. Why vitamin B12 must be supplied by diet?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name three micronutrients. Why they are called so?\nb. Zinc is a trace elements-justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Define food, diet, and nutrition. What are the essential nutrients?\nb. Why are they considered as essential nutrients?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Mention the amount of total daily water intake and output with their sources.\nb. Tell the formula of water turnover rate.\nc. Why a burn patient gets quickly dehydrated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Mention normal Na+ & K+ level in ECF & ICF.\nb. Hypokalemia occurs in metabolic alkalosis-explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "Classify PEM according to WHO.\nBMI of a person is 35 – Interpret it and insert your advice for this person.\nMention 3 causes of obesity.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define mutation. Mention the name of two diseases caused by point mutation.\nb. Anemia is a key feature of thalassemia- Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Chromosome is the organized version of DNA- Explain\nb. Tell the characteristic features of replication",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Name the post translational modifications.\nb. Vitamins are required in post translational modifications- Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A patient’s Arterial Blood Gas (ABG) analysis shows pH < 7.35, 𝑃𝐶𝑂2 > 45\nmmHg. and HCO3- =23 mmHg\na. Tell the probable clinical condition related to aforementioned scenario\nb. Find out the relationship among the parameters mentioned above\nc. Tell a common cause of it",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "03": {
+      "board": "Paper 2",
+      "setNumber": "03",
+      "pageIndex": 3,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define balance diet. Name the proximate principles of food.\nb. Why dietary fiber is called an essential nutrient? -Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Mention the methods of anthropometric measurement.\nb. Glycemic Index indicates how rapidly blood glucose level rises after\neating of a food- explain..",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Tell the sources, functions and main deficiency feature of vitamin C.\nb. Why anemia develops due to vitamin C deficiency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Name the substances that are completely reabsorb and secreted in\nrenal tubules.\nb. Physiologically, the lowest limit of Urinary pH is 4.5 – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Tell the different forms of serum calcium with its distribution in the body.\nb. Mention the name of hormones required for calcium homeostasis.\nc. Calcium is a bone buffer – explain.\n1,5",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. What is anion gap? Tell its normal value.\nb. Why anion gap is normal in case of diarrhoea?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define point mutation.\nb. What are the consequences of point mutation?\nc. Sickle cell anemia is an example of point mutation – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "c. Name the proteins required for DNA organization.\nb. What is DNA fibril?\nc. Replication is a process of high fidelity – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Name the steps of translation. How is pre-initiation complex formed?\nb. Transfer RNA is called an adaptor molecule -explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 7 year- old unconscious boy has brought to emergency department by his\nrelative. On examination he was found severely dehydrated. His RBG is 20\nmmol/l,\na. Name the probable clinical condition that the boy is suffering from.\nb. Name two other biochemical tests to diagnose the condition.\nc. What type of metabolic disorder may develop here and why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "04": {
+      "board": "Paper 2",
+      "setNumber": "04",
+      "pageIndex": 4,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the hemopoietic vitamins.\nb. What is the biochemical basis of nutritional anemia?\nc. Water soluble vitamins are required in energy generating pathway – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name the basic components of energy calculation.\nb. Which one is vary most and why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Name the two vitamins required to maintain epithelial integrity.\nb. Tell the mechanism of development of wait beriberi.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Calculate the body water of a 60 kg adult female & mention its distribution.\nb. Name the hormones involved in water homeostasis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Define renal threshold & plasma clearance.\nb. Mention the renal threshold, renal clearance and Transport maximum of\nglucose.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Classify hypovolemic disorders with example of each\nb. Explain the nature of volume disorder develops in sea water drowning.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Name the antioxidant vitamins with their active forms. Mention their sources.\nb. How antioxidant vitamins prevent cell injury?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. State the properties of the genetic code.\nb. Wobble hypothesis can correlate with one property of genetic code- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. What is central dogma? Name the factors required for translation.\nb. Explain the genetic basis of zymogen activation.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 7 year- old boy has come to emergency department with the complains of\nfatigue, tiredness. He has the history of repeated blood transfusion.\na. Name the possible clinical condition that the boy is suffering from.\nb. Explain the biochemical basis of this condition.\nc. What will be the consequence of repeated transfusion?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "05": {
+      "board": "Paper 2",
+      "setNumber": "05",
+      "pageIndex": 5,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define nucleotide with 4 examples.\nb. Amino acids are essential for nucleotide synthesis – explain.\nc. Name one disorder associated with purine nucleotide metabolism.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name the fat-soluble vitamins with their active forms.\nb. Why vitamin D is essential for calcium homeostasis?\nc. Which one is more potent- ergocalciferol or cholecalciferol ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Name the components of energy expenditure of an individual.\nb. Which component of energy calculation of an individual varies most and why?\nc. Why SDA is added for energy calculation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Iodine is the major ultra-trace element -justify the statement.\nb. Mention the function & deficiency disorders of Iodine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. What is primary transcript?\nb. How is the primary transcript of m-RNA is modified?\nc. Transcription is a conservative process – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Name the antioxidant vitamins with their active forms.\nb. Which antioxidant vitamin plays role in post translational modification and\nhow it does so?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Name the major electrolytes in our body with their reference range.\nb. Classify diuresis.\nc. Why water diuresis occurs in diabetes insipidus",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Name the hormones secreted by the kidney and act on kidney.\nb. What is water intoxication?\nc. Discuss the consequence of water intoxication.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. What is recombinant DNA technology?\nb. Define and classify vector.\nc. State 3 selection criteria of it.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A-9-years-old child presents with swollen gums that bleed on touch. On\nbiochemical blood test microcytic hypochromic anaemia is revealed\na. Tell the probable clinical condition of above scenario.\nb. Which vitamin deficiency may cause this condition?\nc. Explain the biochemical basis of the gum bleeding.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "06": {
+      "board": "Paper 2",
+      "setNumber": "06",
+      "pageIndex": 6,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. What do you mean by essential nutrient?\nb. Dietary fibers are essential nutrients - explain.\nc. Name an over-nutritional disorder. Which is the best anthropometric tool for\nit’s clinical evaluation? Why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name (02) two major hematopoietic vitamins with their active forms.\nb. State the mechanism of development of megaloblastic anaemia in vitamin B12\ndeficiency.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. State the normal pH of urine.\nb. Why urine is acidic?\nc. Name the buffers those play role to make urine acidic.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. What is trans cellular fluid. Five example.\nb. Define insensible water loss with its normal amount per day for an adult.\nc. ‘Diarrhea is particularly dangerous for children’- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. State the concept of renal threshold & transport maximum.\nb. Explain the mechanism of osmotic diuresis in glycosuria.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. A patient’s sodium is 125 mmol/l - what’s your inference? Tell two causes of it\nb. What would be the hormonal response at this point? - explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define Translation.\nb. State the role of vitamins in two covalent modifications.\nc. State the biomedical aspects of medical biotechnology.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. ‘The flow of genetic information is generally linear/unidirectional’ – explain.\nb. Is there any exception of flow of linearity of genetic information?\nc. Mention (03) three major products of transcription with their functions",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Name the nitrogenous bases with examples. State the raw materials are\nrequired for synthesis of purine.\nb. Explain the role of nitrogenous bases in nucleic acids.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 2-year-old child, appearing apathetic and lethargic, is brought to the pediatric\nOPD with complaints of swelling of the feet and face, abdominal distension,\ndiscolored hair and poor appetite for the last few weeks. The mother reports that\nthe child was weaned from breast milk at 1 year of age and is now mostly fed a\nfood of rice powder mixture.\na. What is the most likely clinical condition?\nb. What clinical features support this clinical condition?\nc. Explain the biochemical basis of edema in this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "07": {
+      "board": "Paper 2",
+      "setNumber": "07",
+      "pageIndex": 7,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define dietary fiber with its sources.\nb. State the components of DRI\nc. Dietary fiber has role in decreased serum cholesterol and blood sugar – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Mention 4 criteria of a balanced diet.\nb. Zn acts as trace element- justify.\nc. Name the trace elements that act as cofactors.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Name the water-soluble vitamins with their active forms.\nb. Consequence of Vitamin B12 & folic acid deficiency is megaloblastic anaemia-\nexplain.\nc. Mention the endogenously synthesized vitamins.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Name the fat soluble vitamins.\nb. Name the vitamins required for normal reproductive function.\nc. Usually bleeding umbilical stump in premature newborn is common- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Name the basic mechanisms of urine acidification.\nb. Name the urinary buffers.\nc. What are the substances that completely reabsorbed by the renal tubules?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Mention the normal serum calcium level.\nb. Name the different forms of serum calcium with its active form.\nc. Serum calcium level 8 mg/dl. Is there any relation with decreased serum albumin?\n- justify",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Mention the raw materials for purine synthesis.\nb. Mention 3 differences between purine and pyrimidine bases.\nc. Salvage pathway is better than De novo pathway - Why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define translation & its requirements.\nb. Explain the importance of post translational modification for prevention of gum\nbleeding .",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Which one you prefer for DNA amplification?- PCR or biological cloning,\nb. Restriction endonuclease enzyme acts as molecular scissor - explain?\nc. Mention 2 properties of vector.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 7-year-old boy has come to the emergency department along with his mother with\na history of weakness, fatigue and vomiting tendency. On examination, he was found\nseverely anemic. Mild jaundice is also found.\na. Name the possible condition the boy is suffering from.\nb. What type of mutation may be a possible cause of this disorder? Explain its\ngenetic basis?\nc. What type of bilirubin is increased in blood?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "08": {
+      "board": "Paper 2",
+      "setNumber": "08",
+      "pageIndex": 8,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the calorigenic and non-calorigenic nutrients.\nb. Name the variables required to calculate energy requirement.\nc. Categorize the working persons according to physical activity with two\nexamples of each category",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a.Mention the common nutritional disordres of Bangladesh.\nb. Tell the biochemical changes in kwashiorkor and marasmus.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a.Name the sources of vitamin D with its different forms.\nb. Vitamin D deficiency leads to rickets – why?\nc. Why does conjunctival xerosis occur in vitamin A deficiency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. State the serum electrolyte profiles with normal levels of its components.\nb. Name the hormones that regulate serum sodium concentration.\nc. Mention 4 causes of hyponatremia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Define diuresis.\nb. What types of diuresis occur in Diabetes Mellitus and Diabetes Insipidus. Why?\nc. Why children are more prone to dehydration?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Classify simple acid-base disorders with their primary defect.\nb. How anion gap is calculated?\nc. Metabolic acidosis occurs in diarrhea – explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. How does DNA differ from RNA?\nb. How is DNA organized into a chromosome?\nc. Name the histone present in the octameric histone core.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. name the different arms of t –RNA with the functions of each arm.\nc. 5' capping and 3' tailing protects m-RNA – Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. What do you mean by “flanking region” of template DNA?\nb. Mention the changes of temperature in different steps of PCR.\nc. State the medico legal importance of PCR?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "An adult male is suffering from fever, anaemia. Physician prescribes antibiotic\nafter blood culture and sensitivity tests.\na. Name 2 antibiotics those act on particular steps of post translational process to\nstop bacterial action.\nb. Tell two processes of post translational modifications where two vitamins are\nrelated.\nc. What are the consequences of deficiency of those vitamins?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "09": {
+      "board": "Paper 2",
+      "setNumber": "09",
+      "pageIndex": 9,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Differentiate among food, diet and balanced diet.\nb. Define Thermogenic Action of Food. Mention its importance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Mention the anthropometric methods for nutritional assessment.\nb. BMI of an executive is 40. Identify his status according to obesity index.\nc. Tell the complications of obesity.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. A baby can’t see at night- Explain the reason.\nb. Mention the functional forms of vitamin A .\nc. Tell the common sources of vitamin A",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. State the distribution of total body water in a 60 kg adult female.\nb. How is water turnover rate calculated?\nc. Name the hormones that regulate the total body water.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Renal threshold of glucose is 180mg/dl-explain it.\nb. What are the acidic substances present in urine?\nc. State the role of ammonia buffer in acidification of urine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Classify volume disorders.\nb. Which one is the most common volume disorder in Bangladesh? Mention its\ncauses.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Mention the composition of nucleoside, nucleotide, and nucleic acid with\nexamples.\nb. Tell the types of RNA and functions of different arms of t-RNA.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define replication. Mention the requirements for replication.\nb. Why post-replicational modification is not needed?\nc. Why lagging strand is formed in multiple pieces?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Define mutation and mutagens.\nb. Find out the relationship between wobble hypothesis and degeneracy property\nof genetic code.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "Arterial Blood Gas (ABG) analysis of a patient shows: pH = 7.2, PCO₂ = 40\nmmHg, and HCO₃⁻ = 18 mEq/L.\na. What type of acid-base disorder is depicted here?\nb. Explain the parameters of this report.\nc. Mention two important causes of the above condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "10": {
+      "board": "Paper 2",
+      "setNumber": "10",
+      "pageIndex": 10,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define Acceptable Macronutrient Distribution Ranges (AMDRs).\nb. Which one has better health effects? - Mono and Polyunsaturated fatty acids .\nexplain.\nc. Name the proximate principals of food?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Enumerate the causes of energy utilization during absolute rest\nb. State the differences among BMR, RMR and REE\nc. BMR increased in pregnancy- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Name the energy yielding vitamins.\nb. Mention the role of kidney in activation of vitamin-D.\nc. State the vitamin K dependent clotting factors.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Define micro minerals |\nb. Which micro mineral deficiency affects thyroid hormone synthesis?\nc. State the RDA, sources and functions of this micro mineral.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Define transcription.\nb. Transcription is highly selective process”-explain.\nc. Specificity of t-RNA is hidden within anticodon arm of it- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. How DNA is organized into chromosome?\nb. Define allele and loci.\nc. Mention the karyotype of adult male, Turner syndrome and Down syndrome?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define translation. Name the protein machinery of translation process.\nb. What is translocation? When will translation be stopped?\nc. Tell the importance of γ- carboxylation and hydroxylation process in post\ntranslational modifications.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. State the total daily water input and output of a healthy individual.\nb. What type of volume disorders will be occurred in sea water and pond water\ndrowning? -explain the causes.\nc. If the undigested lactose passes through the large intestine- what type of volume\ndisorder is occurred?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Mention the normal pH of blood and urine.\nb. What substances make urine acidic?\nc. Name the buffers those act on kidney to make urine acidic.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "40-year-old lady attends the OPD with features of weakness, fatigue, increased\nheart rate and numbness in both feet. Laboratory investigations reveal large\nimmature red blood cells in the peripheral blood film.\na) Name the condition she is most likely suffering from.\nb) Which nutrient deficiency is the cause of this condition?\nc) Mention dietary sources of this nutrient.\nd) State two important functions of this nutrient.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "11": {
+      "board": "Paper 2",
+      "setNumber": "11",
+      "pageIndex": 11,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define metabolic rate with its normal level. Tell the factors affect metabolic rate\nb. BMR of a medical student is 40 kcal/sq.m/hr . Calculate his RMR and REE.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. How can the nutritional status of an individual be assessed?\nb. BMI of a adult male is 33. Insert your comment.\nc. Mention the complications of this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. In which form and where iron is absorbed in human body?\nb. Tell the biochemical functions of iron.\nc. Mention the causes of iron deficiency anaemia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Classify PEM\nb. Name the biochemical tests to differentiate between Marasmus & Kwashiorkor.\nc. Why does oedema develop in Kwashiorkor?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Name the nitrogenous bases with examples.\nb. Name the amino acids are required as raw materials for the synthesis of purine.\nc. Which one is better: De novo pathway or salvage pathway? Why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Tell the types of RNA with their functions.\nb. What is replication? Name the raw materials are required for replication.\nc. Replication is a semi-conservative process- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define & classify point mutation.\nb. rt-PCR is more effective diagnostic tool than traditional PCR- explain.\nc. Mention the use of PCR in pharmaceutical field.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define renal threshold and plasma clearance.\nb. Glucose clearance is 0 ml/min – explain.\nc. How will you calculate Osmolar clearance in a normal adult person?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. State the active forms of vitamin B12\nb. Tell the peculiarities of Vitamin B12.\nc. Enumerate the name of chemical reactions where vitamin B6 acts as coenzyme.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A-5-year-old baby presents with bending of legs, muscle weakness, overcrowding\nof chest ribs and growth retardation.\na. Name the probable clinical condition related to above scenario.\nb. Which vitamin deficiency is responsible for this condition? State the name of\ninactive and active form of that vitamin.\nc. Name 2 important biochemical parameters that will change in this condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "12": {
+      "board": "Paper 2",
+      "setNumber": "12",
+      "pageIndex": 12,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Tell the differences between BMR & RMR.\nb. Mention the standard basal conditions to measure BMR.\nc. In what purposes maximum energy is utilized in basal condition and how?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Mention the active forms of vitamin A with their functions separately.\nb. State the reversible and irriversible effects of vitamin A deficiency on\neye (Grading by WHO).\nc. 1 Retinol Equivalent = ……. mg retinol and …… mg β-carotene",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Name the vitamins having neurological functions.\nb. Thiamine deficiency leads to beriberi- explain.\nc. Tell the therapeutic use of niacin.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Name the essential trace elements.\nb. Why iron deficiency anaemia occurs in scurvy and achlorhydria?\nc. Females in reproductive life and children are more prone to develop anaemia-\nexplain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Tell the functions of ADH & Aldosterone on renal tubule with site.\nb. Define Osmolar Clearance. Mention the formula to calculate Osmolar\nClearance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. State the normal serum potassium level .\nb. Name 3 factors that influence the K+ influx.\nc. How acidosis leads to hyperkalemia?- Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. What is trans cellular fluid? Give example.\nb. What is the difference between interstitial fluid & trans cellular fluid?\nc. Why is it called biological lubricant ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define replication fork.\nb. Compare the leading & lagging strand in replication process.\nc. Tell the consequence if DNA ligase does not act properly with its sites of\naction.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Define central dogma. Tell the sites (cellular compartments) where different\nsteps of central dogma processed.\nb. Name the different phases of cell cycle.\nc. Which phase of interphase of cell cycle is the most important and why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "Several people have died by chemical explosion. Due to severe injuries and\ndisfigurement, identification of some bodies is not possible through conventional\nmeans. The forensic team decides to use a molecular technique to establish\nidentity.\na) Which molecular method can be applied to identify such persons? (1)\nb) Explain other important uses of this method in medical science. (2)\nc) Name the key enzyme used in this method and state its essential\nproperties/ criteria.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "13": {
+      "board": "Paper 2",
+      "setNumber": "13",
+      "pageIndex": 13,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define balanced diet.\nb. Mention the proper ratio and percentage of carbohydrate, protein and fat in a\nbalanced diet.\nc. A person needs 1200 Kcal /day- calculate the amount of carbohydrate he has to\ntake per day from this calorie.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name the vitamins synthesized in our body with their active forms.\nb. State the role of vitamin B12 in converting the folate to its active form.\nc. Why wound healing delayed in Vitamin C deficiency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Mention the dietary source and functional forms of vitamin E.\nb. Which form of vitamin A is needed for vision? Mention its role on vision.\nc. Deficiency of vitamin A leads to toad skin - Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Define Plasma Clearance and Osmolar Clearance.\nb. Mention the formula to calculate Plasma Clearance.\nc. Explain why free water clearance is (-) ve in dehydration?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Name the hormones that act on kidney.\nb. Tell the role of ADH in water balance.\nc. How will you calculate TBW of an adult male (weight flexible)?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Tell the different form of serum calcium with its active form.\nb. Name the hormones involved in calcium homeostasis.\nc. Hypocalcaemia causes tetany - Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. What is gene, allele and loci.\nb. Enumerate the two differences between DNA & RNA.\nc. Why post transcriptional modifications occur within nucleus - Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define and classify genetic code.\nb. Name the stop codons and initiation codon.\nc. Degeneracy property of genetic code allows silent mutation- Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Define cloning.\nb. Which one is better for DNA amplification: biological cloning or PCR? Why?\nc. Name commonly used cloning vector.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 40-year-old woman visits her doctor with complaints of swelling and joint pain\nparticularly in her big toe. On examination, the joint appears red, warm and\ntender.\na) Identify the most likely clinical condition and explain the potential underlying\ncause of her joint pain.\nb) Is there any relation of her joint pain with purine metabolism? –explain.\nc) Name one relevant blood test you would recommend, and explain its\nsignificance.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "14": {
+      "board": "Paper 2",
+      "setNumber": "14",
+      "pageIndex": 14,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define Acceptable Macronutrient Distribution Range. Mention the AMDRs\nof adult as per their total calorie requirement.\nb. Name the different dietary fat.\nc. Find out the relation of dietary monounsaturated Fatty acid (MUFA) with\nlipid profile and its effect on heart.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Mention the sources and active form of Vitamin C.\nb. Tell the features of Vitamin C deficiency.\nc. Why does gum bleeding occur in Vitamin C deficiency?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. State the reference values of serum iron in adult male, female, pregnant\nwoman and lactating mother.\nb. Tell the components of iron profile.\nc. Find out the relationship among iron deficiency anaemia, vitamin C\ndeficiency and achlorohydria.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. What do you mean by sensible and insensible water loss ?\nb. State the amount of metabolic water is generated from each 1gm CHO,\nprotein and fat ?\nc. What type of volume disorder will develop in profuse bleeding and why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Define plasma anion gap with its significance.\nb. Tell the formula of anion gap.\nc. Why high anion gap is developed in diabetic ketoacidosis?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Define hyponatrimea. Enumerate 4 causes of hyponatrimia.\nb. Tell the hormones regulate serum sodium level.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define nucleoproteins with their importance.\nb. State the base pairing and Chargaff's rules.\nc. What is melting temperature of DNA?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Name the subtypes of DNA polymerase having proof reading activity.\nb. What is Okazaki fragments?\nc. In β-globin chain of Hb , if glutamate at 6 position is replaced by valine –\nWhat type mutation is it? What will be the effect?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Name the commonest vector that is used in biotechnology.\nb. How will you differentiate among traditional PCR, RT – PCR and rt- PCR?\nc. Tell the nomenclature of EcoR1",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 4-year-old child is brought to the pediatrician with his parent. The parent\ncomplains of bending of legs after the child started walking. On examination,\nbowing of legs, frontal bossing and abdominal distension is revealed.\na. What is the most probable clinical condition related to above scenario?\nb. What is the underlying cause of this disorder?\nc. Mention the enzymatic change in rickets.\nd. How can this condition be prevented?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "16": {
+      "board": "Paper 2",
+      "setNumber": "16",
+      "pageIndex": 15,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Tell the ratio of CHO, Protein and Fat in an ideal food.\nb. State the different components of DRI.\nc. Mention the health effects of ω3 and ω6 – fatty acids.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Define Glycemic Index of food with its clinical importance.\nb. Tell one example of high, moderate and low GI food.\nc. Name some Non-Starch Polysaccharide (NSP) dietary fibers",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Tell the active form of folic acid and in which purine nucleotide synthesis,\nit acts as raw material.\nb. Explain the relation between folic acid & vitamin B12.\nc. Name 2 main deficiency disorders of folic acid.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. State the normal level of Serum Na+, K+ and Ca++ both in mmol/L and meq/L\nb. Explain the significance of narrow range of serum K+ level R U 3 3",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. What is pressure diuresis?\nb. How pressure diuresis is developed- Explain\nc. Tell an example of disease related to osmotic diuresis and another one related\nto water diuresis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Tell the primary defect in metabolic acidosis.\nb. What is base excess?\nc. Explain the mechanism of development of diabetic ketoacidosis",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define gene, genome and genetic code.\nb. Classify genetic codon. Mention the number of different codons.\nc. Explain universality and specificity property of genetic codon.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Classify RNA with their percentage of distribution in the cell.\nb. How will you find the ‘start point’ to start transcription?\nc. Explain- why mature mRNA consists of only exons, not introns?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Name the steps of biological cloning.\nb. What is palindromic sequence? Tell the significance of it.\nc. Biological cloning is a cell based process- Explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 9-month-old baby from a rural area is brought with history of marked weight\nloss and refusal of complementary feeding for 1 month. The infant is restless\nand irritable. On examination, marked muscle wasting is present.\na) Which nutritional disorder is he suffering from?\nb) Which nutrient is deficient in him?\na) Why muscle wasting has developed in this condition?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "17": {
+      "board": "Paper 2",
+      "setNumber": "17",
+      "pageIndex": 16,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Tell the difference between diet and balanced diet.\nb. State the criteria of a balanced diet.\nc. Mention the proportion and percentage of CHO, Protein and Fat in a\nbalance diet.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name the vitamins having neurological functions.\nb. State their active forms.\nc. Vitamin B12 is an endogenous vitamin. But we have to take it by diet –\nexplain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Define essential nutrients. Name the essential amino acids and fatty acids.\nb. Diet deficient in essential amino acids will lead to negative nitrogen\nbalance  explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. What is insensible water loss?\nb. Tell the routes and importance of insensible water loss.\nc. TBW is lesser in case of female than male – Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Name the hormone acts on kidney.\nb. Kidney is called an endocrine gland- explain\nc. Tell the role of phosphate buffers in acidification of urine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Tell the differences between macro and micro minerals.\nb. Mention the causes of iron deficiency anaemia.\nc. Growing children and women in reproductive life are more prone to iron\ndeficiency anaemia – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Name the reactions where vitamin B6 acts as coenzyme.\nb. Explain the role of vitamin B12 and folic acid to prevent development of\nmegaloblastic anaemia.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define replication. In which phase of cell cycle replication takes place?\nb. Name the proteins required for replication.\nc. Replication is a non-selective process- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. State the steps of biological cloning.\nb. Explain the role of restriction endonuclease enzyme in biological cloning.\nc. Tell the disadvantages of biological cloning over PCR.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A crime scene investigator recovers a strand of hair with a root from crime\nspot. The DNA from the hair is extracted and compared with DNA samples\nfrom suspects.\na. By which procedure the DNA of hair is compared with suspects?\nb. Tell the requirements of this procedure.\nc. State another 2 uses of aforementioned procedure in medical field.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "18": {
+      "board": "Paper 2",
+      "setNumber": "18",
+      "pageIndex": 17,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the proximate principals of food.\nb. Tell the acceptable macronutrient distribution ranges (AMDRS) of\nCHO, protein and fat.\nc. Dietary fibers is an essential nutrient- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "A women needs 2000 kcal /day\na) Find out the amount of protein by grams should be taken per day by the\nwoman?\nb) How much extra calorie is needed if this woman becomes pregnant?\nc) What type of food is to be taken for this extra calorie?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Define tubular load and transport maximum.\nb. Tell the normal level of tubular load and transport maximum of glucose.\nc. Suppose, in case of glucose, tubular load is 120 mg/min and transport\nmaximum is 290 mg/min – will glucose appear in urine or not?- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Calculate total body water of 60 kg adult male.\nb. Mention the characteristic features of transcellular fluid.\nc. Water content in adult male is 5%-10% more than adult female- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. State the primary defect of metabolic alkalosis?\nb. Explain how metabolic alkalosis causes hypokalemia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Name the common nutritional disorders in Bangladesh.\nb. Why does fatty liver and oedema develop in Kwashiorkor?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Define nucleoside, nucleotide & nucleic acid with examples.\nb. Salvage pathway is better than de novo pathway- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. What is activated t-RNA? Name the enzyme is needed to activate it.\nb. What is translocation?\nc. Apo-B gene produces apo-B48 protein in intestine and apoB100 protein\nin liver - explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. State the electrolyte profile with their normal level.\nb. Tell the normal serum calcium level in traditional and SI unit\nc. What is the importance of free calcium ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 50-year-old lady admitted in a hospital with the history of severe diarrhoea\nfor last two days. Her investigation report showed-\npH = 7.30, PCO2 = 30 mmHg S. HCO3- = 18 mmol/L\na. Comment on above 3 parameters.\nb. Mention the type of acid-base disorder is depicted here.\nc. How is it corrected ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "19": {
+      "board": "Paper 2",
+      "setNumber": "19",
+      "pageIndex": 18,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Tell the synonym of SDA.\nb. State the importance of BMR\nc. BMR is increased in pregnancy and hyperthyroidism- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Name the antioxidant vitamins.\nb. Mention the active forms of each.\nc. State the function and deficiency disorder of any two.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. Define ultra trace elements.\nb. Which ultra trace element is the integral part of thyroid hormone?\nc. Above related ultratrace element is essential for life- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. What are the factors that determines total body water content?\nb. Tell the causes of more water lose in case of infants.\nc. Transcellular fluid acts as lubricant in potential space- Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Define Plasma Clearance.\nb. Tell the formula of plasma clearance\nc. ‘Plasma clearance of substance-X is zero ’– explain with an example.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Tell the classical acid-base parameters.\nb. Define anion gap & base excess.\nc. Name two clinical conditions with both base deficit and high anion gap.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Classify gene mutation.\nb. Tell the effects of silent mutation.\nc. Correlate among silent mutation, degeneracy property of genetic code\nand Wobble hypothesis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Tell the functions of helicase enzyme and SSB protein.\nb. What is replication fork?\nc. Replication is a high fidelity process- explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Define transcription.\nb. Tell the position of TATA box, CAT box.\nc. Which strand of DNA acts as template in transcription? Why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "During replication, GAG (Glutamate) was permanently replaced by GTG\n(Valine) in a hemoglobin (-globin chain) encoding gene.\na. Specify/identify the type of mutation in the given condition.\nb. Name a disease resulting from such mutation.\nc. Explain the molecular/genetic basis of this",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "21": {
+      "board": "Paper 2",
+      "setNumber": "21",
+      "pageIndex": 19,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Mention three structural differences between DNA and RNA.\nb. Name the proteins required for DNA organization.\nc. Mention two features of this proteins.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Mention the locations of DNA.\nb. State three differences between leading strand and lagging strand\nc.‘t-RNA serves as an adaptor molecule’ – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. What are the basic requirements of transcription?\nb. How does it differ from replication?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "The codon for glutamate at the 6th position of the beta-globin chain of\nhemoglobin has been replaced by the codon for valine.\na) Interpret the probable clinical condition about this scenario.\nb) What type of mutation may be responsible for this condition?\nc) Explain its genetic basis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Vitamin B12 is required for activation of folic acid- Explain\nb. Mention four exceptional features of vitamin B12",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Name two micronutrients that help in reproduction.\nb. Vitamin A deficiency leads to toad skin and repeated respiratory\ntract infection- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Tell the difference between diuresis and polyuria.\nb. What type of diuresis develops in diabetes insipidus and diabetes\nmellitus and why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Human body is net acid producer- explain .\nb. Name the route for excretion of endogenously produced acids from our\nbody.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. What are the different forms of calcium in the body with normal\nplasma value?\nb. Name the regulatory hormones of calcium.\nc. Hypocalcaemia leads to tetany - explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 25 -year-old women has brought to hospital emergency after road traffic\naccident with hemorrhage.\na. Interpret the possible volume disorder that may develop in this condition?\nb. Mention causes of this type of volume disorder.\nc. What type of fluid replacement is required here?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "22": {
+      "board": "Paper 2",
+      "setNumber": "22",
+      "pageIndex": 20,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) Define diet with example\nb) What is the difference between recommended and actual calorie requirement?\nc) Why 10% SDA is added in energy calculation?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a) Name the vitamins that are required for energy releasing reactions.\nb) Mention the active forms of each.\nc) State the function and deficiency disorder of any one.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Name the trace elements.\nb) One of those is the integral part of carbonic anhydrase enzyme-name it\nc) Tell the functions of it",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) What are the factors that determines total body water content?\nb) Name the hormones responsible for maintaining water balance.\nc) How ADH plays role in water balance?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define Plasma Clearance with example.\nb) Rate limiting pH of urine is 4.5- Explain\nc) ‘Plasma clearance of substance-X is zero’ – explain with an example.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a) Name the classical acid-base parameters.\nb) Define anion gap & base excess.\nc) Name (02) two clinical conditions where both base deficit and high anion gap.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) Define genetic codon with its type.\nb) Find out the relationship between degeneracy property of genetic codon\nand Wobble hypothesis.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a) Define replication. State the site of replication with its importance.\nb) Explain- ‘Replication is a semi-discontinuous process’.\nc) What are Okazaki fragments?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a) Define PCR and Biological cloning.\nb) State the medicolegal importance of PCR.\nc) Mention the different temperature changes in PRC process",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 35- old pregnant mother comes to hospital with her 4 years old boy with the\ncomplaints of weakness, fatigue and increased heart rate of her own. She also\ncomplains of difficulty in vision of her son at night. On biochemical blood test,\nmother revealed microcytic hypochromic anaemia.\na) Which micro mineral is responsible for her above complaints? State her\ndaily requirement at above condition.\nb) Why extra amount of calorie is required in pregnancy?\nc) Name of vitamin which is responsible for the visual difficulty with its\nrelevant active form.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "23": {
+      "board": "Paper 2",
+      "setNumber": "23",
+      "pageIndex": 21,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the hemopoietic vitamins with their active forms.\nb. What is the biochemical basis of nutritional anemia?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "a. Define balanced diet.\nb. What are factors considered to prepare a balanced diet?\nc. Explain the health effect of PUFA and MUFA.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. State the common nutritional disorders of Bangladesh.\nb. State the BMI nutritional Scale.\nc. BMI of a person is 30.Calculate BMI and insert your comment",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Calculate the total body water of a 60 kg adult male.\nb. Name the hormones involved in water balance.\nc. Children are more prone to dehydration- Explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Name the different forms of Vitamin D according to sources\nb. Vitamin D is a hormone- tell 3 logics to prove it.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Name the primary parameters to assay acid- base disorders.\nb. Tell the 3 most important causes of metabolic acidosis.\nc. How it can be corrected and compensated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. What is PCR? What are the advantages of PCR over cloning?\nb. Define vector. Classify it.\nc. Restriction Endonuclease enzyme is known as molecular Scissor- exlpain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define gene, genome, and genetic code.\nb. Name the properties of the genetic code.\nc. Which property of the genetic code is applied in silent mutation?- explain",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. State the differences between replication and transcription.\nb. Name the post transcriptional modifications of m-RNA.\nc. In which cellular compartment, this modification takes place?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 6-year-old boy comes with his parents to the HFRCMEC out-patient\ndepartment with complaints of difficulty in vision at night and a history of\nrepeated respiratory tract infections.\na. Name the vitamin deficiency responsible for above complaints with its\ndefinite form.\nb. Tell reversible and irreversible stages of eye changes in this condition.\nc. What are the consequences of this disease if it is untreated?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "20": {
+      "board": "Paper 2",
+      "setNumber": "20",
+      "pageIndex": 22,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a) What are the basic component of e R",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "0) Same as Set 5\nQ.No Questions Cognitive\nQ 1. a) What are the basic component of e R\nMention the raw materials required for purine nucleotide synthesis.\nName one disorder associated with purine nucleotide metabolism",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "Q 2. Name the fat-soluble vitamins with their active forms. R\nState the role of vitamin D on calcium homeostasis.\nWhat are the common nutritional disorder associated with vitamin D?\nR 3\nQ 3. Name the components of energy expenditure of an individual. R 1\nWhich component of energy calculation of an individual varies most\nand why ?\nU 3",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "Iodine is the major ultratrace element -justify the statement. U 2\nMention the function & deficiency disorders of Iodine. R 3",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "Define transcription & primary transcript. R 3\nHow the primary transcript of mRNA is is modified? R 2",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "Name the antioxidant vitamins with their active forms. R 2\nWhich antioxidant vitamin plays role in post translational modification\nand how it does so?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "Name the major electrolytes in our body with their reference range. R 2\nDefine and classify diuresis.\nMention the differences between two major types of diuresis.\nR 3",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "Name the hormones secreted by the kidney and acting on kidney. R 2\nWhat is water intoxication? R 1\nDiscuss the consequence of water intoxication. R 2",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "What is recombinant DNA technology? R 2\nDefine vector with example. State 3 selection criteria of it. R 3",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 18-years-old unconscious boy is brought to hospital emergency. His\nblood report shows –Serum HCO3 : 15 meq/L, Serum potassium : 6\nmmol/L, Blood glucose : 25 mmol/L.\nWhat type of disorder is the boy suffering from? A 1\nWhy does hyperkalemia develop here? A 2\nWhat would be the status of anion gap here& why it occurs? A 2",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "24": {
+      "board": "Paper 2",
+      "setNumber": "24",
+      "pageIndex": 23,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Define dietary fiber with its sources.\nb. Name the components of DRI\nc. Dietary fiber is recommended for constipation – explain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "4) Same as Set 7\nQ. Questions cognitive\n1 a. Define dietary fiber with its sources.\nb. Name the components of DRI\nc. Dietary fiber is recommended for constipation – explain.\n2 a. Mention 4 criteria of a balanced diet.\nb. Zn acts as trace element- justify.\nc. Name the trace elements that act as cofactors.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a.Name the water-solublevitamins with their active forms.\nb. Consequence of Vitamin B12 & folic acid deficiency is megaloblasticanaemia -\njustify.\nc. Name the endogenously synthesized vitamins.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. Define and classify vitamins.\nb. Name the vitamins required for normal reproductive function.\nc. Bleeding umbilical stump in premature newbornexplain.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Name the basic mechanisms of urine acidification?\nb. Name the urinary buffers.\nc. Urinary pH does not fall below 4.5 physiologically – explain ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Mention the normal serum calcium level.\nb. Name the different forms of serum calcium with its active form .\nc. Serum calcium level 8 mg/dl . Is there any relation with decreased serum\nalbumin-justify.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Mention the raw materials for purine synthesis.\nb. Mention 4 differences between purine and pyrimidine bases.\nc. Tell the importance of salvage pathway .",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a. Define translation & its requirements.\nb.Explain the importance of post translational modification for prevention of gum\nbleeding .\nc. Name two vitamins that help in post-translational modification.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a.PCRand biological cloning , which one you prefer for DNA amplification?\nb. Restriction endonuclease enzyme acts as molecular scissor - explain?\nc. Mention 2 properties of vector.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 7-year-old boy has come to the emergency department along with his mother with\na history of weakness, fatigue and vomiting tendency. On examination, he was found\nseverely anemic. Mild jaundice is also found.\na. Name the possible condition the boy is suffering from.\nb. What type of mutation may be a possible cause of this disorder? Explain its\ngenetic basis?\nA 1",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "25": {
+      "board": "Paper 2",
+      "setNumber": "25",
+      "pageIndex": 24,
+      "questions": [
+        {
+          "no": "01",
+          "text": "a. Name the basic components of energy utilization in the human body.\nb.Which component is variable and why?\nc. BMR of a female medical student is 30 Kcal/sqm/hr. Calculate her RMR\nand REE.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "5) SOE, Paper-II\nGroup-5, Set-1 ( P 2 SET 2)\nDate: 09.10.2025 ?????????\nSAME AS SET 9\nQuestions Cognitive\n1 a. Name the basic components of energy utilization in the human body.\nb.Which component is variable and why?\nc. BMR of a female medical student is 30 Kcal/sqm/hr. Calculate her RMR\nand REE.\n2 a.Name the anthropometric methods for nutritional assessment?\nb. BMI of an executive is 40 . Identify his status according to obesity index.\nc. Tell the complications of obesity.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a. A baby can,t see at night . Explain the reason.\nb. Mention the different functional forms of vitamin A.\nc. Tell the sources of Vitamin A.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a. State the distribution of total body water in a 60 kg adult female.\nb. How is water turnover calculated?\nc. Name the hormones that regulate the total body water.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a. Renal threshold of glucose is 180mg/dL-explain it.\nb. Why is creatinine clearance more than the urea clearance?\nc. State the role of ammonia buffer in acidification of urine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "a. Differentiate among food, diet and balanced diet.\nb.Define SDA . SDA of protein is 30% - explain.\nc.What are the acidic substances present in urine?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a. Mention the composition of nucleoside, nucleotide, and nucleic acid with\nexamples.\nb. Tell the types of RNA and functions of different arms of t arms .",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "a.Define replication. Mention the requirements for replication.\nb. Why postreplication%al modification is not needed ?\nc. Lagging strand is formed in multiple pieces ?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "a. Define mutation and mutagens.\nb. Find out the relationship between wobble hypothesis and degeneracy property\nof genetic code.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "Arterial Blood Gas (ABG) analysis of a patient shows: pH = 7.2, PCO₂ = 40\nmmHg, and HCO₃⁻ = 18 mEq/L.\na. What type of acid-base disorder is depicted here?\nb. Explain the parameters of this report.\nc. Mention two important causes of the above condition.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    },
+    "15": {
+      "board": "Paper 2",
+      "setNumber": "15",
+      "pageIndex": 25,
+      "questions": [
+        {
+          "no": "01",
+          "text": "Name the water soluble vitamins with their active form.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "02",
+          "text": "State the functions and deficiency disorders of iron & iodine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "03",
+          "text": "a) Define plasma clearance.\nb) Which renal function is evaluated by the estimation of plasma clearance?\nc) Sometimes CCr is more than GFR - Why?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "04",
+          "text": "a) Define diuresis.\nb) Differentiate between glomerular filtrate and urine.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "05",
+          "text": "a) Define nucleoside, nucleotide & nucleic acid with examples.\nb) Differentiate between DNA and RNA.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "06",
+          "text": "BMR is 1800 kcal/day - How much total energy is required for a pregnant woman?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "07",
+          "text": "a) What is karyotype? What will be karyotypes of adult male, female, Turner's syndrome, & Down syndrome?\nb) Define nucleoside, nucleotide & nucleic acid with examples.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "08",
+          "text": "Define gene. ApoB gene produces both apoB48 and apoB100 proteins. Explain why it occurs.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "09",
+          "text": "A 10-year old female child presented with swollen gums that bleeds on touch. She also complains of epistaxis.\na) What is your probable clinical condition?\nb) Mention the cause of this disease.\nc) What is the biochemical basis of these features?",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        },
+        {
+          "no": "10",
+          "text": "A 50-year old lady admitted in the hospital with the history of severe diarrhoea for last two days. Her investigation report showed: pH = 7.32, S. HCO3- = 18 mmol/L, PCO2 = 30 mmHg.\na) Comment on the above 3 parameters.\nb) Mention the type of the acid-base disorder.\nc) Explain compensation and correction of this disorder.",
+          "mark": 5,
+          "answer": "",
+          "pageRef": "ABC of Biochemistry"
+        }
+      ]
+    }
+  }
+}

@@ -26,6 +26,7 @@ body {
   width: 100%;
   max-width: 960px;
   min-width: 0;
+  padding-bottom: 64px;
 }
 
 /* Examination Controller Toolbar */
@@ -184,29 +185,38 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
+  align-items: center;
 }
 
-.selector-item {
+.selector-item,
+.pill-btn {
   background: #ffffff;
-  border: 1px solid #888888;
+  border: 1px solid #777777;
   color: #000000;
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 3px 8px;
+  padding: 0 6px;
   cursor: pointer;
   border-radius: 0;
-  min-width: 32px;
+  min-width: 30px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
   transition: all 0.12s ease;
+  box-sizing: border-box;
 }
 
-.selector-item:hover {
+.selector-item:hover,
+.pill-btn:hover {
   border-color: #000000;
   background: #f0f0f0;
 }
 
-.selector-item.active {
+.selector-item.active,
+.pill-btn.active {
   background: #000000;
   color: #ffffff;
   border-color: #000000;
