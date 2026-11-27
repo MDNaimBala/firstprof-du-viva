@@ -1226,7 +1226,10 @@ export default function App() {
                 </a>
               </p>
               <p className="credit-line-sub">
-                using <strong>Google's NotebookLM</strong> &amp; <strong>Blueprint Guide</strong>
+                using <strong>Google's NotebookLM</strong> &amp; <strong>ABC Guide</strong>
+              </p>
+              <p className="credit-disclaimer">
+                Answers were compiled from the ABC Guide using NotebookLM. Since they were generated with AI assistance, they are mistake-prone and may contain inaccuracies—please verify against standard textbooks.
               </p>
             </div>
           </div>
