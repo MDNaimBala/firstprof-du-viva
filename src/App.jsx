@@ -17,6 +17,7 @@ const chaptersByBoard = {
 };
 
 export default function App() {
+  const [activeSubject, setActiveSubject] = useState("physiology"); // "anatomy", "physiology", "biochemistry"
   const [viewMode, setViewMode] = useState("sets"); // "sets" or "topics"
   const [currentBoard, setCurrentBoard] = useState("board1"); // "board1" or "board2"
   const [currentSetKey, setCurrentSetKey] = useState("01");
@@ -166,8 +167,10 @@ export default function App() {
 
   return (
     <div className="page-container">
-      {/* Top Examination Controller */}
-      <div className="exam-controller">
+      {activeSubject === "physiology" ? (
+        <>
+          {/* Top Examination Controller */}
+          <div className="exam-controller">
         {/* Row 1: Main Mode Switcher, Nav Buttons, Indicator, Expand All */}
         <div className="controller-row main-controls">
           <div className="mode-switcher-bar">
@@ -353,7 +356,6 @@ export default function App() {
                             <td className="td-no-blank"></td>
                             <td className="td-answer">
                               <div className="answer-box">
-                                <div className="answer-header">Answer:</div>
                                 {q.answer ? (
                                   <div className="markdown-body">
                                     <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
@@ -411,7 +413,6 @@ export default function App() {
                           <tr className="mobile-ans-row">
                             <td colSpan={2}>
                               <div className="answer-box">
-                                <div className="answer-header">Answer:</div>
                                 {q.answer ? (
                                   <div className="markdown-body">
                                     <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
@@ -503,8 +504,7 @@ export default function App() {
                                     <td className="td-no-blank" colSpan={2}></td>
                                     <td className="td-answer">
                                       <div className="answer-box">
-                                        <div className="answer-header">Answer:</div>
-                                        {q.answer ? (
+                                                {q.answer ? (
                                           <div className="markdown-body">
                                             <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
                                               {q.answer}
@@ -568,8 +568,7 @@ export default function App() {
                                   <tr className="mobile-ans-row">
                                     <td colSpan={2}>
                                       <div className="answer-box">
-                                        <div className="answer-header">Answer:</div>
-                                        {q.answer ? (
+                                                {q.answer ? (
                                           <div className="markdown-body">
                                             <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
                                               {q.answer}
@@ -605,6 +604,16 @@ export default function App() {
           </div>
         )}
       </div>
+        </>
+      ) : (
+        <div className="card-sheet placeholder-sheet">
+          <div className="placeholder-center-line">
+            {activeSubject === "anatomy"
+              ? "Anatomy viva preparation coming soon."
+              : "Biochemistry viva preparation coming soon."}
+          </div>
+        </div>
+      )}
 
       {/* Discreet Question Mark Trigger aligned with card sheet border */}
       <div className="credits-bottom-bar">
@@ -651,25 +660,25 @@ export default function App() {
         </div>
       )}
 
-      {/* Fixed Bottom Dock Navigation (Preserved for later use)
-      <nav className="subject-nav-dock" aria-label="Quick Navigation">
+      {/* Fixed Bottom Subject Navigation Dock (Configured for Anatomy, Physiology, Biochemistry - Preserved for later use)
+      <nav className="subject-nav-dock" aria-label="First Prof Subjects">
         <button
-          className={`dock-btn ${viewMode === "sets" && currentBoard === "board1" ? "active" : ""}`}
-          onClick={() => handleBoardChange("board1")}
+          className={`dock-btn ${activeSubject === "anatomy" ? "active" : ""}`}
+          onClick={() => setActiveSubject("anatomy")}
         >
-          Board 1 Sets
+          Anatomy
         </button>
         <button
-          className={`dock-btn ${viewMode === "sets" && currentBoard === "board2" ? "active" : ""}`}
-          onClick={() => handleBoardChange("board2")}
+          className={`dock-btn ${activeSubject === "physiology" ? "active" : ""}`}
+          onClick={() => setActiveSubject("physiology")}
         >
-          Board 2 Sets
+          Physiology
         </button>
         <button
-          className={`dock-btn ${viewMode === "topics" ? "active" : ""}`}
-          onClick={() => handleModeChange("topics")}
+          className={`dock-btn ${activeSubject === "biochemistry" ? "active" : ""}`}
+          onClick={() => setActiveSubject("biochemistry")}
         >
-          Topics
+          Biochemistry
         </button>
       </nav>
       */}
