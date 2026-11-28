@@ -1226,10 +1226,10 @@ export default function App() {
                 </a>
               </p>
               <p className="credit-line-sub">
-                using <strong>Google's NotebookLM</strong> &amp; <strong>ABC Guide</strong>
+                using <strong>Google's NotebookLM</strong> with <strong>Blueprint Guide</strong> (Physiology) &amp; <strong>ABC Guide</strong> (Biochemistry)
               </p>
               <p className="credit-disclaimer">
-                Answers were compiled from the ABC Guide using NotebookLM. Since they were generated with AI assistance, they are mistake-prone and may contain inaccuracies—please verify against standard textbooks.
+                Answers were compiled using NotebookLM from the Blueprint Guide (for Physiology) and ABC Guide (for Biochemistry). Since they were generated with AI assistance, they are mistake-prone and may contain inaccuracies—please verify against standard textbooks.
               </p>
             </div>
           </div>
