@@ -1217,7 +1217,7 @@ export default function App() {
               <p className="credit-line">
                 by{" "}
                 <a
-                  href="https://mohammad-naimb.vercel.app/"
+                  href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="credit-author-link"
